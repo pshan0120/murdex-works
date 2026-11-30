@@ -85,7 +85,7 @@ Use the first reference image as the exact room: keep its layout, materials, win
       </li>
       <li>
         <strong>역사관</strong>: 교외에 있는 작은 2층 건물로, 회사의 옛 자료와 기록을 보관하고
-        전시한다. 사료관리팀 사무실도 이 건물 2층에 있다. 곧 철거될 예정이다.
+        전시한다. 사료관리팀 사무실도 이 건물 2층에 있다. 곧 철거될 예정이다. 버스가 거의 다니지 않는 곳이라 다들 차를 몰고 온다. 동쪽 주차장은 사료관리팀 직원용, 남쪽 주차장은 손님용이다.
       </li>
       <li>
         <strong>사료관리팀</strong>: 회사의 역사를 정리하고 역사관을 관리하는 부서. 사내에서는
@@ -295,26 +295,6 @@ Use the first reference image as the exact room: keep its layout, materials, win
       <li>
         <strong>어깨너머로 보기</strong>: 조사 1단계의 AP는 10이다. 단서를 하나 조사할 때마다 1이 든다. 1을 써서 다른 사람이 가진 단서 하나를 몰래 엿볼 수도 있다.
       </li>
-      <li>
-        <strong>범인 찾기</strong>: <span class="character-hadohoon">하도훈</span>을 죽인 사람이
-        누구인지 알아낸다. 그는 당신이 불러서 이 건물에 와 있었다. 다만 그 시각 당신이 2층에
-        있었다는 사실과 그와의 관계는 드러나지 않게 해야 한다.
-      </li>
-      <li>
-        <strong>고백글의 출처</strong>: <span class="character-nohyeongcheol">노형철</span>이 그
-        글을 어디서 손에 넣었는지, 그 글이 정말 <span class="character-yeomoonhyeok">여문혁</span>의
-        것인지 확인한다. 여럿 앞에서 캐묻기보다, 둘이서만 이야기할 틈을 만들어 슬쩍 떠보는 편이
-        낫다.
-      </li>
-      <li>
-        <strong>지켜야 할 말</strong>: "담배를 피우러 나갔다", "회장님이 재밌어하셔서 대신 왔다".
-        누가 이 두 마디를 파고들더라도, 전략실장답게 여유 있게 넘긴다.
-      </li>
-      <li>
-        <strong>조용한 수습</strong>: 경찰이 들어오면 당신이 2층에 있었다는 것도,
-        <span class="character-hadohoon">하도훈</span>과의 관계도 공식 기록에 남는다. 일이 커지기
-        전에 회사 안에서 정리되는 편이 당신에게는 낫다.
-      </li>
     </ul>
   </section>
   <section class="content-section">
@@ -333,10 +313,10 @@ Use the first reference image as the exact room: keep its layout, materials, win
     <div class="section-title">목표 - <span class="character-parkhyesu">박혜수</span></div>
     <ul class="goal-list">
       <li>
-        <strong>살아서 나가기</strong>: 건물에 들이닥친 사람들의 차에 "한결안전관리"라고 적혀 있었다. 당신이 2년 동안 쫓아 온 그 지출의 지급처다. 이 일은 더 이상 회사 안에서 조용히 정리될 일이 아니다. 당신을 포함해 지금 여기 있는 누구도 무사하다고 장담할 수 없다. 모두가 살아서 이 건물을 나가는 것을 가장 먼저 생각한다.
+        <strong>한결안전관리</strong>: 건물에 들이닥친 사람들의 차에 "한결안전관리"라고 적혀 있었다. 당신이 2년 동안 쫓아 온 그 지출의 지급처다.
       </li>
       <li>
-        <strong>채찍</strong>: 내려갈 끈을 만들 때 얇은 실크 스카프로는 사람 무게를 버티지 못한다. 핸드백 속 채찍을 꺼낼 수밖에 없다. 다 함께 살아서 내려가는 것이 먼저다. 사람들이 어떻게 볼지는 각오한다.
+        <strong>채찍</strong>: 내려갈 끈을 만들 때 얇은 실크 스카프로는 사람 무게를 버티지 못한다. 핸드백 속 채찍을 꺼낼 수밖에 없다.
       </li>
     </ul>
   </section>
@@ -355,11 +335,6 @@ Use the first reference image as the exact room: keep its layout, materials, win
   <section class="content-section">
     <div class="section-title">목표 - <span class="character-parkhyesu">박혜수</span></div>
     <ul class="goal-list">
-      <li>
-        <strong>범인 지목</strong>: 최종 질문에서 "<span class="character-hadohoon">하도훈</span>을
-        살해한 범인은 누구인가"에 답해야 한다. 지금까지 모은 단서로 범인을 가려낸다. 범인을 밝히는
-        데 당신이 숨겨온 사실이 필요하다면, 그것을 털어놓을지 끝까지 감출지 스스로 정해야 한다.
-      </li>
       <li>
         <strong>USB</strong>: 1.5층에서 두영물류 장부 원본이 든 USB가 나온다. 최종 질문에서 누가 챙겨 나갈지 투표로 정한다. 당신이 받으면 세상에 내놓을지 숨길지 정해야 한다. <span class="character-yeomoonhyeok">여문혁</span>이 모은 자료에는 당신이 한 일도 적혀 있을지 모른다. 내놓으면 당신도 함께 조사를 받는다.
       </li>

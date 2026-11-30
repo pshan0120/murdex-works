@@ -84,7 +84,7 @@ Use the first reference image as the exact room: keep its materials, wall finish
       </li>
       <li>
         <strong>역사관</strong>: 교외에 있는 작은 2층 건물로, 회사의 옛 자료와 기록을 보관하고
-        전시한다. 사료관리팀 사무실도 이 건물 2층에 있다. 곧 철거될 예정이다.
+        전시한다. 사료관리팀 사무실도 이 건물 2층에 있다. 곧 철거될 예정이다. 버스가 거의 다니지 않는 곳이라 다들 차를 몰고 온다. 동쪽 주차장은 사료관리팀 직원용, 남쪽 주차장은 손님용이다.
       </li>
       <li>
         <strong>사료관리팀</strong>: 회사의 역사를 정리하고 역사관을 관리하는 부서. 사내에서는
@@ -269,32 +269,10 @@ Use the first reference image as the exact room: keep its materials, wall finish
         <strong>어깨너머로 보기</strong>: 조사 1단계의 AP는 10이다. 단서를 하나 조사할 때마다 1이 든다. 1을 써서 다른 사람이 가진 단서 하나를 몰래 엿볼 수도 있다.
       </li>
       <li>
-        <strong>수사의 방향</strong>: 시신을 살피며 당신은 "뒤에서 누군가 가격했다, 범인은 그때 2층에 올라갔던 사람"이라고 말했다. 조사가 계속 그 방향으로 흘러가게 한다. 창밖에서 날아온 무언가에 맞았을 수 있다는 생각이
-        늦게 떠오를수록 당신에게 유리하다.
+        <strong>당신의 알리바이</strong>: 20:00부터 20:10까지는 서쪽 흡연구역에서 담배를 피웠다고 말한다.
       </li>
       <li>
-        <strong>시선 돌리기</strong>: <span class="character-parkhyesu">박혜수</span>는 담배를
-        피우러 간다며 나갔는데, 서쪽 흡연구역에는 없었다. 그곳에 있었던 당신이 직접 확인한 사실이다.
-        그 시각 그녀가 어디에 있었는지 따져 묻는 건 조사를 주재하는 사람으로서 당연한 일이다. 다만
-        너무 일찍, 너무 세게 몰아붙이면 당신이 왜 그녀를 찾고 있었는지 되묻는 사람이 생긴다.
-      </li>
-      <li>
-        <strong>당신의 알리바이</strong>: 20:00부터 20:10까지는 서쪽 흡연구역에서 담배를 피웠다고
-        말한다. 정문으로 나가 서쪽 흡연구역까지 간 것은 사실이니, 그 뒤로 어디에도 가지 않았다고만 하면 된다.
-      </li>
-      <li>
-        <strong>고백글의 출처</strong>: <span class="character-parkhyesu">박혜수</span>가 그 글 때문에 왔다면 단순한 장난이 아닐 수 있다. <span class="character-nohyeongcheol">노형철</span>이 그 글을 어디서 구했는지 알아낸다. 조사를 맡은 사람의 질문이라면 누구도 이상하게 여기지 않는다.
-      </li>
-      <li>
-        <strong>조용한 수습</strong>: 경찰이 들어오면 휴대폰도, 코트도, 건물 바깥도 모두 조사
-        대상이 된다. 회장이 사람을 보낸다고 했다. 그들이 도착하기 전까지 경찰을 부르지 못하게 한다.
-      </li>
-      <li>
-        <strong>당신의 체구</strong>: 건물 밖에 있었다는 게 드러나도 당황할 것 없다. 체구가 작고 어깨까지 다친 당신이
-        돌을 던져 2층 창가의 사람을 해쳤다고는 아무도 믿지 않을 것이다.
-      </li>
-      <li>
-        <strong>튀지 않기</strong>: 당신은 이 자리를 꾸린 담당자다. 평소처럼 침착하게 조사를 이끌면 의심받지 않는다.
+        <strong>회장이 보낸 사람들</strong>: 회장이 사람을 보낸다고 했다.
       </li>
     </ul>
   </section>
@@ -314,15 +292,10 @@ Use the first reference image as the exact room: keep its materials, wall finish
     <div class="section-title">목표 - <span class="character-jeonghyeongmi">정형미</span></div>
     <ul class="goal-list">
       <li>
-        <strong>소방수의 도착</strong>: 건물에 들이닥친 사람들은 당신의 사람들이다. 그래도 이
-        자리에서는 다른 사람들과 똑같이 놀라고 두려워해야 한다. 경비원이 쓰러져도, 당신의 사람들이 한 일이라는 내색을 해서는 안 된다. 나머지 넷과 함께 움직이며, 당신의
-        정체가 드러날 만한 행동은 하지 않는다.
+        <strong>소방수의 도착</strong>: 건물에 들이닥친 사람들은 당신의 사람들이다.
       </li>
       <li>
-        <strong>끈</strong>: 옥상에서 1.5층으로 내려가려면 다섯 명 모두 몸에 걸친 것을 내놓아야
-        한다. 당신만 코트 허리띠를 내지 않으면 그게 더 눈에 띈다. 아무렇지 않게 내놓는다. 내려간 뒤에는
-        소방수들이 따라오지 못하게 하겠다며 끈을 안으로 회수하자고 나선다. 그 뒤로는
-        허리띠에 사람들의 눈이 가지 않게 한다.
+        <strong>끈</strong>: 옥상에서 1.5층으로 내려가려면 다섯 명 모두 몸에 걸친 것을 내놓아야 한다. 당신은 코트 허리띠를 내놓는다.
       </li>
     </ul>
   </section>
@@ -342,12 +315,7 @@ Use the first reference image as the exact room: keep its materials, wall finish
     <div class="section-title">목표 - <span class="character-jeonghyeongmi">정형미</span></div>
     <ul class="goal-list">
       <li>
-        <strong>1.5층에서 나오는 것</strong>: 이곳에서 나오는 것이 회장에게 불리한 증거인지 확인한다. 그런 것이라면 이 건물 밖으로 나가게 해서는 안 된다. 특히 장부 원본이 든 USB가 나오면 최종 질문의 투표에서 당신이 받아야 한다. 당신이 받으면 회장에게 돌아간다.
-      </li>
-      <li>
-        <strong>범인 지목</strong>: 최종 질문 "<span class="character-hadohoon">하도훈</span>을
-        살해한 범인은 누구인가"에서 당신이 아닌 다른 사람이 지목되게 끝까지 이끈다. 그 시각 2층에
-        있었던 것으로 보이는 사람이 가장 그럴듯하다.
+        <strong>USB</strong>: 장부 원본이 든 USB가 나오면 최종 질문의 투표에서 당신이 받아야 한다. 당신이 받으면 회장에게 돌아간다.
       </li>
       <li>
         <strong>탈출</strong>: 사다리가 낡았으니 가장 가벼운 사람이 먼저 내려가 버티는지 봐야 한다고 말을 꺼낸다. 그리고 "제가 제일 가벼우니 먼저 내려가서 잡고 있을게요"라고 나선다. 범인으로 지목되지 않는다면 그 말이 받아들여질 것이다. 맨 먼저 내려가 아래에 혼자 서게 되면 사다리를 치운다. 나머지는 소방수가 정리할 것이다.
