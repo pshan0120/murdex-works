@@ -1,5 +1,6 @@
 @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
 @import url("https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=Yeon+Sung&family=East+Sea+Dokdo&display=swap");
 
 /*
  * #나를_좋아하는_사람에게 - 커스텀 테마 CSS
@@ -1313,11 +1314,11 @@
     border-bottom: 1px solid rgba(111, 148, 179, 0.2);
     padding: 2rem 1.5rem;
     margin: 2rem 0;
-    text-align: center;
+    text-align: left;
 }
 
 .story-content .intro-narrative p {
-    text-align: center;
+    text-align: left;
     font-size: 1.02em;
     line-height: 1.85;
     margin-bottom: 1.2em;
@@ -1424,18 +1425,52 @@
 }
 .story-content details.hint-box {
     margin: 0.4rem 0;
-    padding: 0.1rem 0.8rem;
+    padding: 0;
     border: 1px solid rgba(255, 255, 255, 0.12);
     border-radius: 6px;
     background: rgba(255, 255, 255, 0.03);
+    overflow: hidden;
 }
-.story-content details.hint-box summary {
-    padding: 0.45rem 0;
+/* 위의 공통 details summary(남색 테두리 상자)를 지운다(2026-12-03, 테두리가 이중으로 보이던 것 수정) */
+.story-content details.hint-box > summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.8em;
+    padding: 0.6rem 0.8rem;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    color: inherit;
+    font-size: 0.92em;
     font-weight: 700;
+    letter-spacing: 0;
     cursor: pointer;
+    transition: background 0.2s ease;
+}
+.story-content details.hint-box > summary::after {
+    content: "펼치기";
+    flex-shrink: 0;
+    font-size: 0.78em;
+    font-weight: 600;
+    opacity: 0.55;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.story-content details.hint-box[open] > summary::after {
+    content: "접기";
+}
+.story-content details.hint-box > summary:hover {
+    background: rgba(255, 255, 255, 0.05);
+    box-shadow: none;
+}
+.story-content details.hint-box[open] > summary {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 .story-content details.hint-box p {
-    margin: 0.3rem 0 0.6rem;
+    margin: 0;
+    padding: 0.6rem 0.8rem 0.7rem;
     line-height: 1.6;
 }
 
@@ -1457,4 +1492,144 @@
     font-weight: 700;
     color: #e0ded8;
     margin-bottom: 0.8em;
+}
+
+/* =====================================================
+   단서 안의 글 (2026-12-03)
+   설명 문장은 그대로 두고, 단서 속에 실제로 적힌 글만 상자에 담는다.
+   clue-paper: 인쇄된 서류·일지·대장·명함
+   clue-hand: 손으로 쓴 메모·쪽지·여백 글씨·달력. 쓴 사람마다 글씨를 달리한다
+     hand-pen(요즘 볼펜 메모), hand-old(옛 만년필 글씨), hand-letter(굵고 거친 편지 글씨)
+   clue-screen: 휴대폰·노트북·안내 화면
+   clue-plate: 새겨진 글·안내판
+   clue-speech: 사람이 한 말(증언)
+   ===================================================== */
+.story-content .clue-paper,
+.story-content .clue-hand,
+.story-content .clue-screen,
+.story-content .clue-plate,
+.story-content .clue-speech {
+    margin: 0.4rem 0 0.9rem;
+}
+.story-content .clue-paper p,
+.story-content .clue-hand p,
+.story-content .clue-screen p,
+.story-content .clue-plate p,
+.story-content .clue-speech p {
+    margin: 0 0 0.3em;
+}
+.story-content .clue-paper p:last-child,
+.story-content .clue-hand p:last-child,
+.story-content .clue-screen p:last-child,
+.story-content .clue-plate p:last-child,
+.story-content .clue-speech p:last-child {
+    margin-bottom: 0;
+}
+
+/* 인쇄된 서류 */
+.story-content .clue-paper {
+    font-family: "Gowun Batang", serif;
+    font-size: 0.95em;
+    font-weight: 700;
+    line-height: 1.7;
+    color: var(--office-ink);
+    background: var(--office-paper);
+    border: 1px solid #c9bfa4;
+    border-radius: 3px;
+    padding: 0.7rem 0.9rem;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
+}
+.story-content .clue-paper .paper-head {
+    font-weight: 700;
+    font-size: 0.88em;
+    color: #5a4d36;
+    border-bottom: 1px solid #b9ad90;
+    padding-bottom: 0.3em;
+    margin-bottom: 0.5em;
+}
+.story-content .clue-paper .circled {
+    border: 1.5px solid #a3382b;
+    border-radius: 999px;
+    padding: 0 0.35em;
+}
+
+/* 손글씨 */
+.story-content .clue-hand {
+    font-family: "Nanum Pen Script", cursive;
+    font-size: 1.32em;
+    line-height: 1.4;
+    color: #26231c;
+    background: #f7eebf;
+    border-radius: 2px;
+    padding: 0.55rem 0.9rem;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
+}
+
+/* 쓴 사람마다 다른 글씨. 같은 글씨면 같은 사람이 쓴 것이다 */
+.story-content .clue-hand.hand-pen {
+    background: #f7eebf;
+}
+.story-content .clue-hand.hand-old {
+    font-family: "Yeon Sung", cursive;
+    font-size: 1.12em;
+    line-height: 1.6;
+    color: #23305a;
+    background: #e9dcb8;
+    border: 1px solid #cdbb8e;
+}
+.story-content .clue-hand.hand-letter {
+    font-family: "East Sea Dokdo", cursive;
+    font-size: 1.45em;
+    line-height: 1.35;
+    color: #1f1d1a;
+    background: #f4f1ea;
+}
+
+/* 화면 */
+.story-content .clue-screen {
+    font-size: 0.93em;
+    line-height: 1.6;
+    color: #d3e4f3;
+    background: #0c141e;
+    border: 1px solid #2c4258;
+    border-radius: 10px;
+    padding: 0.65rem 0.9rem;
+    box-shadow: inset 0 0 18px rgba(111, 148, 179, 0.14);
+}
+.story-content .clue-screen .screen-head {
+    font-size: 0.8em;
+    font-weight: 700;
+    color: #7f9db8;
+    margin-bottom: 0.35em;
+}
+.story-content .clue-screen .screen-head:not(:first-child) {
+    margin-top: 0.7em;
+}
+
+/* 새겨진 글, 안내판 */
+.story-content .clue-plate {
+    font-family: "Gowun Batang", serif;
+    font-size: 0.93em;
+    font-weight: 700;
+    line-height: 1.7;
+    color: #e9dcc0;
+    background: linear-gradient(180deg, #4a3f2c, #3a3122);
+    border: 1px solid #8a7550;
+    border-radius: 4px;
+    padding: 0.65rem 0.9rem;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* 사람이 한 말 */
+.story-content .clue-speech {
+    border-left: 3px solid #7f9a8a;
+    background: rgba(127, 154, 138, 0.08);
+    border-radius: 0 6px 6px 0;
+    padding: 0.55rem 0.85rem;
+}
+.story-content .clue-speech .speech-label {
+    font-size: 0.8em;
+    font-weight: 700;
+    color: #7f9a8a;
+    margin-bottom: 0.25em;
 }

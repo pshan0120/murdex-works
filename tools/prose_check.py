@@ -128,6 +128,11 @@ def check_sentence(s):
                 out.append((WARN, "'~고,' 뒤에서 주어가 바뀜. 다른 사실을 붙인 것이면 마침표로 끊기"))
             else:
                 out.append((INFO, "'~고,'로 두 사실을 이음. 원인·순서로 이어지는지 확인"))
+    # 쉼표 없이 '~였고 오늘은'처럼 붙인 것도 주어가 바뀌면 같은 문제(2026-12-04)
+    if not go:
+        m = re.search(r"[가-힣]*(였고|었고|았고|했고|이고|웠고)\s+[가-힣]+(은|는)\s", s)
+        if m and not ADNOMINAL.search(m.group(0).split()[-1]) and len(HANGUL.findall(s[: m.start()])) >= 4:
+            out.append((WARN, "'~고'(쉼표 없음) 뒤에서 주어가 바뀜. 다른 사실을 붙인 것이면 마침표로 끊기"))
     if re.search(r"(는|은|인|던)데,", s):
         out.append((WARN, "'~는데,'로 이음. 앞이 뒤의 배경이 아니면 끊기"))
     if re.search(r"데다(가)?,", s):
