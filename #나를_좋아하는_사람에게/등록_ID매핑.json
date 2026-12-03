@@ -266,11 +266,6 @@
    "variant_id": "8bea3f75-6c65-51f0-8b9d-2cc008b6fc06",
    "name": "장부 사본"
   },
-  "N1": {
-   "clue_id": "bf0875cb-c59e-50bf-8be0-a78c1a745e70",
-   "variant_id": "223b633b-c9df-5bdd-bb75-57ba709e1820",
-   "name": "두영물류 등기 사본"
-  },
   "N2": {
    "clue_id": "f37a7d6b-da7e-5c4a-84a4-298ce55d6fc7",
    "variant_id": "4b2fb5ea-ca6c-548e-91c8-6548da409bdb",
@@ -285,11 +280,6 @@
    "clue_id": "696c48ac-2bb6-5939-ac76-821c3bc6a5fe",
    "variant_id": "0b93197b-8322-5027-b737-75a0b3f2b38c",
    "name": "정태호의 우편"
-  },
-  "N5": {
-   "clue_id": "ef106a49-a632-5675-833f-f303df3bf23a",
-   "variant_id": "2381ccd9-5af2-566f-8c40-4564844daec2",
-   "name": "항공권 예약 확인서"
   },
   "M3": {
    "clue_id": "fc2e4195-5653-581a-8ed3-f9f5033a685e",
@@ -421,5 +411,14 @@
   "심용택": "7a25869a-8e27-58da-b366-4a69acb682ec",
   "하도훈": "54b18703-9848-4efc-aa9a-6123cd73aa88"
  },
- "site_key": "dh-intranet"
+ "site_key": "dh-intranet",
+ "images": {
+  "박혜수": "https://res.cloudinary.com/dkzctfx9z/image/upload/v1796284369/murdex/images/7f71ed57-6b1d-4e54-9921-a11be7f511b6/role/c6047a2e-222c-4f0e-b031-f639619888c0/file_j6zggk.jpg",
+  "정형미": "https://res.cloudinary.com/dkzctfx9z/image/upload/v1796284373/murdex/images/7f71ed57-6b1d-4e54-9921-a11be7f511b6/role/c6047a2e-222c-4f0e-b031-f639619888c0/file_iw0ooc.jpg",
+  "유정석": "https://res.cloudinary.com/dkzctfx9z/image/upload/v1796284376/murdex/images/7f71ed57-6b1d-4e54-9921-a11be7f511b6/role/c6047a2e-222c-4f0e-b031-f639619888c0/file_ay5jdi.jpg",
+  "노형철": "https://res.cloudinary.com/dkzctfx9z/image/upload/v1796284379/murdex/images/7f71ed57-6b1d-4e54-9921-a11be7f511b6/role/c6047a2e-222c-4f0e-b031-f639619888c0/file_lwyyk0.jpg",
+  "정준희": "https://res.cloudinary.com/dkzctfx9z/image/upload/v1796284382/murdex/images/7f71ed57-6b1d-4e54-9921-a11be7f511b6/role/c6047a2e-222c-4f0e-b031-f639619888c0/file_leezxj.jpg",
+  "NPC:심용택": "https://res.cloudinary.com/dkzctfx9z/image/upload/v1796284385/murdex/images/7f71ed57-6b1d-4e54-9921-a11be7f511b6/role/c6047a2e-222c-4f0e-b031-f639619888c0/file_rlsnwe.jpg",
+  "NPC:하도훈": "https://res.cloudinary.com/dkzctfx9z/image/upload/v1796284388/murdex/images/7f71ed57-6b1d-4e54-9921-a11be7f511b6/role/c6047a2e-222c-4f0e-b031-f639619888c0/file_mknp4v.jpg"
+ }
 }

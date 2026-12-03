@@ -1133,20 +1133,38 @@
     display: none;
 }
 
-/* 펼친 뒤: 위 상자는 작은 '접기' 줄로 줄이고, 아래에 색 있는 결과 상자를 보여 준다 */
+/* 펼친 뒤: '[ 본인 확인 ]'과 '접기'를 색 있는 결과 상자 안쪽 윗줄로 넣는다(2026-12-03, 상자 밖으로 떠 보이던 것 수정) */
+.story-content details.role-reveal[open] {
+    position: relative;
+}
+
 .story-content details.role-reveal[open] > summary {
-    padding: 0.4rem;
+    position: absolute;
+    top: 0.7rem;
+    left: 1rem;
+    right: 1rem;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    margin: 0;
     border: none;
     background: transparent;
     box-shadow: none;
-    margin-bottom: 0.5rem;
+    animation: fadeSlideDown 0.3s ease-out; /* 결과 상자와 함께 내려오게 */
+}
+
+.story-content details.role-reveal[open] > summary:hover {
+    background: transparent;
+    box-shadow: none;
 }
 
 .story-content details.role-reveal[open] .role-reveal-label,
 .story-content details.role-reveal[open] .role-reveal-hint {
     display: inline;
-    font-size: 0.85em;
-    margin: 0 0.3rem;
+    font-size: 0.8em;
+    margin: 0;
 }
 
 .story-content details.role-reveal[open] .role-reveal-hint .when-closed {
@@ -1162,6 +1180,7 @@
 
 .story-content details.role-reveal > .role-notice {
     margin: 0;
+    padding-top: 2.6rem;
     animation: fadeSlideDown 0.3s ease-out;
 }
 
