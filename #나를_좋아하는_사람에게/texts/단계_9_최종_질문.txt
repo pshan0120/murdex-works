@@ -27,9 +27,10 @@ N
   <div class="section-title">1. 최종 질문</div>
   <p>더는 시간을 끌 수 없습니다. 지금까지 알아낸 것을 바탕으로 답해 주세요.</p>
   <ul>
-    <li><span class="highlight">범인 지목</span>: 하도훈을 살해한 범인은 누구인가? 전원이 답해야 하고, 기권할 수 없습니다. 다수결로 정합니다. 표가 똑같이 갈리면 범인을 지목하지 못한 것으로 봅니다.</li>
     <li><span class="highlight">먼저 내려갈 사람</span>: 사다리를 타고 맨 먼저 내려가 아래에서 붙잡을 사람은 누구인가? 다수결로 정합니다.</li>
     <li><span class="highlight">USB</span>: USB를 누구에게 맡길 것인가? 다수결로 정합니다.</li>
+    <li><span class="highlight">USB를 맡았다면</span>: <span class="character-parkhyesu">박혜수</span>와 <span class="character-yoojeongseok">유정석</span>은 USB를 맡았을 때 어떻게 할지 답합니다. USB를 받은 사람의 답만 반영됩니다.</li>
+    <li><span class="highlight">경찰에게 말할 사람</span>: 경찰이 오면 다섯 사람은 한 사람씩 조사를 받습니다. <span class="character-hadohoon">하도훈</span>을 죽인 사람으로 누구를 말할지 의논 없이 각자 정해 답해 주세요. 기권할 수 없습니다. 가장 많은 사람이 말한 사람을 경찰이 범인으로 보고 수사합니다. 똑같이 갈리면 경찰은 누구도 특정하지 못합니다.</li>
   </ul>
   <p>먼저 내려갈 사람과 USB 투표에서 동률이 나오면 다시 의논한 다음 한 사람이 정해질 때까지 투표합니다.</p>
   <div class="section-title">2. 다음 단계 안내</div>
@@ -38,8 +39,74 @@ N
 
 8. 대본 관리 (구조화, DB 입력용)
 
-※ 범인 투표, 먼저 내려갈 사람 투표, USB 투표 순서로 묻는다. 범인 투표만 동률을 허용하고(동률이면 지목 실패), 나머지 둘은 "동률 금지" 옵션을 켠다(2026-12-09).
 ※ 질문과 선택지 문구는 texts/최종질문.txt가 정본이다.
 ※ 박혜수와 유정석에게 USB를 맡았을 때의 선택을 같은 차례에 묻는다(USB를 받은 사람의 답만 반영).
 ※ 경찰 신고는 질문하지 않고 판정 규칙의 액션 사용 조건(_used_action:<action_id>)으로 읽는다. 질문으로 물으면 그런 액션이 있었다는 것이 드러나기 때문이다.
-※ 개별 엔딩은 없다. 엔딩은 범인 투표, 먼저 내려갈 사람 투표, 경찰 신고 액션, USB 투표로 정해지는 공통 엔딩이다(사용자 지정).
+※ 개별 엔딩은 없다. 엔딩은 먼저 내려갈 사람 투표, USB 투표, 경찰 신고 액션, 경찰에게 말할 사람 투표로 정해지는 공통 엔딩이다(사용자 지정).
+※ 2026-12-10 사용자 지정: 편지를 나눠 갖는 장면을 엔딩 첫머리에서 이 단계로 옮겼다. 봉투는 받기만 하고 읽을 틈은 없다. 편지 내용은 엔딩 단계(Bonus Story)에서 나온다.
+※ 질문 바로 앞이라 정준희, 유정석이 아버지 이야기를 꺼내지 않는다(USB 투표에 영향을 주지 않게). 엔딩 뒤쪽에서 드러난다.
+※ 2026-12-10 정형미가 유정석을 한참 보는 지시문은 뺐다(사용자 지정, 정형미와 유희철의 관계를 드러내는 힌트가 됨).
+※ 범인은 함께 정하지 않는다. 경찰이 오면 누구를 말할지 각자 정해 두는 것으로 묻는다.
+※ 질문 순서: 먼저 내려갈 사람(1) → USB(2) → USB를 맡았다면(3, 박혜수·유정석) → 경찰에게 말할 사람(4).
+
+[1] 화자 타입: DIRECTIVE
+    담당 플레이어: 정준희 (사원)
+    대사: <span class="character-nohyeongcheol">노형철</span>이 USB가 나온 서랍을 다시 비춘다. 봉투 다섯 통이 그대로 있다. 누렇게 바랜 겉봉마다 받는 사람의 이름이 손글씨로 적혀 있다.
+
+[2] 화자 타입: PLAYER
+    화자: 노형철 (대리)
+    화자 표시 HTML: <span class="character-nohyeongcheol">노형철</span>
+    대사: (봉투를 한 통씩 넘기며) 혜수에게, 형철에게, 태호에게, 희철에게… 두환 형님께. 여 팀장님 글씨입니다.
+
+[3] 화자 타입: DIRECTIVE
+    담당 플레이어: 유정석 (과장)
+    대사: <span class="character-nohyeongcheol">노형철</span>이 '혜수에게'를 <span class="character-parkhyesu">박혜수</span>에게 내민다. <span class="character-parkhyesu">박혜수</span>가 받아 든다.
+
+[4] 화자 타입: PLAYER
+    화자: 박혜수 (부장)
+    화자 표시 HTML: <span class="character-parkhyesu">박혜수</span>
+    대사: …이제 와서요.
+
+[5] 화자 타입: DIRECTIVE
+    담당 플레이어: 정형미 (차장)
+    대사: <span class="character-nohyeongcheol">노형철</span>은 자기 이름이 적힌 봉투를 접어 주머니에 넣는다.
+
+[6] 화자 타입: DIRECTIVE
+    담당 플레이어: 박혜수 (부장)
+    대사: <span class="character-jeongjunhee">정준희</span>가 '태호에게'라고 적힌 봉투에 손을 뻗는다.
+
+[7] 화자 타입: PLAYER
+    화자: 정준희 (사원)
+    화자 표시 HTML: <span class="character-jeongjunhee">정준희</span>
+    대사: 이건… 제가 가져갈게요.
+
+[8] 화자 타입: PLAYER
+    화자: 유정석 (과장)
+    화자 표시 HTML: <span class="character-yoojeongseok">유정석</span>
+    대사: (봉투 하나를 집어 들며) 희철에게. 이건 제가 받겠습니다.
+
+[9] 화자 타입: DIRECTIVE
+    담당 플레이어: 정준희 (사원)
+    대사: 서랍에는 봉투 한 통이 남는다. '두환 형님께'.
+
+[10] 화자 타입: PLAYER
+    화자: 정형미 (차장)
+    화자 표시 HTML: <span class="character-jeonghyeongmi">정형미</span>
+    대사: (봉투를 집어 들며) 두환 회장님께 가는 거네요. 이건 제가 전해 드릴게요.
+
+[11] 화자 타입: DIRECTIVE
+    담당 플레이어: 유정석 (과장)
+    대사: 아무도 대꾸하지 않는다. <span class="character-jeonghyeongmi">정형미</span>는 봉투를 코트 안주머니에 넣는다.
+
+[12] 화자 타입: DIRECTIVE
+    담당 플레이어: 정형미 (차장)
+    대사: <span class="character-jeongjunhee">정준희</span>가 겉봉 끝을 잡고 뜯으려다 손을 멈춘다. 위층 어딘가에서 무언가 끌리는 소리가 난다.
+
+[13] 화자 타입: PLAYER
+    화자: 노형철 (대리)
+    화자 표시 HTML: <span class="character-nohyeongcheol">노형철</span>
+    대사: (목소리를 낮추며) 읽는 건 나가서 합시다. 지금은 정할 걸 먼저 정해야 합니다.
+
+[14] 화자 타입: DIRECTIVE
+    담당 플레이어: 박혜수 (부장)
+    대사: 경찰이 오면 다섯은 한 사람씩 그날 밤의 일을 말하게 된다. <span class="character-hadohoon">하도훈</span>을 죽인 사람으로 누구를 말할지는 각자 마음속으로 정해 둔다.
