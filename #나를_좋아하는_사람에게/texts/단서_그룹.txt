@@ -3,7 +3,7 @@
 ※ 그룹 번호는 게임보드에 보이는 순서다. 최근에 열리는 단서가 위에 오도록, 나중 단계의 그룹일수록 번호가 작다.
 ※ 설명은 조별과제 단서 그룹 가이드를 따른다. 건조하고 간결하게 쓰고, 단서의 구체적인 내용이나 추리 지점을 암시하지 않으며, 단서의 물리적 유형 위주로 적는다.
 ※ GroupID는 DB 등록 때 채운다.
-※ 이미지생성용 프롬프트(2026-12-04): 게임보드에서 그룹 이미지는 작은 정사각 썸네일, 흐리게 깔리는 구역 배경, 그룹 안내 창의 큰 이미지로 쓰인다. 그래서 16:9로 만들고 주 피사체를 크고 가운데에 두며 사람은 넣지 않는다(게화 방식). 화풍과 빛은 이미지_화풍_시험_프롬프트.txt를 따른다. 1층·2층과 인물 그룹은 조사 1단계에 열리므로 빛 B, 옥상과 1.5층은 장면 2·3 뒤라 빛 C.
+※ 이미지생성용 프롬프트(2026-12-04): 게임보드에서 그룹 이미지는 작은 정사각 썸네일, 흐리게 깔리는 구역 배경, 그룹 안내 창의 큰 이미지로 쓰인다. 그래서 16:9로 만들고 주 피사체를 크고 가운데에 두며 사람은 넣지 않는다(게화 방식). 화풍과 빛은 이미지_화풍_시험_프롬프트.txt를 따른다. 1층·2층과 인물 그룹은 조사 1단계에 열리므로 빛 B, 옥상과 1.5층은 장면 3·3 뒤라 빛 C.
   다섯 역할의 인물 그룹은 새로 그리지 않고 확대 전의 처음 역할 이미지를 그대로 쓴다(2026-12-04 사용자 지정, DB 등록 완료). 하도훈·심용택 그룹은 다섯 역할 이미지와 같은 구도(1:1, 앉은 상반신, 주변 공간이 보이는 거리, 빛 A)로 새로 그렸다. 장소 그룹 넷은 장소 레퍼런스 이미지(L8, L7, L2, L4)를 그대로 쓴다. 11개 그룹 모두 DB 등록 완료(2026-12-04). 그룹 이미지 파일은 images/groups/에 "그룹번호_그룹이름.png"로 둔다. 단서로 나오는 물건(시신, 담배꽁초, 마스크, 허리띠, 텀블러, 공구상자, 화분, 수첩, 사다리, 봉투, 층별 안내 화면, 난간 고리 등)은 넣지 않는다.
   참고 이미지는 이미지_레퍼런스_프롬프트.txt의 쓰는 법대로 장소 레퍼런스(첫째) + 화풍 참고(둘째)를 넣는다. 각 그룹의 "참고 이미지" 줄을 따른다.
 ※ 2026-11-18 개편: 장소 그룹은 1층, 2층, 옥상, 1.5층으로만 두고 단서 이름은 "그룹#번호"로 붙인다(이름만 보고 내용을 짐작하지 못하게). 인물 그룹은 "{이름}에 대하여#번호"로 붙이고, 그 사람이나 그 사람의 자리를 조사해서 나오는 단서만 둔다. 퍼즐 카드인 층별 안내 화면과 고리를 쓸 방법은 단계 안내문이 이름을 부르므로 이름을 남긴다.
@@ -95,22 +95,22 @@ GroupID : (DB 등록 시)
 - 참고 이미지: L4_사료관리팀_사무실 + NPC_하도훈 + groups/09_유정석에_대하여
 - 이미지생성용 프롬프트: Use the first reference image as the exact room: keep its layout, materials, windows and furniture. Use the second reference image for the man's face, hair and clothes. Use the third reference image for the framing, camera distance and painting style. Square aspect ratio, 1:1. Seated upper-body portrait (chest-to-waist up) seen from a little farther away so that the office around him is clearly visible, three-quarter view, subject centered in the frame with the face in the upper middle, seated in a dark office chair at his desk in the second-floor archive team office, the desktop visible at the bottom of the frame and the sage-green windows with the deep-blue dusk sky behind him. A small, slim young Korean office worker in his late 20s (28 years old) with a plain, ordinary face, short neat black hair and monolid eyes. His head and gaze are turned slightly toward the right side of the frame, with a faint, eager-to-please, slightly awkward polite smile. He wears a plain dark charcoal autumn jacket over a dark long-sleeved shirt, buttoned up, the sleeves reaching his wrists. Both hands rest on the desk near a closed thin folder. The monitor beside him is turned away from the viewer. Nothing else on the desk: no notebook, no phone, no cigarettes, no cups. Early evening dusk in late autumn, warm yellowish ceiling lights, the last deep-blue daylight outside the windows, quiet tension. Semi-realistic digital painting, painterly brushwork, natural muted palette, subtle film grain. No text, no letters, no words, no readable numbers.
 
-6. 심용택에 대하여
+6. 심용택의 증언
 GroupID : (DB 등록 시)
 단서 목록: 
-- 심용택에 대하여#1 (G8)
-- 심용택에 대하여#2 (G6)
-- 심용택에 대하여#3 (G7)
-- 심용택에 대하여#4 (G9)
-- 심용택에 대하여#5 (G10)
-- 심용택에 대하여#6 (G2)
-- 심용택에 대하여#7 (G3)
-- 심용택에 대하여#8 (G4)
-- 심용택에 대하여#9 (G5)
-- 심용택에 대하여#10 (A15, 2026-12-11 하도훈에 대하여#5에서 옮김)
+- 심용택의 증언#1 (G8)
+- 심용택의 증언#2 (G6)
+- 심용택의 증언#4 (G7)
+- 심용택의 증언#5 (G9)
+- 심용택의 증언#3 (G10)
+- 심용택의 증언#6 (G2)
+- 심용택의 증언#7 (G3)
+- 심용택의 증언#8 (G4)
+- 심용택의 증언#9 (G5)
+- 심용택의 증언#10 (A15, 2026-12-11 하도훈에 대하여#5에서 옮김)
 설명: 
 <div class="story-content">
-  <p>경비원 심용택의 겉모습과 증언 단서</p>
+  <p>경비원 심용택에게서 들은 증언</p>
 </div>
 - 그룹 이미지: https://res.cloudinary.com/dkzctfx9z/image/upload/v1796377976/murdex/images/7f71ed57-6b1d-4e54-9921-a11be7f511b6/clue_group/c6047a2e-222c-4f0e-b031-f639619888c0/file_rwpvmq.jpg (images/groups/06_심용택에_대하여.png, 아래 프롬프트로 다시 그렸다. 2026-12-04)
 - 참고 이미지: NPC_심용택 + groups/09_유정석에_대하여

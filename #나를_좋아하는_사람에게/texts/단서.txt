@@ -2,874 +2,558 @@
 
 StoryID : 7f71ed57-6b1d-4e54-9921-a11be7f511b6
 
-※ 단서_목록.txt 기준 단서 문서. 조사 1~3단계를 작성했다(2026-11-03 초안, 사용자 검토 전, DB 미등록). clueId, variantId, groupId는 DB 등록 때 채운다. 이미지 프롬프트는 화풍을 정한 뒤 쓴다.
+※ 단서_목록.txt 기준 단서 문서. 조사 1~3단계를 작성했다(2026-11-03 초안, 사용자 검토 전, DB 미등록). clueId, variantId, groupId는 DB에 등록된 값이다(2026-12-11 채움).
+※ 이미지생성용 프롬프트(2026-12-11): 비율 16:9. 게임 카드는 3:4로 잘려 흐리게 깔리고 상세 창에서는 전체가 보이므로 주 피사체를 크고 가운데에 둔다. 화풍과 빛은 이미지_화풍_시험_프롬프트.txt를 따른다(조사 1단계 빛 B, 옥상 빛 C, 1.5층은 빛 C에 낡은 형광등). "레퍼런스"는 이미지_레퍼런스_프롬프트.txt의 쓰는 법대로 장소 레퍼런스(첫째)와 L1_회의실(화풍, 둘째)이다. 탕비실은 레퍼런스가 없어 삽화 02_장면1_탕비실을 쓰고, 회의실 단서는 L1 하나로 공간과 화풍을 함께 잡는다. 모든 단서는 물건 하나를 가까이 찍는 구도로 그린다. 방 전체가 나오면 생성기가 레퍼런스의 배치를 바꿔 버리므로(2026-12-11 층별 안내 화면이 동상 자리에 생김), 레퍼런스는 재질과 빛만 따르게 한다("materials, colors and lighting"). 단서 글에 적힌 사실까지만 그리고, 사람 얼굴·피·상처·흉기는 넣지 않으며, 글자와 숫자는 읽히지 않게 한다. 잠긴 단서는 풀기 전에도 같은 그림이 보이므로 잠긴 물건만 그린다. 도면 4장은 이미 이미지가 있어 프롬프트가 없다. 만든 그림은 images/clues/에 "파일명.png"로 두고, 업로드 뒤 주소를 "이미지" 칸에 적는다.
 ※ 공개 단서, 코드 진행 단서는 획득 가능 여부 N으로 둔다. 플랫폼에서 N은 보드에 남아, 앞면이면 처음부터 보이고 뒷면이면 첫 조사자가 AP를 쓰거나 코드에 성공하는 순간 전원에게 공개된다(게화 지도 단서와 같은 방식, investigate_clue_use_case 확인).
 ※ 페어플레이 원칙(내용/HTML 필드): 관찰 가능한 사실만 제공하고, 결론·동기·정체에 대한 어떤 단정도 서술자가 대신 내리지 않는다. 신원 라벨과 수식을 붙이지 않는다. 한 건으로 결론이 나지 않게 한다. 동기를 지워 주는 단서는 만들지 않는다.
-※ AP: AP는 시간을 쓰는 느낌이므로 조사 1단계 단서는 소모 AP 1을 기본으로 한다(사용자 지정). 예외는 둘이다. 하도훈의 시신은 모두 함께 발견했으므로 공개하고, 층별 안내 화면은 진행이 막히지 않게 AP 0으로 둔다(비밀코드는 그대로 풀어야 한다). 비밀코드가 걸린 단서 6개(W1~W5, A5)도 AP 0이다. AP를 남겨야 남의 잠긴 단서를 열 수 있다는 생각을 하기 어렵기 때문이다(2026-12-04 사용자 지정). 그래서 AP를 쓰는 단서는 40개다. 역할당 9 AP(5명 합계 45). 단서 40 + 전원 엿보기 5 = 45로 딱 맞는다. 경찰 신고(노형철, 정준희, 유정석, AP 1)를 하면 그만큼 단서나 엿보기를 포기해야 한다(2026-12-04 사용자 지정, 10에서 9로 내림). 강제 공개 단서는 없다. 조사 2단계에는 AP가 없다. 조사 3단계는 역할당 2 AP(합계 10)이고 AP를 쓰는 단서도 10개라 남지 않는다. 엿보기를 하면 그만큼 단서를 포기해야 한다(2026-12-04 사용자 지정, 3에서 2로 내림). 사람에 관한 단서는 "누구에 대하여"로 묶고, 역할 묶음의 단서는 당사자가 조사할 수 없다(역할 제한 ALLOWED_ROLE, 사용자 지정). 하도훈과 심용택 묶음 안의 수첩 메모와 증언도 그 메모·증언이 가리키는 역할은 조사할 수 없다. 나머지는 누구나 조사할 수 있다. 액션은 역할액션_공통.txt.
+※ AP: AP는 시간을 쓰는 느낌이므로 조사 1단계 단서는 소모 AP 1을 기본으로 한다(사용자 지정). 예외는 둘이다. 하도훈의 시신은 모두 함께 발견했으므로 공개하고, 층별 안내 화면은 진행이 막히지 않게 AP 0으로 둔다(비밀코드는 그대로 풀어야 한다). 비밀코드가 걸린 단서 6개(W1~W5, A5)도 AP 0이다. AP를 남겨야 남의 잠긴 단서를 열 수 있다는 생각을 하기 어렵기 때문이다(2026-12-04 사용자 지정). 그래서 AP를 쓰는 단서는 40개다. 역할당 9 AP(5명 합계 45). 단서 40 + 전원 엿보기 5 = 45로 딱 맞는다. 경찰 신고(노형철, 정준희, 유정석, AP 1)를 하면 그만큼 단서나 엿보기를 포기해야 한다(2026-12-04 사용자 지정, 10에서 9로 내림). 강제 공개 단서는 없다. 조사 3단계에는 AP가 없다. 조사 4단계는 역할당 2 AP(합계 10)이고 AP를 쓰는 단서도 10개라 남지 않는다. 엿보기를 하면 그만큼 단서를 포기해야 한다(2026-12-04 사용자 지정, 3에서 2로 내림). 사람에 관한 단서는 "누구에 대하여"로 묶고, 역할 묶음의 단서는 당사자가 조사할 수 없다(역할 제한 ALLOWED_ROLE, 사용자 지정). 하도훈과 심용택 묶음 안의 수첩 메모와 증언도 그 메모·증언이 가리키는 역할은 조사할 수 없다. 나머지는 누구나 조사할 수 있다. 액션은 역할액션_공통.txt.
 
 ---
 
 ## 조사 1단계 [건물 1·2층]
 
 
-[clue_06]
-코드 : H1
-이름 : 박혜수에 대하여#1
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 관찰
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 710
-중요도 : 보통
-핵심 단서 여부 : N
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : Y
-획득 조건 내용 : 정형미/유정석/노형철/정준희만 조사 가능
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 박혜수
-의도 : 19:55 뒤 화장실에 다녀왔다는 흔적. E1과 맞물린다. 스스로 볼 수 없는 외형이라 본인은 조사할 수 없다.
-내용 :
-박혜수의 소맷단이 젖어 있다.
-HTML :
-<div class="story-content">
-  <p>박혜수의 소맷단이 젖어 있다.</p>
-</div>
-단서 그룹 : 박혜수에 대하여
-
-
-[clue_07]
-코드 : W1
-이름 : 박혜수에 대하여#2
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 물증
+[clue_01]
+코드 : F4
+이름 : 1.5층 도면
+clueId : 3a7eaa50-d3c9-4290-bb50-b365251ee181
+variantId : a3dff5e3-99ca-4e2e-b712-6252c87e623a
+이미지 : https://res.cloudinary.com/dkzctfx9z/image/upload/v1795708381/murdex/images/7f71ed57-6b1d-4e54-9921-a11be7f511b6/clue_variant/c6047a2e-222c-4f0e-b031-f639619888c0/file_eyhl45.jpg (images/도면도_1.5층.png)
+groupId : 142d487c-e967-53d5-8bf0-ef88448e5d41
+유형 : 기록
 단계 : [조사 1단계]
 소모AP : 0
-정렬순서 : 720
+정렬순서 : 311
 중요도 : 높음
-핵심 단서 여부 : Y
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : Y
-획득 조건 내용 : 정형미/유정석/노형철/정준희만 조사 가능. 비밀코드 02028 입력. 잠금 번호는 소유자의 사번.
-비밀코드 목록 : 02028
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 박혜수
-의도 : 18:20 통화(A5)와 옛 결재 서류를 보여 준다. 소방수라는 말은 쓰지 않으며 조사 3단계의 M1, M3, N6과 합쳐야 이 지출의 정체가 드러난다. 내일 상담은 장면 3의 명함으로 옮겼다(박혜수 쏠림 완화). 번호 추리: 실마리의 "영업본부"에서 게시판 R4(2008년 영업본부 인사, 02028 박혜수)로 이어진다. 사원증 사진 실마리는 답이 바로 보여 바꿨다(2026-11-11 사용자 지정, 박혜수 쏠림 완화).
-질문 HTML :
-<div class="story-content">
-  <p>박혜수의 휴대폰이 잠겨 있다. 숫자 5자리를 넣어야 한다.</p>
-  <p>잠금 화면 배경은 단체 사진이다. 사진 속 현수막에 "2003 영업본부 워크숍"이라고 적혀 있다.</p>
-</div>
-내용 :
-박혜수의 휴대폰이다. 오늘 통화 기록에 18:20 발신 1건이 있다. 상대는 010-XXXX-2916이다. 저장되지 않은 번호다. 사진첩에 옛 결재 서류를 찍은 사진이 있다. 날짜는 2012년 9월과 2024년 3월이다. 지출 명목은 둘 다 "소방 안전 특별 점검비", 지급처는 "한결안전관리"다. 결재자 칸은 가려져 있다.
-HTML :
-<div class="story-content">
-  <div class="script-direction">박혜수의 휴대폰을 열어 보았다.</div>
-  <div class="divider-gold"></div>
-  <div class="clue-screen">
-    <div class="screen-head">통화 기록 · 오늘</div>
-    <p>18:20 발신 · 010-XXXX-2916</p>
-  </div>
-  <p>저장되지 않은 번호다.</p>
-  <p>사진첩에 옛 결재 서류를 찍은 사진이 있다. 결재자 칸은 가려져 있다.</p>
-  <div class="clue-paper">
-    <p>2012년 9월 · 지출 명목: 소방 안전 특별 점검비 · 지급처: 한결안전관리</p>
-    <p>2024년 3월 · 지출 명목: 소방 안전 특별 점검비 · 지급처: 한결안전관리</p>
-  </div>
-</div>
-단서 그룹 : 박혜수에 대하여
-
-
-[clue_H3]
-코드 : H3
-이름 : 박혜수에 대하여#3
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 물증
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 730
-중요도 : 보통
 핵심 단서 여부 : N
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : Y
-획득 조건 내용 : 정형미/유정석/노형철/정준희만 조사 가능
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 박혜수
-의도 : 박혜수가 "담배를 피우러 나갔다"고 한 말과 어긋난다. 오늘 한 대도 피우지 않았다는 것(비밀 "오늘 2층에 있었던 일")과 맞물린다. G10(재떨이 꽁초 두 개)과 합치면 19:55 외출의 목적이 담배가 아니었다는 데 닿는다(2026-11-26 사용자 지정, 변호사 명함에서 바꿈. 명함은 장면 3에 그대로 나온다).
-내용 :
-박혜수의 핸드백에 담뱃갑이 하나 있다. 포장을 뜯지 않은 그대로다.
-HTML :
-<div class="story-content">
-  <p>박혜수의 핸드백에 담뱃갑이 하나 있다. 포장을 뜯지 않은 그대로다.</p>
-</div>
-단서 그룹 : 박혜수에 대하여
-
-
-[clue_08]
-코드 : J1
-이름 : 정형미에 대하여#1
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 관찰
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 810
-중요도 : 높음
-핵심 단서 여부 : Y
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : Y
-획득 조건 내용 : 박혜수/유정석/노형철/정준희만 조사 가능
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 정형미
-의도 : 장면 3의 허리띠, R27과 맞물린다. 먼지의 정체는 쓰지 않는다. 스스로 볼 수 없는 외형이라 본인은 조사할 수 없다.
-내용 :
-정형미의 마스크 겉면 가운데에 먼지가 묻은 듯한 자국이 있다.
-HTML :
-<div class="story-content">
-  <p>정형미의 마스크 겉면 가운데에 먼지가 묻은 듯한 자국이 있다.</p>
-</div>
-단서 그룹 : 정형미에 대하여
-
-
-[clue_09]
-코드 : G2
-이름 : 심용택에 대하여#6
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 증언
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 660
-중요도 : 보통
-핵심 단서 여부 : N
-교환 가능 여부 : Y
-획득 가능 여부 : Y
+교환 가능 여부 : N
+획득 가능 여부 : N
 획득 조건 존재 여부 : N
-획득 조건 내용 : 없음(2026-12-03 사용자 지정: 누구나 조사 가능)
-시작 표시 상태 : 뒷면
+획득 조건 내용 : 없음
+시작 표시 상태 : 숨김(D4를 풀면 앞면)
 단계 시작시 자동 획득 : N
-관련 : 정형미
-의도 : 정형미가 서쪽 흡연구역을 알고 있었다는 것. G10(재떨이), 유정석의 18:36 증언과 맞물린다. 조사를 일부러 끌었다는 추리는 이 단서에서 빼고, 다른 역할들이 본 교육 영상 장면에 맡긴다(2026-11-17 사용자 지정, 밸런스 조정).
+관련 : 전원
+의도 : 1.5층 도면. 숨겨져 있다가 누군가 층별 안내 화면(D4)에 1.5를 넣어 풀면 그 순간 보드에 앞면으로 놓인다(clue_dependency INVESTIGATE→HIDDEN_TO_FRONT). 여문혁이 숨겨둔 보물지도 같은 것이라 기밀이며 빈칸으로 둔다(2026-11-27 사용자 지정). 퍼즐에서 나오는 카드라 이름 규칙의 예외로 이름을 남긴다.
 내용 :
-"정형미 차장님이 오늘 차에서 내리자마자 주차장 구석에서 담배를 꺼내 무시더라고요. 흡연구역은 서쪽이라고 알려 드렸습니다."
+층별 안내 화면에 1.5층 도면이 뜬다.
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
-  <div class="divider-gold"></div>
-  <div class="clue-speech">
-    <p>정형미 차장님이 오늘 차에서 내리자마자 주차장 구석에서 담배를 꺼내 무시더라고요. 흡연구역은 서쪽이라고 알려 드렸습니다.</p>
-  </div>
+  <p>층별 안내 화면에 1.5층 도면이 뜬다.</p>
 </div>
-단서 그룹 : 심용택에 대하여
+단서 그룹 : 1층
 
 
-[clue_10]
-코드 : A15
-이름 : 심용택에 대하여#10
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+[clue_02]
+코드 : C1
+이름 : 1층#1
+clueId : 94aecf3d-abd1-5eff-9715-7d481a421e76
+variantId : 32b40613-614b-5807-9f08-d2af85c4f260
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 증언
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 700
-중요도 : 보통
-핵심 단서 여부 : N
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음(2026-12-03 사용자 지정: 누구나 조사 가능)
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 정형미
-의도 : 다른 역할처럼 정형미에게도 겉보기 동기를 준다(사용자 지정). W2와 맞물린다. 실제로 정형미는 그를 신경 쓰지 않았다. 2026-12-11 하도훈의 수첩 메모(옛 하도훈에 대하여#5)를 경비원 증언으로 옮겼다(사용자 지정: 퇴근 직전에 수첩에 적는 것이 어색함). 경비실은 건물 안이 보이지 않으므로 차로 나가던 하도훈이 경비실 앞에서 한 말을 전한다. 코드 A15와 DB 레코드는 그대로 쓴다.
-내용 :
-"하도훈 주임이 여섯 시 다 돼서 차를 몰고 나가다가 경비실 앞에서 창문을 내리더라고요." "1층 복도에서 정형미 차장님하고 부딪혀서 쏟아진 서류를 주워 드렸답니다. 그게 고충 상담 기록이었다고 하더군요."
-HTML :
-<div class="story-content">
-  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
-  <div class="divider-gold"></div>
-  <div class="clue-speech">
-    <p>하도훈 주임이 여섯 시 다 돼서 차를 몰고 나가다가 경비실 앞에서 창문을 내리더라고요.</p>
-    <p>1층 복도에서 정형미 차장님하고 부딪혀서 쏟아진 서류를 주워 드렸답니다. 그게 고충 상담 기록이었다고 하더군요.</p>
-  </div>
-</div>
-단서 그룹 : 심용택에 대하여
-
-
-[clue_11]
-코드 : W2
-이름 : 정형미에 대하여#3
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 물증
-단계 : [조사 1단계]
-소모AP : 0
-정렬순서 : 830
-중요도 : 높음
-핵심 단서 여부 : Y
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : Y
-획득 조건 내용 : 박혜수/유정석/노형철/정준희만 조사 가능. 비밀코드 01002 입력. 번호는 유희철의 사번.
-비밀코드 목록 : 01002
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 정형미
-의도 : 정형미가 교육 영상을 틀던 노트북이다. 오늘 일을 말해 주는 것은 넣지 않는다(범인을 바로 가리키지 않게). 동기와 과거의 배신만 보인다. 맞물림: R15, R24. 번호 추리: R1, R2(다001→01002), R29("은사님" 유희철), R14, R16.
-질문 HTML :
-<div class="story-content">
-  <p>정형미의 노트북이 잠겨 있다. 비밀번호는 숫자 5자리다.</p>
-  <div class="clue-screen">
-    <div class="screen-head">로그인</div>
-    <p>비밀번호 힌트: 은사님</p>
-  </div>
-</div>
-내용 :
-정형미의 노트북에 2013년 고충 상담 기록 파일이 들어 있다. 상담자 칸에 재무본부 권세영. 함께 저장된 메모: "제보 자료와 제보자 이름, 회장님께 직접 보고함."
-HTML :
-<div class="story-content">
-  <div class="script-direction">정형미의 노트북을 열어 보았다. 2013년 고충 상담 기록 파일이 들어 있다.</div>
-  <div class="divider-gold"></div>
-  <div class="clue-screen">
-    <div class="screen-head">고충 상담 기록 · 2013</div>
-    <p>상담자: 재무본부 권세영</p>
-    <div class="screen-head">함께 저장된 메모</div>
-    <p>제보 자료와 제보자 이름, 회장님께 직접 보고함.</p>
-  </div>
-</div>
-단서 그룹 : 정형미에 대하여
-
-
-[clue_J2]
-코드 : J2
-이름 : 정형미에 대하여#2
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 물증
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 820
-중요도 : 보통
-핵심 단서 여부 : N
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : Y
-획득 조건 내용 : 박혜수/유정석/노형철/정준희만 조사 가능
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 정형미
-의도 : 시신이 발견된 뒤 회장이 정형미에게 연락했다는 것. 박혜수가 회장에게 전화로 보고한 직후다. 정형미가 회장과 직접 통한다는 것, 조사 내내 휴대폰을 자주 들여다봤다는 다른 역할들의 진술과 맞물린다. 메시지 내용은 쓰지 않는다. 19:58 회신은 그녀가 그 자리에서 읽어 알림으로 남지 않는다(2026-11-26 사용자 지정, 서류 가방에서 바꿈. 범행 방법은 드러내지 않는다).
-내용 :
-정형미의 휴대폰 잠금 화면에 알림이 하나 떠 있다. "회장님 · 20:21 · 새 메시지 1건". 내용은 가려져 있다.
-HTML :
-<div class="story-content">
-  <div class="script-direction">정형미의 휴대폰 잠금 화면에 알림이 하나 떠 있다.</div>
-  <div class="divider-gold"></div>
-  <div class="clue-screen">
-    <p>회장님 · 20:21 · 새 메시지 1건</p>
-  </div>
-  <p>내용은 가려져 있다.</p>
-</div>
-단서 그룹 : 정형미에 대하여
-
-
-[clue_12]
-코드 : P7
-이름 : 유정석에 대하여#1
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 관찰
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 910
-중요도 : 보통
-핵심 단서 여부 : N
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : Y
-획득 조건 내용 : 박혜수/정형미/노형철/정준희만 조사 가능
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 유정석
-의도 : 박혜수의 젖은 소맷단(H1)처럼 피를 씻은 흔적으로 보이게 한다. 실제로는 20:04쯤 통화를 끊고 1층 남자화장실에서 세수를 하다 젖었다. 통화 중 쏟은 눈물을 감추려던 것이다(2026-11-26 사용자 지정, 통화 기록에서 바꿈. 알리바이를 대신 증명해 주는 단서는 두지 않는다).
-내용 :
-유정석의 셔츠 소맷부리가 젖어 있다.
-HTML :
-<div class="story-content">
-  <p>유정석의 셔츠 소맷부리가 젖어 있다.</p>
-</div>
-단서 그룹 : 유정석에 대하여
-
-
-[clue_13]
-코드 : A7
-이름 : 하도훈에 대하여#5
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
+groupId : 142d487c-e967-53d5-8bf0-ef88448e5d41
 유형 : 기록
 단계 : [조사 1단계]
 소모AP : 1
-정렬순서 : 550
-중요도 : 보통
-핵심 단서 여부 : N
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음(2026-12-03 사용자 지정: 누구나 조사 가능)
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 유정석
-의도 : 유정석의 동기를 심는다. 풀어 주는 내용은 넣지 않는다(사용자 지정).
-내용 :
-하도훈의 업무 수첩 한 쪽에 메모가 적혀 있고 인사 발령 출력본이 끼워져 있다. "팀장 사번 01. 2년 만에 팀장. 누가 밀어줬나"
-HTML :
-<div class="story-content">
-  <div class="script-direction">하도훈의 업무 수첩 한 쪽에 적힌 메모다. 인사 발령 출력본이 끼워져 있다.</div>
-  <div class="divider-gold"></div>
-  <div class="clue-hand hand-pen">
-    <p>팀장 사번 01. 2년 만에 팀장. 누가 밀어줬나</p>
-  </div>
-</div>
-단서 그룹 : 하도훈에 대하여
-
-
-[clue_14]
-코드 : A10
-이름 : 유정석에 대하여#2
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 물증
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 920
-중요도 : 보통
-핵심 단서 여부 : N
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : Y
-획득 조건 내용 : 박혜수/정형미/노형철/정준희만 조사 가능
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 유정석
-의도 : 출력본은 A3의 번호와 합쳐 유정석이 하도훈의 뒷담화를 알고 있었다는 동기가 된다. 누가 썼는지는 적지 않는다.
-내용 :
-유정석의 책상 서랍에 접힌 종이 한 장이 들어 있다. 익명 라운지 글 "우리 새 팀장 한 달 보고"를 출력한 것으로, 작성자 ID 익명7315에 동그라미가 쳐져 있다.
-HTML :
-<div class="story-content">
-  <div class="script-direction">유정석의 책상 서랍에 접힌 종이 한 장이 들어 있다. 익명 라운지 글을 출력한 것이다. 작성자 ID에 동그라미가 쳐져 있다.</div>
-  <div class="divider-gold"></div>
-  <div class="clue-paper">
-    <div class="paper-head">익명 라운지</div>
-    <p>우리 새 팀장 한 달 보고</p>
-    <p>작성자: <span class="circled">익명7315</span></p>
-  </div>
-</div>
-단서 그룹 : 유정석에 대하여
-
-[clue_15]
-코드 : A13
-이름 : 유정석에 대하여#3
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 물증
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 930
-중요도 : 보통
-핵심 단서 여부 : N
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : Y
-획득 조건 내용 : 박혜수/정형미/노형철/정준희만 조사 가능
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 유정석
-의도 : 둔기로 오해할 수 있는 사무실 물건. 유정석이 취미로 가꾸는 화분이다. 범행과 무관하다. 흙 위 조약돌로 둔기를 착각하게 하고, 조약돌로 내리친 뒤 창밖 화단으로 떨어뜨렸다는 착각까지 열어 둔다(2026-11-26 사용자 지정). 피 묻은 돌은 없다. 빈자리나 사라진 돌 같은 표시는 두지 않는다. 돌 크기는 적지 않고 플레이어가 상상하게 둔다.
-내용 :
-유정석의 자리 뒤 선반에 화분이 여러 개 놓여 있다. 흙 위에 조약돌이 깔려 있다.
-HTML :
-<div class="story-content">
-  <p>유정석의 자리 뒤 선반에 화분이 여러 개 놓여 있다. 흙 위에 조약돌이 깔려 있다.</p>
-</div>
-단서 그룹 : 유정석에 대하여
-
-[clue_16]
-코드 : G3
-이름 : 심용택에 대하여#7
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 증언
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 670
-중요도 : 보통
-핵심 단서 여부 : N
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음(2026-12-03 사용자 지정: 누구나 조사 가능)
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 유정석
-의도 : 하도훈이 탕비실 창가에서 담배를 피우다 꽁초를 창 아래 화단에 버리는 버릇이 있었다는 것, 유정석이 그 버릇을 들어 알았다는 것. 그 창가에 하도훈이 서 있곤 했다는 것을 누가 알았는지 생각하게 한다. 2026-12-11 옛 "탕비실 창으로 주차장 쪽에 꽁초를 튕긴다"는 창 바로 아래가 화단이라 오류여서 고쳤다(사용자 지정). 노형철 차 오해는 G4 다툼과 옥상 R-1의 깨진 앞유리로 선다. 앞유리 얘기는 하지 않는다(2026-11-30 사용자 지정, 옛 "유정석 차가 세 시에 들어옴"은 폐기).
-내용 :
-"하도훈 주임이 탕비실 창가에서 담배를 피우다가 꽁초를 바로 아래 화단에 버리는 걸 몇 번 봤습니다. 유정석 팀장님께 말씀드린 적도 있습니다."
-HTML :
-<div class="story-content">
-  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
-  <div class="divider-gold"></div>
-  <div class="clue-speech">
-    <p>하도훈 주임이 탕비실 창가에서 담배를 피우다가 꽁초를 바로 아래 화단에 버리는 걸 몇 번 봤습니다. 유정석 팀장님께 말씀드린 적도 있습니다.</p>
-  </div>
-</div>
-단서 그룹 : 심용택에 대하여
-
-
-[clue_17]
-코드 : W3
-이름 : 유정석에 대하여#4
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 물증
-단계 : [조사 1단계]
-소모AP : 0
-정렬순서 : 940
+정렬순서 : 320
 중요도 : 높음
 핵심 단서 여부 : Y
 교환 가능 여부 : Y
 획득 가능 여부 : Y
-획득 조건 존재 여부 : Y
-획득 조건 내용 : 박혜수/정형미/노형철/정준희만 조사 가능. 비밀코드 1012 입력. 번호는 유정석의 생일.
-비밀코드 목록 : 1012
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 유정석
-의도 : 유희철의 아들이라는 것과 아버지의 실종. 여문혁과 같은 날이라는 연결은 G9와 조사 3단계 M2로 미루려고 날짜를 적지 않았다. 번호 추리: R7, F105.
-질문 HTML :
-<div class="story-content">
-  <p>유정석의 캐비닛이 잠겨 있다. 숫자 4자리를 넣어야 한다.</p>
-  <p>자물쇠 옆에 작은 케이크 스티커가 붙어 있다.</p>
-</div>
-내용 :
-유정석의 캐비닛에 가족관계증명서가 들어 있다. 본인 유정석, 부 유희철. 유희철의 실종 신고 서류가 함께 있다.
-HTML :
-<div class="story-content">
-  <div class="script-direction">유정석의 캐비닛을 열어 보았다.</div>
-  <div class="divider-gold"></div>
-  <p>가족관계증명서가 들어 있다.</p>
-  <div class="clue-paper">
-    <div class="paper-head">가족관계증명서</div>
-    <p>본인: 유정석</p>
-    <p>부: 유희철</p>
-  </div>
-  <p>유희철의 실종 신고 서류가 함께 있다.</p>
-</div>
-단서 그룹 : 유정석에 대하여
-
-
-[clue_18]
-코드 : A9
-이름 : 하도훈에 대하여#6
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 기록
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 560
-중요도 : 보통
-핵심 단서 여부 : N
-교환 가능 여부 : Y
-획득 가능 여부 : Y
 획득 조건 존재 여부 : N
-획득 조건 내용 : 없음(2026-12-03 사용자 지정: 누구나 조사 가능)
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 노형철
-의도 : 노형철의 동기를 심는다. W4, G4와 맞물린다.
-내용 :
-하도훈의 업무 수첩 한 쪽에 메모가 적혀 있다. "형철이 책상 서랍은 왜 늘 잠겨 있나." "단체방 그 글, 어디서 본 것 같다. 여 팀장님 서랍? 22일 조사 때 형철이한테 물어볼까."
-HTML :
-<div class="story-content">
-  <div class="script-direction">하도훈의 업무 수첩 한 쪽에 적힌 메모다.</div>
-  <div class="divider-gold"></div>
-  <div class="clue-hand hand-pen">
-    <p>형철이 책상 서랍은 왜 늘 잠겨 있나.</p>
-    <p>단체방 그 글, 어디서 본 것 같다. 여 팀장님 서랍? 22일 조사 때 형철이한테 물어볼까.</p>
-  </div>
-</div>
-단서 그룹 : 하도훈에 대하여
-
-
-[clue_19]
-코드 : A12
-이름 : 노형철에 대하여#1
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 물증
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 1010
-중요도 : 보통
-핵심 단서 여부 : N
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : Y
-획득 조건 내용 : 박혜수/정형미/유정석/정준희만 조사 가능
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 노형철
-의도 : 둔기로 오해할 수 있는 사무실 물건. A1의 상처 크기와 맞춰 볼 수 있다. 범행과 무관하다. 가짜 흉기라 겉이 깨끗하다는 것까지 적는다(2026-12-11 사용자 지정).
-내용 :
-노형철의 책상 위에 스테인리스 텀블러가 있다. 겉은 깨끗한 편이다.
-HTML :
-<div class="story-content">
-  <p>노형철의 책상 위에 스테인리스 텀블러가 있다. 겉은 깨끗한 편이다.</p>
-</div>
-단서 그룹 : 노형철에 대하여
-
-
-[clue_20]
-코드 : G4
-이름 : 심용택에 대하여#8
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 증언
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 680
-중요도 : 보통
-핵심 단서 여부 : N
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음(2026-12-03 사용자 지정: 누구나 조사 가능)
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 노형철
-의도 : 언쟁의 내용은 모른다. A9와 맞물려 노형철의 동기로 읽힌다. 실제로는 하도훈이 따진 일이다.
-내용 :
-"이번 주에 노형철 대리님과 하도훈 주임이 경비실 앞에서 언성을 높이는 걸 봤습니다. 무슨 얘기인지는 못 들었습니다."
-HTML :
-<div class="story-content">
-  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
-  <div class="divider-gold"></div>
-  <div class="clue-speech">
-    <p>이번 주에 노형철 대리님과 하도훈 주임이 경비실 앞에서 언성을 높이는 걸 봤습니다. 무슨 얘기인지는 못 들었습니다.</p>
-  </div>
-</div>
-단서 그룹 : 심용택에 대하여
-
-
-[clue_21]
-코드 : W4
-이름 : 노형철에 대하여#3
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 물증
-단계 : [조사 1단계]
-소모AP : 0
-정렬순서 : 1030
-중요도 : 높음
-핵심 단서 여부 : Y
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : Y
-획득 조건 내용 : 박혜수/정형미/유정석/정준희만 조사 가능. 비밀코드 05087 입력. 번호는 전임 팀장의 사번.
-비밀코드 목록 : 05087
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 노형철
-의도 : 고백글의 출처와 위협의 존재. 소방수라는 말은 쓰지 않는다. 만년필은 2000년에 근속 20주년이면 1980년 입사자, 곧 창업 멤버의 물건이라는 추리로 여문혁과의 관계를 짐작하게 한다. 누구에게 받았는지는 쓰지 않는다. 번호 추리: 게시판 T1, T3(사료관리팀 전용).
-질문 HTML :
-<div class="story-content">
-  <p>노형철의 책상 서랍이 번호 자물쇠로 잠겨 있다. 숫자 5자리를 맞춰야 한다.</p>
-  <p>자물쇠에 "팀장님 것"이라고 적힌 견출지가 붙어 있다.</p>
-</div>
-내용 :
-노형철의 책상 서랍에 낡은 수첩이 들어 있다. 띄어쓰기 없이 빽빽한 글이 몇 편 있고, 그중 한 편은 단체방의 고백글과 똑같다. 보낸 사람 이름이 없는 인쇄물: "자료를 넘기지 않으면 배임으로 처리한다. 정태호와 같은 최후를 맞고 싶지 않다면 생각을 고쳐라." 여문혁의 이름이 적힌 감사보고서 초안이 함께 있다. 서랍 구석에 낡은 만년필이 케이스에 담겨 있다. 몸통에 "DH상사 근속 20주년 기념 2000"이라고 새겨져 있다.
-HTML :
-<div class="story-content">
-  <div class="script-direction">노형철의 책상 서랍을 열어 보았다.</div>
-  <div class="divider-gold"></div>
-  <p>낡은 수첩이 들어 있다. 띄어쓰기 없이 빽빽한 글이 몇 편 있고, 그중 한 편은 단체방의 고백글과 똑같다.</p>
-  <p>보낸 사람 이름이 없는 인쇄물이 있다.</p>
-  <div class="clue-paper">
-    <p>자료를 넘기지 않으면 배임으로 처리한다. 정태호와 같은 최후를 맞고 싶지 않다면 생각을 고쳐라.</p>
-  </div>
-  <p>여문혁의 이름이 적힌 감사보고서 초안이 함께 있다.</p>
-  <p>서랍 구석에 낡은 만년필이 케이스에 담겨 있다. 몸통에 글자가 새겨져 있다.</p>
-  <div class="clue-plate">
-    <p>DH상사 근속 20주년 기념 2000</p>
-  </div>
-</div>
-단서 그룹 : 노형철에 대하여
-
-
-[clue_68]
-코드 : H2
-이름 : 노형철에 대하여#2
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 물증
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 1020
-중요도 : 보통
-핵심 단서 여부 : N
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : Y
-획득 조건 내용 : 박혜수/정형미/유정석/정준희만 조사 가능
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 노형철
-의도 : 모르고 보면 정준희에게 마음을 전하려고 준비한 선물로 보인다. A8("형철이 말에는 잘 웃는다"), G5와 합치면 하도훈과 노형철이 같은 신입에게 마음을 쓰고 있었다는 의심이 된다. 실제로는 자기 고백글 때문에 소문에 휘말린 정준희에게 사과하려고 사 둔 것이다. 누구에게 줄 것인지는 쓰지 않는다(2026-11-26 사용자 지정, 팔꿈치 페인트에서 바꿈).
-내용 :
-노형철 책상의 아래 서랍에 리본을 묶은 작은 상자가 있다. 상자 안에는 마카롱이 가지런히 들어 있다.
-HTML :
-<div class="story-content">
-  <p>노형철 책상의 아래 서랍에 리본을 묶은 작은 상자가 있다. 상자 안에는 마카롱이 가지런히 들어 있다.</p>
-</div>
-단서 그룹 : 노형철에 대하여
-
-
-[clue_22]
-코드 : A8
-이름 : 하도훈에 대하여#7
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 기록
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 570
-중요도 : 보통
-핵심 단서 여부 : N
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음(2026-12-03 사용자 지정: 누구나 조사 가능)
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 정준희
-의도 : 정준희의 동기를 심는다. B6, G5와 맞물린다. 약점을 쥐었다는 해석은 쓰지 않는다. 말투로 짝사랑이 드러나게 하되 '좋아한다' 같은 말은 직접 쓰지 않는다(2026-11-30 사용자 지정).
-내용 :
-하도훈의 업무 수첩 한 쪽에 메모가 적혀 있다. "준희 씨. 출근 8시쯤. 유자차 좋아함. 22일 18시 1층 진상조사. 괜히 마음고생하겠다." "업무 일지 보니 옛날 자료 좋아하는 듯. 이걸로 말 걸어 볼까." "일지에 2008년 영업본부 인사 자료. 그해 정태호 상무 퇴직. 정 씨라서?" "21일 경비실 앞. 일지 얘기 꺼내니 얼굴이 굳음. 저녁은 거절. 내가 뭘 잘못했나." "형철이 말에는 잘 웃는다. 나한테는 왜." "그 사람한테는 그만하자고 말해야지. 처음부터 눈도장이나 찍으려던 거였잖아."
-HTML :
-<div class="story-content">
-  <div class="script-direction">하도훈의 업무 수첩 한 쪽에 적힌 메모다.</div>
-  <div class="divider-gold"></div>
-  <div class="clue-hand hand-pen">
-    <p>준희 씨. 출근 8시쯤. 유자차 좋아함. 22일 18시 1층 진상조사. 괜히 마음고생하겠다.</p>
-    <p>업무 일지 보니 옛날 자료 좋아하는 듯. 이걸로 말 걸어 볼까.</p>
-    <p>일지에 2008년 영업본부 인사 자료. 그해 정태호 상무 퇴직. 정 씨라서?</p>
-    <p>21일 경비실 앞. 일지 얘기 꺼내니 얼굴이 굳음. 저녁은 거절. 내가 뭘 잘못했나.</p>
-    <p>형철이 말에는 잘 웃는다. 나한테는 왜.</p>
-    <p>그 사람한테는 그만하자고 말해야지. 처음부터 눈도장이나 찍으려던 거였잖아.</p>
-  </div>
-</div>
-단서 그룹 : 하도훈에 대하여
-
-
-[clue_23]
-코드 : A11
-이름 : 정준희에 대하여#1
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 물증
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 1110
-중요도 : 높음
-핵심 단서 여부 : Y
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : Y
-획득 조건 내용 : 박혜수/정형미/유정석/노형철만 조사 가능
+획득 조건 내용 : 없음
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 전원
-의도 : 둔기로 오해할 수 있는 사무실 물건. A1의 상처 크기와 맞춰 볼 수 있다. 범행과 무관하다. 가짜 흉기라 겉이 깨끗하다는 것까지 적는다(2026-12-11 사용자 지정).
+의도 : 실제 천장 높이를 짐작하게 한다. B1과 계산이 어긋나는 출발점. 재단 이름은 게시판 R29로 이어져, 정형미가 회장과 유희철이 뽑은 장학생이라는 것이 드러난다(2026-11-05 사용자 지정). 2026-12-12 안내판을 기증 문구와 장학생 명단으로 바꾸고 높이는 설명문의 작은 표지로 옮겼다(사용자 지정). 명단 42명 가운데 R29의 다섯 명(김민수, 박은지, 이상훈, 정형미, 최유리)이 섞여 있다. 정형미 이름에는 티가 나지 않게 이름 태그를 씌우지 않는다.
 내용 :
-철거 준비로 꺼내 둔 공구상자가 정준희의 책상 옆에 열려 있다. 망치와 드라이버가 들어 있다. 공구들은 낡았지만 깨끗한 편이다.
+창업주 김두환의 동상이다. 한 손을 높이 들고 있고, 손끝이 천장에 닿을 듯하다. 받침대 옆 표지: "높이 2.9m(받침대 포함)". 안내판: "배움의 길을 열어 주신 창업주 김두환 회장님의 뜻을 기립니다. 두환장학재단 장학생 일동" 아래에 장학생 42명의 이름이 작은 글씨로 가나다순으로 적혀 있다(정형미 포함).
 HTML :
 <div class="story-content">
-  <p>철거 준비로 꺼내 둔 공구상자가 정준희의 책상 옆에 열려 있다. 망치와 드라이버가 들어 있다. 공구들은 낡았지만 깨끗한 편이다.</p>
+    <div class="script-direction">1층 전시실에 창업주 김두환의 동상이 서 있다. 한 손을 높이 들고 있고, 손끝이 천장에 닿을 듯하다. 받침대 옆 작은 표지에 "높이 2.9m(받침대 포함)"라고 적혀 있다. 받침대에는 안내판도 붙어 있다.</div>
+  <div class="divider-gold"></div>
+  <div class="clue-plate">
+    <p>배움의 길을 열어 주신 창업주 김두환 회장님의 뜻을 기립니다.</p>
+    <p>두환장학재단 장학생 일동</p>
+    <p style="font-size: 0.72em; line-height: 1.8; opacity: 0.85">강동욱 · 강은주 · 곽민호 · 권수진 · 권혁진 · 김경아 · 김민수 · 김성호 · 남궁준 · 노재명 · 문병철 · 문혜경 · 박미경 · 박상철 · 박은지 · 배성수 · 송기현 · 송은희 · 신동훈 · 안선미 · 오태식 · 유미정 · 유창민 · 윤선영 · 윤재석 · 이상훈 · 이수정 · 이은정 · 이정훈 · 임경희 · 임형준 · 장준호 · 전상우 · 정형미 · 정혜진 · 조성민 · 조현정 · 최영진 · 최유리 · 최은영 · 한승우 · 홍석진</p>
+  </div>
 </div>
-단서 그룹 : 정준희에 대하여
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Low-angle close-up looking straight up along the raised bronze arm of a statue: the bronze hand and fingertips reach up so high that they almost touch the plain ceiling right above them, with only a hand's width of space left. Warm recessed ceiling lights beside the hand. The statue's head and face are out of frame. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L2_전시실, L1_회의실
+이미지 주의: 동상 전체나 전시실을 그리지 않고, 높이 든 손끝과 천장만 가까이 올려다본다. 동상의 얼굴은 넣지 않는다. 안내판 글은 단서 글이 알려 준다.
+
+단서 그룹 : 1층
+파일명 : C1_창업주_동상
 
 
-[clue_24]
-코드 : B6
-이름 : 정준희에 대하여#2
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+[clue_03]
+코드 : C2
+이름 : 1층#2
+clueId : 677672ed-d7e6-55ab-9f4d-a4aa0f6d035d
+variantId : ad99182b-cec5-5035-ba71-6887332bd5c7
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
+groupId : 142d487c-e967-53d5-8bf0-ef88448e5d41
 유형 : 기록
 단계 : [조사 1단계]
 소모AP : 1
-정렬순서 : 1120
-중요도 : 보통
-핵심 단서 여부 : N
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : Y
-획득 조건 내용 : 박혜수/정형미/유정석/노형철만 조사 가능
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 정준희
-의도 : 정준희가 정태호와 이어지는 자료를 뒤졌다는 흔적. 정태호라는 이름은 쓰지 않는다. R1, R4, R6, C2와 맞춰 보면 드러나고, A8과 합치면 하도훈이 이것을 알았다는 동기가 된다.
-내용 :
-문서고 일일 업무 일지다. 담당 정준희. 10/19: 사보 1994년, 사보 2001년, 창업 멤버 사진. 10/20: 2008년 영업본부 인사 자료(대장에는 있으나 자리에 없음).
-HTML :
-<div class="story-content">
-  <div class="script-direction">문서고 일일 업무 일지다.</div>
-  <div class="divider-gold"></div>
-  <div class="clue-paper">
-    <div class="paper-head">담당: 정준희</div>
-    <p>10/19: 사보 1994년, 사보 2001년, 창업 멤버 사진</p>
-    <p>10/20: 2008년 영업본부 인사 자료 (대장에는 있으나 자리에 없음)</p>
-  </div>
-</div>
-단서 그룹 : 정준희에 대하여
-
-
-[clue_25]
-코드 : G5
-이름 : 심용택에 대하여#9
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 증언
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 690
+정렬순서 : 330
 중요도 : 보통
 핵심 단서 여부 : N
 교환 가능 여부 : Y
 획득 가능 여부 : Y
 획득 조건 존재 여부 : N
-획득 조건 내용 : 없음(2026-12-03 사용자 지정: 누구나 조사 가능)
+획득 조건 내용 : 없음
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
-관련 : 정준희
-의도 : A8과 맞물려 정준희의 동기로 읽힌다. 건넨 물건이 유자차라는 것은 쓰지 않는다.
+관련 : 전원
+의도 : R1, W5, P4와 맞춰 보게 한다. 닮았다는 말은 쓰지 않는다. 유희철과 유정석의 관계는 쓰지 않는다.
 내용 :
-"하도훈 주임이 경비실 앞까지 따라 나와서 정준희 씨에게 뭔가를 건네려는 걸 봤습니다. 받지 않고 지나가시더군요."
+네 사람이 함께 찍은 옛 사진이다. 아래에 왼쪽부터 이름이 적혀 있다. 김두환, 여문혁, 정태호, 유희철. 여문혁은 작고 야위었다. 정태호는 키가 크고 턱에 면도 자국이 짙다. 유희철은 마른 편으로 표정이 거의 없다.
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
+  <div class="script-direction">1층 전시실에 네 사람이 함께 찍은 옛 사진이 있다. 아래에 왼쪽부터 이름이 적혀 있다.</div>
   <div class="divider-gold"></div>
-  <div class="clue-speech">
-    <p>하도훈 주임이 경비실 앞까지 따라 나와서 정준희 씨에게 뭔가를 건네려는 걸 봤습니다. 받지 않고 지나가시더군요.</p>
+  <div class="clue-paper">
+    <p>김두환, 여문혁, 정태호, 유희철</p>
   </div>
+  <p>여문혁은 작고 야위었다. 정태호는 키가 크고 턱에 면도 자국이 짙다. 유희철은 마른 편으로 표정이 거의 없다.</p>
 </div>
-단서 그룹 : 심용택에 대하여
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. An old faded black-and-white photograph displayed inside a glass case in the exhibition hall, filling most of the frame. Four men in 1970s suits stand side by side in front of a small old building: one small and very thin, one tall and broad with a heavy dark jaw, one lean and stiff. Their faces are washed out by age and glare on the glass, no facial features recognizable. A narrow caption strip with a row of handwritten names runs under the photo. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L2_전시실, L1_회의실
+이미지 주의: 사진 속 얼굴은 빛바래 알아볼 수 없게. 체격 차이(작고 야윈 사람, 키 크고 턱이 짙은 사람, 마른 사람)만 보이게. 아래 이름 줄은 읽히지 않게.
+
+단서 그룹 : 1층
+파일명 : C2_네_사람_사진
 
 
-[clue_26]
-코드 : W5
-이름 : 정준희에 대하여#3
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+[clue_04]
+코드 : D1
+이름 : 1층#3
+clueId : 90072dc9-4ec9-57f3-82ee-bd668a21a61b
+variantId : 4e8c7603-286c-51bd-83f9-4efffa9331db
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 물증
+groupId : 142d487c-e967-53d5-8bf0-ef88448e5d41
+유형 : 현장
 단계 : [조사 1단계]
-소모AP : 0
-정렬순서 : 1130
+소모AP : 1
+정렬순서 : 340
 중요도 : 높음
 핵심 단서 여부 : Y
 교환 가능 여부 : Y
 획득 가능 여부 : Y
-획득 조건 존재 여부 : Y
-획득 조건 내용 : 박혜수/정형미/유정석/노형철만 조사 가능. 비밀코드 02002 입력. 번호는 정태호의 사번.
-비밀코드 목록 : 02002
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 노형철
+의도 : 창밖이 확정된 뒤에도 후보가 남게 한다. 노형철의 20:00~20:08, 앞유리와 맞물린다. 노형철은 소리가 나서 이 창을 열고 내다봤다(2026-11-26, 창틀 페인트 삭제).
+내용 :
+회의실 창은 잠겨 있지 않아 쉽게 열린다. 건물 뒤쪽으로 나 있고, 사람이 넘어갈 수 있는 크기다.
+HTML :
+<div class="story-content">
+  <p>회의실 창은 잠겨 있지 않아 쉽게 열린다. 건물 뒤쪽으로 나 있고, 사람이 넘어갈 수 있는 크기다.</p>
+</div>
+이미지생성용 프롬프트: Use the reference image only for the window design, materials and painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of one wooden sash window with a muted sage-green painted frame, seen from inside. The window is unlocked and the lower sash is pushed up high, leaving an opening large enough for a person to climb through. The paint on the frame has peeled off in a few patches, showing bare wood. Outside is a pitch-black back yard. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L1_회의실
+이미지 주의: 창 하나만 가까이 찍는다. 참고 이미지로 L1 하나만 넣는다(창 모양과 화풍).
+
+단서 그룹 : 1층
+파일명 : D1_회의실_창
+
+
+[clue_05]
+코드 : D3
+이름 : 1층#4
+clueId : 525af7fe-59f5-547d-9c49-44850065b087
+variantId : 3602d669-47c5-59f0-97bc-5d8167f90ae4
+이미지 : (추후 업로드 예정)
+groupId : 142d487c-e967-53d5-8bf0-ef88448e5d41
+유형 : 현장
+단계 : [조사 1단계]
+소모AP : 1
+정렬순서 : 350
+중요도 : 보통
+핵심 단서 여부 : N
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 정준희, 유정석
+의도 : 정준희와 유정석에게 기회를 준다. 두 사람은 20:00~20:08에 각각 1층 여자화장실과 남자화장실에 있었다. 화장실 창은 늘 조금 열어 둔다(2026-11-26 사용자 지정). 도면과 맞추면 탕비실 창과 가깝다는 것을 알 수 있다.
+내용 :
+1층 화장실 두 곳의 창이 모두 조금씩 열려 있다. 잠겨 있지 않고, 건물 뒤쪽으로 나 있다. 체구가 아주 작은 사람이 아니면 드나들 수 없는 크기다.
+HTML :
+<div class="story-content">
+  <p>1층 화장실 두 곳의 창이 모두 조금씩 열려 있다. 잠겨 있지 않고, 건물 뒤쪽으로 나 있다. 체구가 아주 작은 사람이 아니면 드나들 수 없는 크기다.</p>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small, narrow frosted window high on the back wall of a plain ground-floor restroom, opened just a little at an angle, unlocked, pitch-black night outside. Below it, white tiles and the edge of a sink. The window is clearly too small for a normal adult to climb through. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L6_1층_복도와_계단, L1_회의실
+이미지 주의: 아주 작은 사람만 드나들 크기로.
+
+단서 그룹 : 1층
+파일명 : D3_화장실_창
+
+
+[clue_06]
+코드 : A2
+이름 : 2층#1
+clueId : e3d53f04-0dc4-5e35-8522-e0e8ae07e6f4
+variantId : 8bf05f2a-0af8-5de0-8368-10673b942452
+이미지 : (추후 업로드 예정)
+groupId : ba7cfbad-a9b8-5f57-bbdf-aaef6aa703de
+유형 : 물증
+단계 : [조사 1단계]
+소모AP : 1
+정렬순서 : 410
+중요도 : 높음
+핵심 단서 여부 : Y
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 하도훈
+의도 : 탕비실 창이 열려 있었다는 것, 불을 붙이고 얼마 안 되어 일이 났다는 것. A3, 들은 소리와 합쳐 범행 시각을 좁힌다. 열린 창은 2026-12-11 하도훈에 대하여#1에서 옮겨 왔다.
+내용 :
+탕비실 창문이 열려 있다. 창틀에 담배 하나가 떨어져 있다. 반쯤 타고 남은 채 불은 꺼져 있다.
+HTML :
+<div class="story-content">
+  <p>탕비실 창문이 열려 있다. 창틀에 담배 하나가 떨어져 있다. 반쯤 타고 남은 채 불은 꺼져 있다.</p>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of the inner sill of an open wooden sash window with a muted sage-green painted frame, the lower sash pushed up onto pitch-black night with nothing visible outside. On the sill lies a single cigarette butt, still long, burned only a little at the tip and gone out. Nothing else on the sill. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: illustrations/02_장면1_탕비실, L1_회의실
+이미지 주의: 담배는 하나, 반쯤 타고 남은 것. 창틀만 가까이 찍는다. 창밖 풍경(화단, 주차장)은 새카맣게 두고 보여 주지 않는다.
+
+단서 그룹 : 2층
+파일명 : A2_창틀_꽁초
+
+
+[clue_07]
+코드 : E1
+이름 : 2층#2
+clueId : eb1926f1-7632-5414-92c6-28a6cff4e93c
+variantId : ffd00116-41e5-56bd-970f-1ececea41576
+이미지 : (추후 업로드 예정)
+groupId : ba7cfbad-a9b8-5f57-bbdf-aaef6aa703de
+유형 : 현장
+단계 : [조사 1단계]
+소모AP : 1
+정렬순서 : 420
+중요도 : 보통
+핵심 단서 여부 : N
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 박혜수
+의도 : 19:55 이후 박혜수의 행적, 박혜수의 젖은 소맷단(H1)과 맞물린다. 피라고 단정하지 않는다.
+내용 :
+2층 여자화장실 세면대에 물기가 남아 있다. 휴지통에 붉은 얼룩이 묻은 휴지가 있다.
+HTML :
+<div class="story-content">
+  <p>2층 여자화장실 세면대에 물기가 남아 있다. 휴지통에 붉은 얼룩이 묻은 휴지가 있다.</p>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A plain second-floor women's restroom at night. A white ceramic sink with water droplets still beaded around the basin and the faucet. Beside it a small open waste bin holds a few crumpled tissues, one with a faint reddish stain. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L4_사료관리팀_사무실, L1_회의실
+이미지 주의: 붉은 얼룩은 옅게. 피라고 단정할 만큼 진하게 그리지 않는다.
+
+단서 그룹 : 2층
+파일명 : E1_화장실_세면대
+
+
+[clue_08]
+코드 : E2
+이름 : 2층#3
+clueId : bf65e3bd-49c2-5be5-b185-d3265cd5a1a2
+variantId : 40528eaf-ceb9-52e5-ae74-a0272e037960
+이미지 : (추후 업로드 예정)
+groupId : ba7cfbad-a9b8-5f57-bbdf-aaef6aa703de
+유형 : 현장
+단계 : [조사 1단계]
+소모AP : 1
+정렬순서 : 430
+중요도 : 보통
+핵심 단서 여부 : N
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 정준희
-의도 : 사진의 생김새는 C2, P4와 맞춰 보게 한다. 닮았다는 말과 아버지라는 말은 쓰지 않는다. 번호 추리: R1, R2(나002→02002), R5, R6.
-질문 HTML :
-<div class="story-content">
-  <p>정준희의 사물함이 잠겨 있다. 숫자 5자리를 넣어야 한다.</p>
-  <p>번호판 옆에 작은 글씨로 "아빠"라고 적혀 있다.</p>
-</div>
+의도 : 20:12에 정준희가 2층으로 올라간 이유의 뒷받침. 게시판 T6과 맞물린다. 하도훈이 쓰러진 곳도 이 탕비실이다(2026-11-26). 정준희는 케이크를 꺼내려고 불을 켜다 그를 발견했다. 2026-12-11 냉장고 위치를 더했다(사용자 지정). 정준희의 발견 진술, 하도훈에 대하여#1(침대 아래 시신)과 합치면 침대를 창 아래로 옮긴 사람이 냉장고를 열어 보지 않았다는 것, 침대가 시신을 가리려고 옮겨졌다는 것이 드러난다.
 내용 :
-정준희의 사물함에 옛 사진 한 장이 들어 있다. 키가 크고 턱에 면도 자국이 짙은 남자와, 작고 야윈 남자가 나란히 서 있다. 낡은 명함도 한 장 있다. "DH상사 영업본부 정태호"
+탕비실 냉장고에 먹다 남은 케이크가 포장된 채 들어 있다. 냉장고는 창 쪽 모서리 바로 옆에 붙어 있다. 간이침대를 창 아래에 붙여 두면 냉장고 문이 반쯤 열리다가 침대 끝에 걸린다.
 HTML :
 <div class="story-content">
-  <div class="script-direction">정준희의 사물함을 열어 보았다.</div>
+  <p>탕비실 냉장고에 먹다 남은 케이크가 포장된 채 들어 있다. 냉장고는 창 쪽 모서리 바로 옆에 붙어 있다. 간이침대를 창 아래에 붙여 두면 냉장고 문이 반쯤 열리다가 침대 끝에 걸린다.</p>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of a small refrigerator whose door is opened only halfway, the edge of the door stopped against the metal frame at the end of a wheeled folding cot. Inside on a shelf sits a leftover cake in a clear plastic bakery box, still wrapped. Only the refrigerator door, its inside and the end of the cot are in frame. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: illustrations/02_장면1_탕비실, L1_회의실
+이미지 주의: 냉장고 문과 침대 끝만 가까이 찍는다. 시신은 그리지 않는다.
+
+단서 그룹 : 2층
+파일명 : E2_냉장고와_케이크
+
+
+[clue_09]
+코드 : B1
+이름 : 2층#4
+clueId : 58ab618f-20a7-52ca-bc53-256026ac58b5
+variantId : 8cc2cb14-e469-52b4-91e0-ce5e9825023c
+이미지 : (추후 업로드 예정)
+groupId : ba7cfbad-a9b8-5f57-bbdf-aaef6aa703de
+유형 : 기록
+단계 : [조사 1단계]
+소모AP : 1
+정렬순서 : 440
+중요도 : 높음
+핵심 단서 여부 : Y
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 전원
+의도 : C1(천장 약 3m)과 합쳐 숨은 공간을 계산하게 한다. 2026-12-11 건물 길이를 더했다(사용자 지정). 2층 도면 이미지에서 탕비실 창은 서쪽 벽에서 전체 길이의 72%쯤이라, 35m로 재면 화단 서쪽 끝에서 25m쯤 된다. R27의 맨손 15m와 견주게 한다. 어디에 있는지는 게시판 T1(문서고 맨 아래 칸)과 이어진다.
+내용 :
+문서고 맨 아래 칸에 있던 낡은 도면이다. 건물 동서 길이 35m, 남북 길이 22m. 건물 전체 높이 10m. 1층 층고 4m, 2층 층고 4m.
+HTML :
+<div class="story-content">
+  <div class="script-direction">문서고 맨 아래 칸에 있던 낡은 도면이다.</div>
   <div class="divider-gold"></div>
-  <p>옛 사진 한 장이 들어 있다. 키가 크고 턱에 면도 자국이 짙은 남자와, 작고 야윈 남자가 나란히 서 있다.</p>
-  <p>낡은 명함도 한 장 있다.</p>
   <div class="clue-paper">
-    <p>DH상사 영업본부</p>
-    <p><strong>정태호</strong></p>
+        <p>건물 동서 길이 35m · 남북 길이 22m</p>
+    <p>건물 전체 높이 10m</p>
+    <p>1층 층고 4m · 2층 층고 4m</p>
   </div>
 </div>
-단서 그룹 : 정준희에 대하여
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of an old, yellowed architectural drawing sheet partly unfolded, filling most of the frame, its edges curled and torn. It shows faded pencil lines of a two-story building's side section and outline, with dimension lines and small hand-lettered notes. A grey steel shelf edge is just visible behind it. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L5_문서고, L1_회의실
+이미지 주의: 도면 한 장만 가까이 찍는다. 도면 속 숫자와 글자는 읽히지 않게, 건물 단면 선만.
+
+단서 그룹 : 2층
+파일명 : B1_낡은_도면
 
 
-[clue_27]
+[clue_10]
+코드 : B2
+이름 : 2층#5
+clueId : 569d8701-50c6-5278-9757-3d9b40b431cf
+variantId : 8400f4b2-37dc-5d1e-9a9c-b1d4b5bc59e4
+이미지 : (추후 업로드 예정)
+groupId : ba7cfbad-a9b8-5f57-bbdf-aaef6aa703de
+유형 : 기록
+단계 : [조사 1단계]
+소모AP : 1
+정렬순서 : 450
+중요도 : 높음
+핵심 단서 여부 : Y
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 전원
+의도 : 역사관이 첫 사옥이라는 연결. 암호 답 '사옥일점오층'을 이 건물로 이끈다. '첫 사옥'이라는 결론은 쓰지 않는다.
+내용 :
+문서고 맨 아래 칸에 있던 등기 서류다. 이 건물의 첫 소유자로 주식회사 두환상사가 적혀 있다.
+HTML :
+<div class="story-content">
+  <div class="script-direction">문서고 맨 아래 칸에 있던 이 건물의 등기 서류다.</div>
+  <div class="divider-gold"></div>
+  <div class="clue-paper">
+    <p>첫 소유자: 주식회사 두환상사</p>
+  </div>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of an old yellowed property registration document lying on top of a cardboard archive box, filling most of the frame. Typed lines in a ruled form and a faded red official seal stamp near the bottom. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L5_문서고, L1_회의실
+이미지 주의: 서류 한 장만 가까이 찍는다.
+
+단서 그룹 : 2층
+파일명 : B2_등기_서류
+
+
+[clue_11]
+코드 : B4
+이름 : 2층#6
+clueId : da020dd7-c5b1-5e08-a29a-098e2bad6154
+variantId : 2976a3d8-57c9-5780-8ad3-02b29ab72392
+이미지 : (추후 업로드 예정)
+groupId : ba7cfbad-a9b8-5f57-bbdf-aaef6aa703de
+유형 : 기록
+단계 : [조사 1단계]
+소모AP : 1
+정렬순서 : 460
+중요도 : 보통
+핵심 단서 여부 : N
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 전원
+의도 : 동쪽 난간의 볼트 자국(R-3)과 맞물린다. 계단이 2층에 못 미친다는 것까지만 쓴다.
+내용 :
+문서고에 있던, 오래전 이 건물을 찍은 사진이다. 동쪽 외벽에 철제 계단이 붙어 있다. 2층에 못 미친 높이에서 끝난다.
+HTML :
+<div class="story-content">
+  <p>문서고에 있던, 오래전 이 건물을 찍은 사진이다. 동쪽 외벽에 철제 계단이 붙어 있다. 2층에 못 미친 높이에서 끝난다.</p>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. An old faded color photograph lying on a wooden archive table, filling most of the frame. The photo shows an old two-story building from the east side, taken decades ago, with an exterior steel staircase attached to the east wall that ends partway up, short of the second floor. The photograph has yellowed, warm faded colors, a slight color shift, soft grain, a worn white border and bent corners. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L5_문서고, L1_회의실
+이미지 주의: 이미지_화풍_시험_프롬프트.txt 2-1을 그대로 쓴다. 계단은 2층에 못 미친 높이에서 끝나야 한다.
+
+단서 그룹 : 2층
+파일명 : B4_옛_건물_사진
+
+
+[clue_12]
+코드 : B7
+이름 : 2층#7
+clueId : d0ba6ba8-9095-4b89-9ae2-4d4c950aed8d
+variantId : 87803dd2-c247-4e73-a5ae-275169baa6bc
+이미지 : (추후 업로드 예정)
+groupId : ba7cfbad-a9b8-5f57-bbdf-aaef6aa703de
+유형 : 기록
+단계 : [조사 1단계]
+소모AP : 1
+정렬순서 : 470
+중요도 : 보통
+핵심 단서 여부 : N
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 여문혁, 유희철, 정준희
+의도 : 대장에는 있는데 자리에 없는 옛 서류 세 건. 조사 4단계 1.5층의 원본(N2, N3, M3)에 찍힌 관리 번호와 맞추면, 없어졌다던 서류가 1.5층에 있었다는 것이 드러난다. 여문혁이 정태호가 사라진 뒤부터 빼내 1.5층에 모았고, 2024년 2월 사료관리팀 워크숍 때 유희철이 파기하러 왔지만 이미 없었다(2026-11-26 사용자 지정). 정준희의 업무 일지(B6)와 맞물린다.
+내용 :
+문서고 관리 대장이다. 맨 아래 칸에 2008년 이사회 회의록(A-08-112), 2008년 인사 서류(A-08-131), 2012년 회계 서류(B-12-247)가 있다고 적혀 있다. 그 자리는 비어 있다.
+HTML :
+<div class="story-content">
+  <div class="script-direction">문서고 관리 대장이다. 맨 아래 칸에 이런 서류가 있다고 적혀 있다.</div>
+  <div class="divider-gold"></div>
+  <div class="clue-paper">
+    <div class="paper-head">맨 아래 칸</div>
+    <p>A-08-112 · 2008년 이사회 회의록</p>
+    <p>A-08-131 · 2008년 인사 서류</p>
+    <p>B-12-247 · 2012년 회계 서류</p>
+  </div>
+  <p>선반의 그 자리는 비어 있다.</p>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Low close-up of the lowest tier of a grey steel archive shelf: old cardboard archive boxes stand packed side by side, except for one clearly empty gap where a few files used to stand, a thin rectangle of dust marking the spot. In the foreground a thick hardbound archive register lies open on the floor, its ruled pages filled with rows of handwritten entries. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L5_문서고, L1_회의실
+이미지 주의: 선반 맨 아래 칸과 대장만 가까이 찍는다. 대장의 관리 번호는 읽히지 않게(단서 글이 알려 준다). 빈 칸은 한 자리만.
+
+단서 그룹 : 2층
+파일명 : B7_관리_대장과_빈_칸
+
+
+[clue_13]
+코드 : F1
+이름 : 2층#8
+clueId : 3fb42ab2-4f2a-4c9f-b432-17d42d0cf40f
+variantId : 4936d514-787e-442d-ba4a-7e27aebb89cd
+이미지 : https://res.cloudinary.com/dkzctfx9z/image/upload/v1795708369/murdex/images/7f71ed57-6b1d-4e54-9921-a11be7f511b6/clue_variant/c6047a2e-222c-4f0e-b031-f639619888c0/file_ftupb2.jpg (images/도면도_1층.png)
+groupId : ba7cfbad-a9b8-5f57-bbdf-aaef6aa703de
+유형 : 기록
+단계 : [조사 1단계]
+소모AP : 1
+정렬순서 : 480
+중요도 : 높음
+핵심 단서 여부 : N
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 전원
+의도 : 건물 도면. 2층 문서고에 보관된 것으로, 조사한 사람이 갖는다(2026-12-12 보드 자동 공개에서 변경). AP 1(2026-11-27 사용자 지정: 도면도 조사로 찾아야 한다).
+내용 :
+문서고에 보관된 역사관 1층 도면이다.
+HTML :
+<div class="story-content">
+  <p>문서고에 보관된 역사관 1층 도면이다.</p>
+</div>
+단서 그룹 : 2층
+
+
+[clue_14]
+코드 : F2
+이름 : 2층#9
+clueId : bd5c6f1a-467e-4c52-8d45-9827c9df1b8a
+variantId : f0227b15-fae1-4627-8375-ac9d686e9fc1
+이미지 : https://res.cloudinary.com/dkzctfx9z/image/upload/v1795708373/murdex/images/7f71ed57-6b1d-4e54-9921-a11be7f511b6/clue_variant/c6047a2e-222c-4f0e-b031-f639619888c0/file_qhfvtm.jpg (images/도면도_2층.png)
+groupId : ba7cfbad-a9b8-5f57-bbdf-aaef6aa703de
+유형 : 기록
+단계 : [조사 1단계]
+소모AP : 1
+정렬순서 : 490
+중요도 : 높음
+핵심 단서 여부 : N
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 전원
+의도 : 건물 도면. 2층 문서고에 보관된 것으로, 조사한 사람이 갖는다(2026-12-12 보드 자동 공개에서 변경). AP 1(2026-11-27 사용자 지정: 도면도 조사로 찾아야 한다).
+내용 :
+문서고에 보관된 역사관 2층 도면이다.
+HTML :
+<div class="story-content">
+  <p>문서고에 보관된 역사관 2층 도면이다.</p>
+</div>
+단서 그룹 : 2층
+
+
+[clue_15]
+코드 : F3
+이름 : 2층#10
+clueId : 1c2366a5-a02c-4789-8cc0-960c61bd75dc
+variantId : 58ec3e32-adc6-41c1-b404-06ee78b85482
+이미지 : https://res.cloudinary.com/dkzctfx9z/image/upload/v1795708377/murdex/images/7f71ed57-6b1d-4e54-9921-a11be7f511b6/clue_variant/c6047a2e-222c-4f0e-b031-f639619888c0/file_lt9pt5.jpg (images/도면도_옥상.png)
+groupId : ba7cfbad-a9b8-5f57-bbdf-aaef6aa703de
+유형 : 기록
+단계 : [조사 1단계]
+소모AP : 1
+정렬순서 : 500
+중요도 : 높음
+핵심 단서 여부 : N
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 전원
+의도 : 건물 도면. 2층 문서고에 보관된 것으로, 조사한 사람이 갖는다(2026-12-12 보드 자동 공개에서 변경). AP 1(2026-11-27 사용자 지정: 도면도 조사로 찾아야 한다).
+내용 :
+문서고에 보관된 역사관 옥상 도면이다.
+HTML :
+<div class="story-content">
+  <p>문서고에 보관된 역사관 옥상 도면이다.</p>
+</div>
+단서 그룹 : 2층
+
+
+[clue_16]
 코드 : A1
 이름 : 하도훈에 대하여#1
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+clueId : 18397762-397d-55e0-a69d-df12daaa607b
+variantId : 81b87995-9428-5f83-89c9-bac0364a0dbd
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
+groupId : abe3c9d5-a336-4634-a06c-58bc3eba0008
 유형 : 시신
 단계 : [조사 1단계]
 소모AP : 0
@@ -891,22 +575,27 @@ HTML :
   <p>창가에 놓인 바퀴 달린 간이침대 아래에 하도훈이 쓰러져 있다. 키는 170cm쯤으로 작고 마른 편이다. 짧은 머리에 짙은 색 상의를 입었다.</p>
   <p>뒤통수와 왼쪽 귀 사이에 4cm쯤 되는 상처가 하나 있고, 피가 엉겨 머리카락이 뭉쳐 있다. </p>
 </div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Low close-up at floor level beside a wheeled metal folding cot: the cot's thin metal legs, small wheels and the edge of its mattress fill the top of the frame. Beneath the cot, a man's legs in dark trousers and plain dark shoes lie on beige floor tiles; the rest of his body is hidden in the deep shadow under the cot. The cot sits slightly askew, as if it was just shoved aside. No blood, no wounds, no visible head or face. The surroundings beyond the cot are out of frame. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No faces; no other part of anyone is visible beyond what is described. No text, no letters, no words, no readable numbers.
+레퍼런스: illustrations/02_장면1_탕비실, L1_회의실
+이미지 주의: 시신 단서. 피, 상처, 머리와 얼굴은 그리지 않는다. 침대 밑 바닥 높이에서 가까이 찍어 다리만 보이게 한다. 방 전체(창, 냉장고)는 넣지 않는다. 단서에 없는 물건(꽁초, 돌, 흉기)은 넣지 않는다.
+
 단서 그룹 : 하도훈에 대하여
+파일명 : A1_간이침대
 
 
-[clue_28]
-코드 : A2
-이름 : 2층#1
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+[clue_17]
+코드 : A6
+이름 : 하도훈에 대하여#2
+clueId : 53531202-d161-5b22-9189-e96f0140321b
+variantId : 397a7cc1-79c6-5d12-956b-e2cce2b19780
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 물증
+groupId : abe3c9d5-a336-4634-a06c-58bc3eba0008
+유형 : 시신
 단계 : [조사 1단계]
 소모AP : 1
-정렬순서 : 410
-중요도 : 높음
-핵심 단서 여부 : Y
+정렬순서 : 520
+중요도 : 보통
+핵심 단서 여부 : N
 교환 가능 여부 : Y
 획득 가능 여부 : Y
 획득 조건 존재 여부 : N
@@ -914,23 +603,29 @@ groupId : (DB 등록 시)
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 하도훈
-의도 : 탕비실 창이 열려 있었다는 것, 불을 붙이고 얼마 안 되어 일이 났다는 것. A3, 들은 소리와 합쳐 범행 시각을 좁힌다. 열린 창은 2026-12-11 하도훈에 대하여#1에서 옮겨 왔다.
+의도 : 채찍 소리, L2와 맞물리는 레드 헤링. 오늘 생긴 상처가 아니라는 것은 '배어 나온 피가 없다'는 관찰로만 준다. 장면 묘사와 관계 언급은 금지.
 내용 :
-탕비실 창문이 열려 있다. 창틀에 담배꽁초 하나가 떨어져 있다. 조금만 타고 꺼졌다.
+하도훈의 셔츠 아래 등과 손목에 가늘고 긴 자국이 여러 줄 있다.  셔츠에 배어 나온 피는 없다.
 HTML :
 <div class="story-content">
-  <p>탕비실 창문이 열려 있다. 창틀에 담배꽁초 하나가 떨어져 있다. 조금만 타고 꺼졌다.</p>
+  <p>하도훈의 셔츠 아래 등과 손목에 가늘고 긴 자국이 여러 줄 있다. </p>
+  <p>셔츠에 배어 나온 피는 없다.</p>
 </div>
-단서 그룹 : 2층
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of a young man's limp hand and wrist resting on beige floor tiles, the cuff of a dark shirt sleeve pushed up a little. Across the wrist run several thin, long, faded pale lines, old healed marks. No fresh wounds, no blood. Only the hand, wrist and sleeve are in frame. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No faces; no other part of anyone is visible beyond what is described. No text, no letters, no words, no readable numbers.
+레퍼런스: illustrations/02_장면1_탕비실, L1_회의실
+이미지 주의: 피와 상처는 그리지 않는다. 오래된 옅은 자국만, 손목 하나로 보여 준다. 얼굴과 몸 전체는 보이지 않게.
+
+단서 그룹 : 하도훈에 대하여
+파일명 : A6_손목의_자국
 
 
-[clue_29]
+[clue_18]
 코드 : A3
 이름 : 하도훈에 대하여#3
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+clueId : 886f8749-cdf6-5d42-a75b-ade1b8579b91
+variantId : 6592eaa1-5d26-55c0-a04c-c929ff2c0b12
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
+groupId : abe3c9d5-a336-4634-a06c-58bc3eba0008
 유형 : 물증
 단계 : [조사 1단계]
 소모AP : 1
@@ -962,16 +657,21 @@ HTML :
     <p>2008년 인사 자료는 왜 찾아요? 팀장님은 아세요?</p>
   </div>
 </div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of a desktop PC monitor on an office desk in the second-floor office at night, the room dark around it. The screen glows with an open company web portal page and a chat messenger window in front of it with an unsent message waiting in the input box. The screen layout shows only soft blurred blocks and lines, nothing readable. A keyboard and mouse in front of the monitor. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L4_사료관리팀_사무실, L1_회의실
+이미지 주의: 화면 속 창들은 형태만 보이고 글자는 읽히지 않게 한다.
+
 단서 그룹 : 하도훈에 대하여
+파일명 : A3_PC_화면
 
 
-[clue_30]
+[clue_19]
 코드 : A5
 이름 : 하도훈에 대하여#4
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+clueId : 1a8279b3-e150-5bc9-9d40-0054dd53d9d4
+variantId : e5119c2b-ce06-5dce-a9ea-26e395e17eb8
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
+groupId : abe3c9d5-a336-4634-a06c-58bc3eba0008
 유형 : 물증
 단계 : [조사 1단계]
 소모AP : 0
@@ -1007,20 +707,188 @@ HTML :
   </div>
   <p>저장되지 않은 번호다. 문자는 없다.</p>
 </div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of a young man's smartphone lying face up on beige office floor tiles. The lock screen is dark with only a blurred keypad glow. The phone sits in a worn black flip case, opened, and a small folded scrap of memo paper is tucked into the inner pocket of the case, only its folded edge visible. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L4_사료관리팀_사무실, L1_회의실
+이미지 주의: 잠긴 상태로도 보이는 그림이다. 케이스 안쪽 메모지는 접힌 모서리만 보이게 한다.
+
 단서 그룹 : 하도훈에 대하여
+파일명 : A5_하도훈_휴대폰
 
 
-[clue_31]
-코드 : A6
-이름 : 하도훈에 대하여#2
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+[clue_20]
+코드 : A7
+이름 : 하도훈에 대하여#5
+clueId : e6cdae46-a928-56d6-b754-8aa0e74e5cd1
+variantId : b77cf667-f215-5aeb-8cbb-922e3c0c1a51
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 시신
+groupId : abe3c9d5-a336-4634-a06c-58bc3eba0008
+유형 : 기록
 단계 : [조사 1단계]
 소모AP : 1
-정렬순서 : 520
+정렬순서 : 550
+중요도 : 보통
+핵심 단서 여부 : N
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음(2026-12-03 사용자 지정: 누구나 조사 가능)
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 유정석
+의도 : 유정석의 동기를 심는다. 풀어 주는 내용은 넣지 않는다(사용자 지정).
+내용 :
+하도훈의 업무 수첩 한 쪽에 메모가 적혀 있고 인사 발령 출력본이 끼워져 있다. "팀장 사번 01. 2년 만에 팀장. 누가 밀어줬나"
+HTML :
+<div class="story-content">
+  <div class="script-direction">하도훈의 업무 수첩 한 쪽에 적힌 메모다. 인사 발령 출력본이 끼워져 있다.</div>
+  <div class="divider-gold"></div>
+  <div class="clue-hand hand-pen">
+    <p>팀장 사번 01. 2년 만에 팀장. 누가 밀어줬나</p>
+  </div>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small worn brown leather work notebook lying open on an office desk at night. One page is covered with short handwritten notes in blue pen, and a folded printed office document is tucked between the pages, sticking out at the top edge. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L4_사료관리팀_사무실, L1_회의실
+이미지 주의: 수첩 세 장(A7, A8, A9)은 같은 수첩이다. 장마다 구도를 달리한다. 이 장은 끼워 둔 출력물이 보이게.
+
+단서 그룹 : 하도훈에 대하여
+파일명 : A7_수첩_인사발령
+
+
+[clue_21]
+코드 : A9
+이름 : 하도훈에 대하여#6
+clueId : ab75ce07-ea8b-5cb0-a979-37c1d9bce88a
+variantId : 40066583-1bce-5de8-bc0a-627c22678110
+이미지 : (추후 업로드 예정)
+groupId : abe3c9d5-a336-4634-a06c-58bc3eba0008
+유형 : 기록
+단계 : [조사 1단계]
+소모AP : 1
+정렬순서 : 560
+중요도 : 보통
+핵심 단서 여부 : N
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음(2026-12-03 사용자 지정: 누구나 조사 가능)
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 노형철
+의도 : 노형철의 동기를 심는다. W4, G4와 맞물린다.
+내용 :
+하도훈의 업무 수첩 한 쪽에 메모가 적혀 있다. "형철이 책상 서랍은 왜 늘 잠겨 있나." "단체방 그 글, 어디서 본 것 같다. 여 팀장님 서랍? 22일 조사 때 형철이한테 물어볼까."
+HTML :
+<div class="story-content">
+  <div class="script-direction">하도훈의 업무 수첩 한 쪽에 적힌 메모다.</div>
+  <div class="divider-gold"></div>
+  <div class="clue-hand hand-pen">
+    <p>형철이 책상 서랍은 왜 늘 잠겨 있나.</p>
+    <p>단체방 그 글, 어디서 본 것 같다. 여 팀장님 서랍? 22일 조사 때 형철이한테 물어볼까.</p>
+  </div>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up at a low angle of the same small worn brown leather work notebook lying open on an office desk next to a keyboard, one page showing two short handwritten notes in blue pen with a question mark scribbled at the end. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L4_사료관리팀_사무실, L1_회의실
+이미지 주의: 잠긴 서랍이나 단체방 화면은 그리지 않는다.
+
+단서 그룹 : 하도훈에 대하여
+파일명 : A9_수첩_한_쪽
+
+
+[clue_22]
+코드 : A8
+이름 : 하도훈에 대하여#7
+clueId : eba335e8-8dd8-5a81-9522-79490b4a9f40
+variantId : 85198214-e7ad-5927-91e7-b37fcd761dfa
+이미지 : (추후 업로드 예정)
+groupId : abe3c9d5-a336-4634-a06c-58bc3eba0008
+유형 : 기록
+단계 : [조사 1단계]
+소모AP : 1
+정렬순서 : 570
+중요도 : 보통
+핵심 단서 여부 : N
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음(2026-12-03 사용자 지정: 누구나 조사 가능)
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 정준희
+의도 : 정준희의 동기를 심는다. B6, G5와 맞물린다. 약점을 쥐었다는 해석은 쓰지 않는다. 말투로 짝사랑이 드러나게 하되 '좋아한다' 같은 말은 직접 쓰지 않는다(2026-11-30 사용자 지정).
+내용 :
+하도훈의 업무 수첩 한 쪽에 메모가 적혀 있다. "준희 씨. 출근 8시쯤. 유자차 좋아함. 22일 18시 1층 진상조사. 괜히 마음고생하겠다." "업무 일지 보니 옛날 자료 좋아하는 듯. 이걸로 말 걸어 볼까." "일지에 2008년 영업본부 인사 자료. 그해 정태호 상무 퇴직. 정 씨라서?" "21일 경비실 앞. 일지 얘기 꺼내니 얼굴이 굳음. 저녁은 거절. 내가 뭘 잘못했나." "형철이 말에는 잘 웃는다. 나한테는 왜." "그 사람한테는 그만하자고 말해야지. 처음부터 눈도장이나 찍으려던 거였잖아."
+HTML :
+<div class="story-content">
+  <div class="script-direction">하도훈의 업무 수첩 한 쪽에 적힌 메모다.</div>
+  <div class="divider-gold"></div>
+  <div class="clue-hand hand-pen">
+    <p>준희 씨. 출근 8시쯤. 유자차 좋아함. 22일 18시 1층 진상조사. 괜히 마음고생하겠다.</p>
+    <p>업무 일지 보니 옛날 자료 좋아하는 듯. 이걸로 말 걸어 볼까.</p>
+    <p>일지에 2008년 영업본부 인사 자료. 그해 정태호 상무 퇴직. 정 씨라서?</p>
+    <p>21일 경비실 앞. 일지 얘기 꺼내니 얼굴이 굳음. 저녁은 거절. 내가 뭘 잘못했나.</p>
+    <p>형철이 말에는 잘 웃는다. 나한테는 왜.</p>
+    <p>그 사람한테는 그만하자고 말해야지. 처음부터 눈도장이나 찍으려던 거였잖아.</p>
+  </div>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Top-down view of the same small worn brown leather work notebook lying open on an office desk, both pages densely filled with many lines of handwritten notes in blue pen, some lines crossed out, a ballpoint pen resting across the lower page. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L4_사료관리팀_사무실, L1_회의실
+이미지 주의: 단서 속 내용(유자차, 경비실 등)을 소품으로 그리지 않는다.
+
+단서 그룹 : 하도훈에 대하여
+파일명 : A8_수첩_빼곡한_메모
+
+
+[clue_23]
+코드 : G8
+이름 : 심용택의 증언#1
+clueId : bf85da19-eb14-560b-942a-a4ce0e2effaa
+variantId : ff260388-5ce6-5fda-8dfe-5b00b7cd3ce1
+이미지 : (추후 업로드 예정)
+groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
+유형 : 증언
+단계 : [조사 1단계]
+소모AP : 1
+정렬순서 : 610
+중요도 : 보통
+핵심 단서 여부 : N
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 심용택
+의도 : 2026-12-10 외형 묘사를 증언으로 바꿨다(사용자 지정, 외형은 단계 2 지시문으로 옮김). 아침에 재떨이가 비어 있었다는 것(심용택의 증언#3와 합치면 오늘 흡연구역에서 피운 담배는 두 개뿐), 새벽에 비가 왔다는 것, 시신 발견 뒤 건물 안 바닥이 깨끗했다는 것. 도면(창 아래가 화단)과 합쳐야 창으로 드나든 사람이 없다는 것이 드러난다.
+내용 :
+"아침에 출근하면 건물 밖을 한 바퀴 돌면서 청소부터 합니다. 주차장 청소에 쓰레기통 정리까지 하는데, 재떨이도 그때 비웁니다. 오늘 아침에도 깨끗이 비워 뒀습니다." "그렇게 한 바퀴 돌 때 보니 새벽에 내린 비로 땅이 젖어 있었습니다. 이런 날은 흙이 묻어 들어오기 쉬워서, 아까 불려 들어온 뒤에 건물 안을 한 번 둘러봤습니다. 바닥은 다 깨끗했습니다."
+HTML :
+<div class="story-content">
+  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
+  <div class="divider-gold"></div>
+  <div class="clue-speech">
+    <p>아침에 출근하면 건물 밖을 한 바퀴 돌면서 청소부터 합니다. 주차장 청소에 쓰레기통 정리까지 하는데, 재떨이도 그때 비웁니다. 오늘 아침에도 깨끗이 비워 뒀습니다.</p>
+    <p>그렇게 한 바퀴 돌 때 보니 새벽에 내린 비로 땅이 젖어 있었습니다. 이런 날은 흙이 묻어 들어오기 쉬워서, 아까 불려 들어온 뒤에 건물 안을 한 번 둘러봤습니다. 바닥은 다 깨끗했습니다.</p>
+  </div>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L3_외관, L1_회의실
+이미지 주의: 증언 10장(심용택의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+
+단서 그룹 : 심용택의 증언
+파일명 : G_경비실
+
+
+[clue_24]
+코드 : G6
+이름 : 심용택의 증언#2
+clueId : 4dfd5224-5a94-50ec-8f8a-942885955f37
+variantId : 91fcd0d4-a223-5726-9778-2225249b3ee4
+이미지 : (추후 업로드 예정)
+groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
+유형 : 증언
+단계 : [조사 1단계]
+소모AP : 1
+정렬순서 : 620
 중요도 : 보통
 핵심 단서 여부 : N
 교환 가능 여부 : Y
@@ -1030,98 +898,37 @@ groupId : (DB 등록 시)
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 하도훈
-의도 : 채찍 소리, L2와 맞물리는 레드 헤링. 오늘 생긴 상처가 아니라는 것은 '배어 나온 피가 없다'는 관찰로만 준다. 장면 묘사와 관계 언급은 금지.
+의도 : A3(로그인 18:37)과 어긋나 재입장을 추리하게 한다. 저녁 식사 시간을 알고 몰래 돌아왔다는 것은 쓰지 않는다.
 내용 :
-하도훈의 셔츠 아래 등과 손목에 가늘고 긴 자국이 여러 줄 있다.  셔츠에 배어 나온 피는 없다.
+"하도훈 주임은 5시 50분에 나가는 걸 봤습니다. 다시 들어오는 건 못 봤어요." "6시 20분부터 50분까지는 경비실에서 저녁을 먹느라 입구를 제대로 못 봤습니다."
 HTML :
 <div class="story-content">
-  <p>하도훈의 셔츠 아래 등과 손목에 가늘고 긴 자국이 여러 줄 있다. </p>
-  <p>셔츠에 배어 나온 피는 없다.</p>
-</div>
-단서 그룹 : 하도훈에 대하여
-
-
-[clue_32]
-코드 : B1
-이름 : 2층#4
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 기록
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 440
-중요도 : 높음
-핵심 단서 여부 : Y
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 전원
-의도 : C1(천장 약 3m)과 합쳐 숨은 공간을 계산하게 한다. 2026-12-11 건물 길이를 더했다(사용자 지정). 2층 도면 이미지에서 탕비실 창은 서쪽 벽에서 전체 길이의 72%쯤이라, 35m로 재면 화단 서쪽 끝에서 25m쯤 된다. R27의 맨손 15m와 견주게 한다. 어디에 있는지는 게시판 T1(문서고 맨 아래 칸)과 이어진다.
-내용 :
-문서고 맨 아래 칸에 있던 낡은 도면이다. 건물 동서 길이 35m, 남북 길이 22m. 건물 전체 높이 10m. 1층 층고 4m, 2층 층고 4m.
-HTML :
-<div class="story-content">
-  <div class="script-direction">문서고 맨 아래 칸에 있던 낡은 도면이다.</div>
+  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
-  <div class="clue-paper">
-        <p>건물 동서 길이 35m · 남북 길이 22m</p>
-    <p>건물 전체 높이 10m</p>
-    <p>1층 층고 4m · 2층 층고 4m</p>
+  <div class="clue-speech">
+    <p>하도훈 주임은 5시 50분에 나가는 걸 봤습니다. 다시 들어오는 건 못 봤어요.</p>
+    <p>6시 20분부터 50분까지는 경비실에서 저녁을 먹느라 입구를 제대로 못 봤습니다.</p>
   </div>
 </div>
-단서 그룹 : 2층
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L3_외관, L1_회의실
+이미지 주의: 증언 10장(심용택의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+
+단서 그룹 : 심용택의 증언
+파일명 : G_경비실
 
 
-[clue_33]
-코드 : B2
-이름 : 2층#5
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+[clue_25]
+코드 : G10
+이름 : 심용택의 증언#3
+clueId : b2b2517b-94d1-591a-ae65-f63415180bbf
+variantId : c8670693-7a62-5c8a-be99-82e0eae62e76
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 기록
+groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
+유형 : 증언
 단계 : [조사 1단계]
 소모AP : 1
-정렬순서 : 450
-중요도 : 높음
-핵심 단서 여부 : Y
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 전원
-의도 : 역사관이 첫 사옥이라는 연결. 암호 답 '사옥일점오층'을 이 건물로 이끈다. '첫 사옥'이라는 결론은 쓰지 않는다.
-내용 :
-문서고 맨 아래 칸에 있던 등기 서류다. 이 건물의 첫 소유자로 주식회사 두환상사가 적혀 있다.
-HTML :
-<div class="story-content">
-  <div class="script-direction">문서고 맨 아래 칸에 있던 이 건물의 등기 서류다.</div>
-  <div class="divider-gold"></div>
-  <div class="clue-paper">
-    <p>첫 소유자: 주식회사 두환상사</p>
-  </div>
-</div>
-단서 그룹 : 2층
-
-
-[clue_34]
-코드 : B4
-이름 : 2층#6
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 기록
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 460
+정렬순서 : 630
 중요도 : 보통
 핵심 단서 여부 : N
 교환 가능 여부 : Y
@@ -1131,64 +938,41 @@ groupId : (DB 등록 시)
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 전원
-의도 : 동쪽 난간의 볼트 자국(R-3)과 맞물린다. 계단이 2층에 못 미친다는 것까지만 쓴다.
+의도 : 꽁초 두 개. 아침에 비어 있었다는 것은 심용택의 증언#1에 있다. 둘을 합쳐야 오늘 흡연구역에서 피운 담배가 두 개뿐이라는 것이 드러난다(2026-12-10). 유정석의 18:36 흡연(정형미와 함께)과 맞추면 그 뒤로 여기서 담배를 피운 사람이 없다는 추리가 된다. 박혜수와 정형미의 '담배' 말과 어긋나는지는 이 짝으로만 드러난다(2026-11-17 사용자 지정, 점검표 문장 삭제, 밸런스 조정). 1층에는 서쪽 창이 없어 창 너머로 보는 관찰 단서(옛 코드 D2)를 경비원 증언으로 바꿨다. 심용택은 부지 입구 경비실에서 정문으로 불려 오는 길에 서쪽 흡연구역을 지난다(2026-11-18 사용자 지정).
 내용 :
-문서고에 있던, 오래전 이 건물을 찍은 사진이다. 동쪽 외벽에 철제 계단이 붙어 있다. 2층에 못 미친 높이에서 끝난다.
+"아까 불려 들어오면서 서쪽 흡연구역을 지나왔습니다. 재떨이에 꽁초가 두 개 있었습니다."
 HTML :
 <div class="story-content">
-  <p>문서고에 있던, 오래전 이 건물을 찍은 사진이다. 동쪽 외벽에 철제 계단이 붙어 있다. 2층에 못 미친 높이에서 끝난다.</p>
-</div>
-단서 그룹 : 2층
-
-
-[clue_34b]
-코드 : B7
-이름 : 2층#7
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 기록
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 470
-중요도 : 보통
-핵심 단서 여부 : N
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 여문혁, 유희철, 정준희
-의도 : 대장에는 있는데 자리에 없는 옛 서류 세 건. 조사 3단계 1.5층의 원본(N2, N3, M3)에 찍힌 관리 번호와 맞추면, 없어졌다던 서류가 1.5층에 있었다는 것이 드러난다. 여문혁이 정태호가 사라진 뒤부터 빼내 1.5층에 모았고, 2024년 2월 사료관리팀 워크숍 때 유희철이 파기하러 왔지만 이미 없었다(2026-11-26 사용자 지정). 정준희의 업무 일지(B6)와 맞물린다.
-내용 :
-문서고 관리 대장이다. 맨 아래 칸에 2008년 이사회 회의록(A-08-112), 2008년 인사 서류(A-08-131), 2012년 회계 서류(B-12-247)가 있다고 적혀 있다. 그 자리는 비어 있다.
-HTML :
-<div class="story-content">
-  <div class="script-direction">문서고 관리 대장이다. 맨 아래 칸에 이런 서류가 있다고 적혀 있다.</div>
+  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
-  <div class="clue-paper">
-    <div class="paper-head">맨 아래 칸</div>
-    <p>A-08-112 · 2008년 이사회 회의록</p>
-    <p>A-08-131 · 2008년 인사 서류</p>
-    <p>B-12-247 · 2012년 회계 서류</p>
+  <div class="clue-speech">
+    <p>아까 불려 들어오면서 서쪽 흡연구역을 지나왔습니다. 재떨이에 꽁초가 두 개 있었습니다.</p>
   </div>
-  <p>선반의 그 자리는 비어 있다.</p>
 </div>
-단서 그룹 : 2층
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L3_외관, L1_회의실
+이미지 주의: 증언 10장(심용택의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
-[clue_35]
-코드 : E1
-이름 : 2층#2
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+단서 그룹 : 심용택의 증언
+파일명 : G_경비실
+
+
+---
+
+## 조사 2단계 [자리와 소지품]
+
+
+[clue_26]
+코드 : G7
+이름 : 심용택의 증언#4
+clueId : 917a0f56-7290-5a87-bdf5-f5069c603e1e
+variantId : 33e1a912-f0f7-5b43-85bf-29a5c3332c26
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 현장
-단계 : [조사 1단계]
+groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
+유형 : 증언
+단계 : [조사 2단계]
 소모AP : 1
-정렬순서 : 420
+정렬순서 : 640
 중요도 : 보통
 핵심 단서 여부 : N
 교환 가능 여부 : Y
@@ -1197,126 +981,270 @@ groupId : (DB 등록 시)
 획득 조건 내용 : 없음
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
-관련 : 박혜수
-의도 : 19:55 이후 박혜수의 행적, 박혜수의 젖은 소맷단(H1)과 맞물린다. 피라고 단정하지 않는다.
+관련 : 전원
+의도 : 유정석에게 물으면 야근할 일이 없었다는 것이 나온다. 밤에 만난 사람이 있었다는 추리로 이어진다. 2026-12-11 시작 시기(재작년 겨울, 2024년 겨울)와 그 전에는 없던 일이라는 것을 더했다(사용자 지정). 박혜수와 하도훈의 만남이 2년 가까이 된 것과 맞고, 여문혁이 사라진 2024년 3월보다 뒤다. 누가 만났는지는 이 증언만으로 알 수 없다.
 내용 :
-2층 여자화장실 세면대에 물기가 남아 있다. 휴지통에 붉은 얼룩이 묻은 휴지가 있다.
+"재작년 겨울쯤부터 퇴근 시간이 지나도 2층에 불이 켜져 있는 날이 가끔 있었습니다. 그 전에는 없던 일이라 야근이 늘었나 보다 했죠."
 HTML :
 <div class="story-content">
-  <p>2층 여자화장실 세면대에 물기가 남아 있다. 휴지통에 붉은 얼룩이 묻은 휴지가 있다.</p>
+  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
+  <div class="divider-gold"></div>
+  <div class="clue-speech">
+    <p>재작년 겨울쯤부터 퇴근 시간이 지나도 2층에 불이 켜져 있는 날이 가끔 있었습니다. 그 전에는 없던 일이라 야근이 늘었나 보다 했죠.</p>
+  </div>
 </div>
-단서 그룹 : 2층
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L3_외관, L1_회의실
+이미지 주의: 증언 10장(심용택의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+
+단서 그룹 : 심용택의 증언
+파일명 : G_경비실
 
 
-[clue_36]
-코드 : E2
-이름 : 2층#3
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+[clue_27]
+코드 : G9
+이름 : 심용택의 증언#5
+clueId : 07398dd2-5cd4-5e84-a2a4-b2bdb5359c27
+variantId : f0616201-5549-55bb-bc36-95ca6c6920d4
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 현장
-단계 : [조사 1단계]
+groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
+유형 : 증언
+단계 : [조사 2단계]
 소모AP : 1
-정렬순서 : 430
+정렬순서 : 650
 중요도 : 보통
 핵심 단서 여부 : N
 교환 가능 여부 : Y
 획득 가능 여부 : Y
 획득 조건 존재 여부 : N
 획득 조건 내용 : 없음
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 여문혁
+의도 : 차 주인이 누구인지는 모른다. 유정석이 아버지가 실종된 날과 맞춰 보면 둘이 함께 사라졌다는 짐작으로 이어지고, 조사 4단계 N7의 "3월 4일 희철"과도 맞는다. 노형철이 기억하는 출근 중단 시점과도 맞는다.
+내용 :
+"2년 전 2월에 사료관리팀이 다 워크숍을 가서 건물이 빈 날이 있었습니다. 그날 본사에서 나이 지긋한 분이 혼자 오셔서 열쇠를 받아 2층에 한참 계시다 가셨어요." "3월 초에는 여 팀장님이 밤에 손님 차를 타고 나가셨는데, 그 뒤로 못 뵈었습니다."
+HTML :
+<div class="story-content">
+  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
+  <div class="divider-gold"></div>
+  <div class="clue-speech">
+    <p>2년 전 2월에 사료관리팀이 다 워크숍을 가서 건물이 빈 날이 있었습니다. 그날 본사에서 나이 지긋한 분이 혼자 오셔서 열쇠를 받아 2층에 한참 계시다 가셨어요.</p>
+    <p>3월 초에는 여 팀장님이 밤에 손님 차를 타고 나가셨는데, 그 뒤로 못 뵈었습니다.</p>
+  </div>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L3_외관, L1_회의실
+이미지 주의: 증언 10장(심용택의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+
+단서 그룹 : 심용택의 증언
+파일명 : G_경비실
+
+
+[clue_28]
+코드 : G2
+이름 : 심용택의 증언#6
+clueId : 62bf42b1-aa8f-51ef-b926-99b883bab747
+variantId : b99320c0-cf41-5f42-93e6-110879e7b601
+이미지 : (추후 업로드 예정)
+groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
+유형 : 증언
+단계 : [조사 2단계]
+소모AP : 1
+정렬순서 : 660
+중요도 : 보통
+핵심 단서 여부 : N
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음(2026-12-03 사용자 지정: 누구나 조사 가능)
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 정형미
+의도 : 정형미가 서쪽 흡연구역을 알고 있었다는 것. G10(재떨이), 유정석의 18:36 증언과 맞물린다. 조사를 일부러 끌었다는 추리는 이 단서에서 빼고, 다른 역할들이 본 교육 영상 장면에 맡긴다(2026-11-17 사용자 지정, 밸런스 조정).
+내용 :
+"정형미 차장님이 오늘 차에서 내리자마자 주차장 구석에서 담배를 꺼내 무시더라고요. 흡연구역은 서쪽이라고 알려 드렸습니다."
+HTML :
+<div class="story-content">
+  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
+  <div class="divider-gold"></div>
+  <div class="clue-speech">
+    <p>정형미 차장님이 오늘 차에서 내리자마자 주차장 구석에서 담배를 꺼내 무시더라고요. 흡연구역은 서쪽이라고 알려 드렸습니다.</p>
+  </div>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L3_외관, L1_회의실
+이미지 주의: 증언 10장(심용택의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+
+단서 그룹 : 심용택의 증언
+파일명 : G_경비실
+
+
+[clue_29]
+코드 : G3
+이름 : 심용택의 증언#7
+clueId : a93d724e-06b4-507f-a7c6-c9f4458e19d0
+variantId : c240f560-ccfb-5bfa-88bf-125dd06743f9
+이미지 : (추후 업로드 예정)
+groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
+유형 : 증언
+단계 : [조사 2단계]
+소모AP : 1
+정렬순서 : 670
+중요도 : 보통
+핵심 단서 여부 : N
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음(2026-12-03 사용자 지정: 누구나 조사 가능)
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 유정석
+의도 : 하도훈이 탕비실 창가에서 담배를 피우다 꽁초를 창 아래 화단에 버리는 버릇이 있었다는 것, 유정석이 그 버릇을 들어 알았다는 것. 그 창가에 하도훈이 서 있곤 했다는 것을 누가 알았는지 생각하게 한다. 2026-12-11 옛 "탕비실 창으로 주차장 쪽에 꽁초를 튕긴다"는 창 바로 아래가 화단이라 오류여서 고쳤다(사용자 지정). 노형철 차 오해는 G4 다툼과 옥상 R-1의 깨진 앞유리로 선다. 앞유리 얘기는 하지 않는다(2026-11-30 사용자 지정, 옛 "유정석 차가 세 시에 들어옴"은 폐기).
+내용 :
+"하도훈 주임이 탕비실 창가에서 담배를 피우다가 꽁초를 바로 아래 화단에 버리는 걸 몇 번 봤습니다. 유정석 팀장님께 말씀드린 적도 있습니다."
+HTML :
+<div class="story-content">
+  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
+  <div class="divider-gold"></div>
+  <div class="clue-speech">
+    <p>하도훈 주임이 탕비실 창가에서 담배를 피우다가 꽁초를 바로 아래 화단에 버리는 걸 몇 번 봤습니다. 유정석 팀장님께 말씀드린 적도 있습니다.</p>
+  </div>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L3_외관, L1_회의실
+이미지 주의: 증언 10장(심용택의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+
+단서 그룹 : 심용택의 증언
+파일명 : G_경비실
+
+
+[clue_30]
+코드 : G4
+이름 : 심용택의 증언#8
+clueId : 442c7069-2fa7-5457-b1c2-151164b7acfc
+variantId : c1b7618e-035a-51e6-8b14-0915ce6a85c4
+이미지 : (추후 업로드 예정)
+groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
+유형 : 증언
+단계 : [조사 2단계]
+소모AP : 1
+정렬순서 : 680
+중요도 : 보통
+핵심 단서 여부 : N
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음(2026-12-03 사용자 지정: 누구나 조사 가능)
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 노형철
+의도 : 언쟁의 내용은 모른다. A9와 맞물려 노형철의 동기로 읽힌다. 실제로는 하도훈이 따진 일이다.
+내용 :
+"이번 주에 노형철 대리님과 하도훈 주임이 경비실 앞에서 언성을 높이는 걸 봤습니다. 무슨 얘기인지는 못 들었습니다."
+HTML :
+<div class="story-content">
+  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
+  <div class="divider-gold"></div>
+  <div class="clue-speech">
+    <p>이번 주에 노형철 대리님과 하도훈 주임이 경비실 앞에서 언성을 높이는 걸 봤습니다. 무슨 얘기인지는 못 들었습니다.</p>
+  </div>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L3_외관, L1_회의실
+이미지 주의: 증언 10장(심용택의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+
+단서 그룹 : 심용택의 증언
+파일명 : G_경비실
+
+
+[clue_31]
+코드 : G5
+이름 : 심용택의 증언#9
+clueId : 5631cf5a-90ac-5c66-8b22-d830a51de738
+variantId : 25a72106-4c8c-5ecf-810a-a9b6cc4b4874
+이미지 : (추후 업로드 예정)
+groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
+유형 : 증언
+단계 : [조사 2단계]
+소모AP : 1
+정렬순서 : 690
+중요도 : 보통
+핵심 단서 여부 : N
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음(2026-12-03 사용자 지정: 누구나 조사 가능)
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 정준희
-의도 : 20:12에 정준희가 2층으로 올라간 이유의 뒷받침. 게시판 T6과 맞물린다. 하도훈이 쓰러진 곳도 이 탕비실이다(2026-11-26). 정준희는 케이크를 꺼내려고 불을 켜다 그를 발견했다. 2026-12-11 냉장고 위치를 더했다(사용자 지정). 정준희의 발견 진술, 하도훈에 대하여#1(침대 아래 시신)과 합치면 침대를 창 아래로 옮긴 사람이 냉장고를 열어 보지 않았다는 것, 침대가 시신을 가리려고 옮겨졌다는 것이 드러난다.
+의도 : A8과 맞물려 정준희의 동기로 읽힌다. 건넨 물건이 유자차라는 것은 쓰지 않는다.
 내용 :
-탕비실 냉장고에 먹다 남은 케이크가 포장된 채 들어 있다. 냉장고는 창 쪽 모서리 바로 옆에 붙어 있다. 간이침대를 창 아래에 붙여 두면 냉장고 문이 반쯤 열리다가 침대 끝에 걸린다.
+"하도훈 주임이 경비실 앞까지 따라 나와서 정준희 씨에게 뭔가를 건네려는 걸 봤습니다. 받지 않고 지나가시더군요."
 HTML :
 <div class="story-content">
-  <p>탕비실 냉장고에 먹다 남은 케이크가 포장된 채 들어 있다. 냉장고는 창 쪽 모서리 바로 옆에 붙어 있다. 간이침대를 창 아래에 붙여 두면 냉장고 문이 반쯤 열리다가 침대 끝에 걸린다.</p>
-</div>
-단서 그룹 : 2층
-
-
-[clue_37]
-코드 : C1
-이름 : 1층#1
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 기록
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 320
-중요도 : 높음
-핵심 단서 여부 : Y
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 전원
-의도 : 실제 천장 높이를 짐작하게 한다. B1과 계산이 어긋나는 출발점. 재단 이름은 게시판 R29로 이어져, 정형미가 회장과 유희철이 뽑은 장학생이라는 것이 드러난다(2026-11-05 사용자 지정).
-내용 :
-창업주 김두환의 동상이다. 한 손을 높이 들고 있다. 안내판: "받침대를 포함한 높이 2.9m. 손끝이 천장에 닿을 듯하여 설치할 때 각별히 조심했습니다. 기증: 두환장학재단 장학생 일동"
-HTML :
-<div class="story-content">
-  <div class="script-direction">1층 전시실에 창업주 김두환의 동상이 서 있다. 한 손을 높이 들고 있다. 받침대에 안내판이 붙어 있다.</div>
+  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
-  <div class="clue-plate">
-    <p>받침대를 포함한 높이 2.9m. 손끝이 천장에 닿을 듯하여 설치할 때 각별히 조심했습니다.</p>
-    <p>기증: 두환장학재단 장학생 일동</p>
+  <div class="clue-speech">
+    <p>하도훈 주임이 경비실 앞까지 따라 나와서 정준희 씨에게 뭔가를 건네려는 걸 봤습니다. 받지 않고 지나가시더군요.</p>
   </div>
 </div>
-단서 그룹 : 1층
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L3_외관, L1_회의실
+이미지 주의: 증언 10장(심용택의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+
+단서 그룹 : 심용택의 증언
+파일명 : G_경비실
 
 
-[clue_38]
-코드 : C2
-이름 : 1층#2
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+[clue_32]
+코드 : A15
+이름 : 심용택의 증언#10
+clueId : af324072-c704-5856-b1c7-e591be0ed0f3
+variantId : 7eea5ff1-e65e-5ef8-a96b-cc40e245e54b
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 기록
-단계 : [조사 1단계]
+groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
+유형 : 증언
+단계 : [조사 2단계]
 소모AP : 1
-정렬순서 : 330
+정렬순서 : 700
 중요도 : 보통
 핵심 단서 여부 : N
 교환 가능 여부 : Y
 획득 가능 여부 : Y
 획득 조건 존재 여부 : N
-획득 조건 내용 : 없음
+획득 조건 내용 : 없음(2026-12-03 사용자 지정: 누구나 조사 가능)
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
-관련 : 전원
-의도 : R1, W5, P4와 맞춰 보게 한다. 닮았다는 말은 쓰지 않는다. 유희철과 유정석의 관계는 쓰지 않는다.
+관련 : 정형미
+의도 : 다른 역할처럼 정형미에게도 겉보기 동기를 준다(사용자 지정). W2와 맞물린다. 실제로 정형미는 그를 신경 쓰지 않았다. 2026-12-11 하도훈의 수첩 메모(옛 하도훈에 대하여#5)를 경비원 증언으로 옮겼다(사용자 지정: 퇴근 직전에 수첩에 적는 것이 어색함). 경비실은 건물 안이 보이지 않으므로 차로 나가던 하도훈이 경비실 앞에서 한 말을 전한다. 코드 A15와 DB 레코드는 그대로 쓴다.
 내용 :
-네 사람이 함께 찍은 옛 사진이다. 아래에 왼쪽부터 이름이 적혀 있다. 김두환, 여문혁, 정태호, 유희철. 여문혁은 작고 야위었다. 정태호는 키가 크고 턱에 면도 자국이 짙다. 유희철은 마른 편으로 표정이 거의 없다.
+"하도훈 주임이 여섯 시 다 돼서 차를 몰고 나가다가 경비실 앞에서 창문을 내리더라고요." "1층 복도에서 정형미 차장님하고 부딪혀서 쏟아진 서류를 주워 드렸답니다. 그게 고충 상담 기록이었다고 하더군요."
 HTML :
 <div class="story-content">
-  <div class="script-direction">1층 전시실에 네 사람이 함께 찍은 옛 사진이 있다. 아래에 왼쪽부터 이름이 적혀 있다.</div>
+  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
-  <div class="clue-paper">
-    <p>김두환, 여문혁, 정태호, 유희철</p>
+  <div class="clue-speech">
+    <p>하도훈 주임이 여섯 시 다 돼서 차를 몰고 나가다가 경비실 앞에서 창문을 내리더라고요.</p>
+    <p>1층 복도에서 정형미 차장님하고 부딪혀서 쏟아진 서류를 주워 드렸답니다. 그게 고충 상담 기록이었다고 하더군요.</p>
   </div>
-  <p>여문혁은 작고 야위었다. 정태호는 키가 크고 턱에 면도 자국이 짙다. 유희철은 마른 편으로 표정이 거의 없다.</p>
 </div>
-단서 그룹 : 1층
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L3_외관, L1_회의실
+이미지 주의: 증언 10장(심용택의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
+단서 그룹 : 심용택의 증언
+파일명 : G_경비실
 
-[clue_39]
+[clue_33]
 코드 : D4
 이름 : 층별 안내 화면
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+clueId : be44a34e-039c-574c-bcbe-ba398a5c0ae8
+variantId : 9479e489-e5b1-52eb-95de-85f053a8777e
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
+groupId : 142d487c-e967-53d5-8bf0-ef88448e5d41
 유형 : 장치
-단계 : [조사 1단계]
+단계 : [조사 2단계]
 소모AP : 0
 정렬순서 : 310
 중요도 : 높음
@@ -1346,256 +1274,682 @@ HTML :
     <p>제작: 2008년 사료관리팀</p>
   </div>
 </div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of the glowing touch screen of a freestanding digital information kiosk, the screen filling most of the frame. The screen shows a plain information page: two simple stacked rounded bars like floor menu buttons, both blank with no drawings, and below them a single empty input box with a number pad. No floor plan, no map, no room diagram anywhere on the screen. Behind the kiosk the exhibition hall is only a soft, dark blur of warm display case lights against plain windowless walls; no windows in the background. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L2_전시실, L1_회의실
+이미지 주의: 화면만 크게 가까이 찍고 전시실은 흐린 배경으로 둔다(방 전체를 넣으면 동상 자리에 화면이 생긴다, 2026-12-11 첫 생성 결과). 화면에 층 그림(도면)은 넣지 않는다. 생성기가 실제 도면도와 다른 배치를 그려 내기 때문이다(2026-12-11 두 번째 생성 결과). 층 안내는 빈 버튼 두 개로만 보여 준다. 전시실에는 창이 없으므로(L2) 배경에도 창을 넣지 않는다.
+
 단서 그룹 : 1층
+파일명 : D4_층별_안내_화면
 
 
-[clue_40]
-코드 : D1
-이름 : 1층#3
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+[clue_34]
+코드 : H1
+이름 : 박혜수에 대하여#1
+clueId : 5fb5c385-db32-5887-9c0b-6662aeee6420
+variantId : 809020d7-05d8-526d-8285-f79b3fa6b795
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 현장
-단계 : [조사 1단계]
+groupId : 38a82340-925e-5477-94bb-cfaf473aed7a
+유형 : 관찰
+단계 : [조사 2단계]
 소모AP : 1
-정렬순서 : 340
+정렬순서 : 710
+중요도 : 보통
+핵심 단서 여부 : N
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : Y
+획득 조건 내용 : 정형미/유정석/노형철/정준희만 조사 가능
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 박혜수
+의도 : 19:55 뒤 화장실에 다녀왔다는 흔적. E1과 맞물린다. 스스로 볼 수 없는 외형이라 본인은 조사할 수 없다.
+내용 :
+박혜수의 소맷단이 젖어 있다.
+HTML :
+<div class="story-content">
+  <p>박혜수의 소맷단이 젖어 있다.</p>
+</div>
+이미지생성용 프롬프트: Use the reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of a woman's forearm resting on the edge of the conference table in the ground-floor meeting room: the cuff of a structured black wool blazer sleeve, the hem visibly darkened and damp with water, a slim wristwatch just visible at the wrist. Only the sleeve and hand are in frame. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No faces; no other part of anyone is visible beyond what is described. No text, no letters, no words, no readable numbers.
+레퍼런스: L1_회의실
+이미지 주의: 박혜수 역할 이미지의 검은 울 블레이저와 같은 소매. 얼굴은 넣지 않는다. 참고 이미지로 L1 하나만 넣는다.
+
+단서 그룹 : 박혜수에 대하여
+파일명 : H1_젖은_소맷단
+
+
+[clue_35]
+코드 : W1
+이름 : 박혜수에 대하여#2
+clueId : 54a7b593-57bf-585f-9cc1-32d5597f7440
+variantId : 21250011-8a22-5b2d-b37f-e0cd2afc6748
+이미지 : (추후 업로드 예정)
+groupId : 38a82340-925e-5477-94bb-cfaf473aed7a
+유형 : 물증
+단계 : [조사 2단계]
+소모AP : 0
+정렬순서 : 720
 중요도 : 높음
 핵심 단서 여부 : Y
 교환 가능 여부 : Y
 획득 가능 여부 : Y
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음
+획득 조건 존재 여부 : Y
+획득 조건 내용 : 정형미/유정석/노형철/정준희만 조사 가능. 비밀코드 02028 입력. 잠금 번호는 소유자의 사번.
+비밀코드 목록 : 02028
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
-관련 : 노형철
-의도 : 창밖이 확정된 뒤에도 후보가 남게 한다. 노형철의 20:00~20:08, 앞유리와 맞물린다. 노형철은 소리가 나서 이 창을 열고 내다봤다(2026-11-26, 창틀 페인트 삭제).
-내용 :
-회의실 창은 잠겨 있지 않아 쉽게 열린다. 건물 뒤쪽으로 나 있고, 사람이 넘어갈 수 있는 크기다.
-HTML :
+관련 : 박혜수
+의도 : 18:20 통화(A5)와 옛 결재 서류를 보여 준다. 소방수라는 말은 쓰지 않으며 조사 4단계의 M1, M3, N6과 합쳐야 이 지출의 정체가 드러난다. 내일 상담은 장면 4의 명함으로 옮겼다(박혜수 쏠림 완화). 번호 추리: 실마리의 "영업본부"에서 게시판 R4(2008년 영업본부 인사, 02028 박혜수)로 이어진다. 사원증 사진 실마리는 답이 바로 보여 바꿨다(2026-11-11 사용자 지정, 박혜수 쏠림 완화).
+질문 HTML :
 <div class="story-content">
-  <p>회의실 창은 잠겨 있지 않아 쉽게 열린다. 건물 뒤쪽으로 나 있고, 사람이 넘어갈 수 있는 크기다.</p>
+  <p>박혜수의 휴대폰이 잠겨 있다. 숫자 5자리를 넣어야 한다.</p>
+  <p>잠금 화면 배경은 단체 사진이다. 사진 속 현수막에 "2003 영업본부 워크숍"이라고 적혀 있다.</p>
 </div>
-단서 그룹 : 1층
-
-
-[clue_42]
-코드 : D3
-이름 : 1층#4
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 현장
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 350
-중요도 : 보통
-핵심 단서 여부 : N
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 정준희, 유정석
-의도 : 정준희와 유정석에게 기회를 준다. 두 사람은 20:00~20:08에 각각 1층 여자화장실과 남자화장실에 있었다. 화장실 창은 늘 조금 열어 둔다(2026-11-26 사용자 지정). 도면과 맞추면 탕비실 창과 가깝다는 것을 알 수 있다.
 내용 :
-1층 화장실 두 곳의 창이 모두 조금씩 열려 있다. 잠겨 있지 않고, 건물 뒤쪽으로 나 있다. 체구가 아주 작은 사람이 아니면 드나들 수 없는 크기다.
+박혜수의 휴대폰이다. 오늘 통화 기록에 18:20 발신 1건이 있다. 상대는 010-XXXX-2916이다. 저장되지 않은 번호다. 사진첩에 옛 결재 서류를 찍은 사진이 있다. 날짜는 2012년 9월과 2024년 3월이다. 지출 명목은 둘 다 "소방 안전 특별 점검비", 지급처는 "한결안전관리"다. 결재자 칸은 가려져 있다.
 HTML :
 <div class="story-content">
-  <p>1층 화장실 두 곳의 창이 모두 조금씩 열려 있다. 잠겨 있지 않고, 건물 뒤쪽으로 나 있다. 체구가 아주 작은 사람이 아니면 드나들 수 없는 크기다.</p>
-</div>
-단서 그룹 : 1층
-
-
-[clue_43]
-코드 : G8
-이름 : 심용택에 대하여#1
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 증언
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 610
-중요도 : 보통
-핵심 단서 여부 : N
-교환 가능 여부 : Y
-획득 가능 여부 : Y
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 심용택
-의도 : 2026-12-10 외형 묘사를 증언으로 바꿨다(사용자 지정, 외형은 단계 2 지시문으로 옮김). 아침에 재떨이가 비어 있었다는 것(심용택에 대하여#5와 합치면 오늘 흡연구역에서 피운 담배는 두 개뿐), 새벽에 비가 왔다는 것, 시신 발견 뒤 건물 안 바닥이 깨끗했다는 것. 도면(창 아래가 화단)과 합쳐야 창으로 드나든 사람이 없다는 것이 드러난다.
-내용 :
-"아침에 출근하면 건물 밖을 한 바퀴 돌면서 청소부터 합니다. 주차장 청소에 쓰레기통 정리까지 하는데, 재떨이도 그때 비웁니다. 오늘 아침에도 깨끗이 비워 뒀습니다." "그렇게 한 바퀴 돌 때 보니 새벽에 내린 비로 땅이 젖어 있었습니다. 이런 날은 흙이 묻어 들어오기 쉬워서, 아까 불려 들어온 뒤에 건물 안을 한 번 둘러봤습니다. 바닥은 다 깨끗했습니다."
-HTML :
-<div class="story-content">
-  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
+  <div class="script-direction">박혜수의 휴대폰을 열어 보았다.</div>
   <div class="divider-gold"></div>
-  <div class="clue-speech">
-    <p>아침에 출근하면 건물 밖을 한 바퀴 돌면서 청소부터 합니다. 주차장 청소에 쓰레기통 정리까지 하는데, 재떨이도 그때 비웁니다. 오늘 아침에도 깨끗이 비워 뒀습니다.</p>
-    <p>그렇게 한 바퀴 돌 때 보니 새벽에 내린 비로 땅이 젖어 있었습니다. 이런 날은 흙이 묻어 들어오기 쉬워서, 아까 불려 들어온 뒤에 건물 안을 한 번 둘러봤습니다. 바닥은 다 깨끗했습니다.</p>
+  <div class="clue-screen">
+    <div class="screen-head">통화 기록 · 오늘</div>
+    <p>18:20 발신 · 010-XXXX-2916</p>
+  </div>
+  <p>저장되지 않은 번호다.</p>
+  <p>사진첩에 옛 결재 서류를 찍은 사진이 있다. 결재자 칸은 가려져 있다.</p>
+  <div class="clue-paper">
+    <p>2012년 9월 · 지출 명목: 소방 안전 특별 점검비 · 지급처: 한결안전관리</p>
+    <p>2024년 3월 · 지출 명목: 소방 안전 특별 점검비 · 지급처: 한결안전관리</p>
   </div>
 </div>
-단서 그룹 : 심용택에 대하여
+이미지생성용 프롬프트: Use the reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of a woman's slim black smartphone lying on the conference table in the ground-floor meeting room. The lock screen glows with a faded old group photo as wallpaper: a crowd of tiny figures standing in rows under a long banner, too small to show any faces, with a blurred keypad overlay. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L1_회의실
+이미지 주의: 잠금 화면 배경의 단체 사진은 사람이 아주 작게, 얼굴 없이. 현수막 글씨는 읽히지 않게(질문 글이 알려 준다). 참고 이미지로 L1 하나만 넣는다.
+
+단서 그룹 : 박혜수에 대하여
+파일명 : W1_박혜수_휴대폰
 
 
-[clue_45]
-코드 : G6
-이름 : 심용택에 대하여#2
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+[clue_36]
+코드 : H3
+이름 : 박혜수에 대하여#3
+clueId : a64b7967-adb6-4dce-9ba9-837a7395f5af
+variantId : 1d50628c-5f7d-494b-90c2-d8ae0beb16a4
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 증언
-단계 : [조사 1단계]
+groupId : 38a82340-925e-5477-94bb-cfaf473aed7a
+유형 : 물증
+단계 : [조사 2단계]
 소모AP : 1
-정렬순서 : 620
+정렬순서 : 730
 중요도 : 보통
 핵심 단서 여부 : N
 교환 가능 여부 : Y
 획득 가능 여부 : Y
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음
+획득 조건 존재 여부 : Y
+획득 조건 내용 : 정형미/유정석/노형철/정준희만 조사 가능
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
-관련 : 하도훈
-의도 : A3(로그인 18:37)과 어긋나 재입장을 추리하게 한다. 저녁 식사 시간을 알고 몰래 돌아왔다는 것은 쓰지 않는다.
+관련 : 박혜수
+의도 : 박혜수가 "담배를 피우러 나갔다"고 한 말과 어긋난다. 오늘 한 대도 피우지 않았다는 것(비밀 "오늘 2층에 있었던 일")과 맞물린다. G10(재떨이 꽁초 두 개)과 합치면 19:55 외출의 목적이 담배가 아니었다는 데 닿는다(2026-11-26 사용자 지정, 변호사 명함에서 바꿈. 명함은 장면 4에 그대로 나온다).
 내용 :
-"하도훈 주임은 5시 50분에 나가는 걸 봤습니다. 다시 들어오는 건 못 봤어요." "6시 20분부터 50분까지는 경비실에서 저녁을 먹느라 입구를 제대로 못 봤습니다."
+박혜수의 핸드백에 담뱃갑이 하나 있다. 포장을 뜯지 않은 그대로다.
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
-  <div class="divider-gold"></div>
-  <div class="clue-speech">
-    <p>하도훈 주임은 5시 50분에 나가는 걸 봤습니다. 다시 들어오는 건 못 봤어요.</p>
-    <p>6시 20분부터 50분까지는 경비실에서 저녁을 먹느라 입구를 제대로 못 봤습니다.</p>
-  </div>
+  <p>박혜수의 핸드백에 담뱃갑이 하나 있다. 포장을 뜯지 않은 그대로다.</p>
 </div>
-단서 그룹 : 심용택에 대하여
+이미지생성용 프롬프트: Use the reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Extreme close-up of a single slim, elegant pack of cigarettes in muted pale colors, resting on the soft dark wine-red satin lining inside a woman's handbag. The pack fills most of the frame. It is still completely sealed in its clear cellophane wrapping, the thin tear strip untouched and the lid never opened, the cellophane catching a small glint of light. Only the pack and the folds of satin lining around it are in view: no handles, no zippers, no straps, no keys, no wallet, no pen, no other objects, no room in the background. Every piece of writing and print on the pack is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette, cold white fluorescent light from above, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L1_회의실
+이미지 주의: 담뱃갑 하나만 크게 보여 준다. 핸드백 전체나 다른 소지품을 그리면 단서가 말하지 않은 것까지 보인다. 첫 생성 결과(2026-12-11)는 남자 가방과 물건처럼 보이기도 했다. 핸드백 안이라는 것은 와인색 안감으로만 보여 준다. 담뱃갑은 가늘고 단정한 모양, 비닐 포장과 뜯는 띠가 그대로인 것이 보이게. 상표와 경고 문구는 읽히지 않게. 참고 이미지로 L1 하나만 넣는다(화풍만).
+
+단서 그룹 : 박혜수에 대하여
+파일명 : H3_뜯지_않은_담뱃갑
 
 
-[clue_46]
-코드 : G7
-이름 : 심용택에 대하여#3
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+[clue_37]
+코드 : J1
+이름 : 정형미에 대하여#1
+clueId : ac8cf330-a312-58d9-9549-4bc19acfda9b
+variantId : 92515a5c-637a-581d-8080-f7ff3757510f
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 증언
-단계 : [조사 1단계]
+groupId : 55736b05-b4c7-52a3-a329-5963556a3c91
+유형 : 관찰
+단계 : [조사 2단계]
 소모AP : 1
-정렬순서 : 630
+정렬순서 : 810
+중요도 : 높음
+핵심 단서 여부 : Y
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : Y
+획득 조건 내용 : 박혜수/유정석/노형철/정준희만 조사 가능
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 정형미
+의도 : 장면 4의 허리띠, R27과 맞물린다. 먼지의 정체는 쓰지 않는다. 스스로 볼 수 없는 외형이라 본인은 조사할 수 없다.
+내용 :
+정형미의 마스크 겉면 가운데에 먼지가 묻은 듯한 자국이 있다.
+HTML :
+<div class="story-content">
+  <p>정형미의 마스크 겉면 가운데에 먼지가 묻은 듯한 자국이 있다.</p>
+</div>
+이미지생성용 프롬프트: Use the reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of a plain white disposable face mask lying flat on the conference table in the ground-floor meeting room. In the center of its outer surface there is a faint grey-brown smudge, as if dust got on it. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L1_회의실
+이미지 주의: 얼굴에 쓴 모습으로 그리지 않는다. 자국은 가운데에 옅게. 끈이나 허리띠는 넣지 않는다. 참고 이미지로 L1 하나만 넣는다.
+
+단서 그룹 : 정형미에 대하여
+파일명 : J1_마스크
+
+
+[clue_38]
+코드 : J2
+이름 : 정형미에 대하여#2
+clueId : 9724984b-72c8-48c7-8e29-ba79fe9d4529
+variantId : 19e66cdd-aea0-4dfd-a942-88d4da30d3ab
+이미지 : (추후 업로드 예정)
+groupId : 55736b05-b4c7-52a3-a329-5963556a3c91
+유형 : 물증
+단계 : [조사 2단계]
+소모AP : 1
+정렬순서 : 820
 중요도 : 보통
 핵심 단서 여부 : N
 교환 가능 여부 : Y
 획득 가능 여부 : Y
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음
+획득 조건 존재 여부 : Y
+획득 조건 내용 : 박혜수/유정석/노형철/정준희만 조사 가능
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
-관련 : 전원
-의도 : 유정석에게 물으면 야근할 일이 없었다는 것이 나온다. 밤에 만난 사람이 있었다는 추리로 이어진다. 2026-12-11 시작 시기(재작년 겨울, 2024년 겨울)와 그 전에는 없던 일이라는 것을 더했다(사용자 지정). 박혜수와 하도훈의 만남이 2년 가까이 된 것과 맞고, 여문혁이 사라진 2024년 3월보다 뒤다. 누가 만났는지는 이 증언만으로 알 수 없다.
+관련 : 정형미
+의도 : 시신이 발견된 뒤 회장이 정형미에게 연락했다는 것. 박혜수가 회장에게 전화로 보고한 직후다. 정형미가 회장과 직접 통한다는 것, 조사 내내 휴대폰을 자주 들여다봤다는 다른 역할들의 진술과 맞물린다. 메시지 내용은 쓰지 않는다. 19:58 회신은 그녀가 그 자리에서 읽어 알림으로 남지 않는다(2026-11-26 사용자 지정, 서류 가방에서 바꿈. 범행 방법은 드러내지 않는다).
 내용 :
-"재작년 겨울쯤부터 퇴근 시간이 지나도 2층에 불이 켜져 있는 날이 가끔 있었습니다. 그 전에는 없던 일이라 야근이 늘었나 보다 했죠."
+정형미의 휴대폰 잠금 화면에 알림이 하나 떠 있다. "회장님 · 20:21 · 새 메시지 1건". 내용은 가려져 있다.
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
+  <div class="script-direction">정형미의 휴대폰 잠금 화면에 알림이 하나 떠 있다.</div>
   <div class="divider-gold"></div>
-  <div class="clue-speech">
-    <p>재작년 겨울쯤부터 퇴근 시간이 지나도 2층에 불이 켜져 있는 날이 가끔 있었습니다. 그 전에는 없던 일이라 야근이 늘었나 보다 했죠.</p>
+  <div class="clue-screen">
+    <p>회장님 · 20:21 · 새 메시지 1건</p>
+  </div>
+  <p>내용은 가려져 있다.</p>
+</div>
+이미지생성용 프롬프트: Use the reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of a smartphone lying on the conference table in the ground-floor meeting room, its lock screen lit up with a single notification banner near the top, the rest of the screen dark. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L1_회의실
+이미지 주의: 알림의 보낸 사람, 시각, 내용 모두 읽히지 않게(단서 글이 알려 준다). 참고 이미지로 L1 하나만 넣는다.
+
+단서 그룹 : 정형미에 대하여
+파일명 : J2_정형미_휴대폰_알림
+
+
+[clue_39]
+코드 : W2
+이름 : 정형미에 대하여#3
+clueId : 3fdad627-58b6-5285-8e25-59050faa54a3
+variantId : 7b66e430-3f22-5544-acb7-d4ffd99a4523
+이미지 : (추후 업로드 예정)
+groupId : 55736b05-b4c7-52a3-a329-5963556a3c91
+유형 : 물증
+단계 : [조사 2단계]
+소모AP : 0
+정렬순서 : 830
+중요도 : 높음
+핵심 단서 여부 : Y
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : Y
+획득 조건 내용 : 박혜수/유정석/노형철/정준희만 조사 가능. 비밀코드 01002 입력. 번호는 유희철의 사번.
+비밀코드 목록 : 01002
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 정형미
+의도 : 정형미가 교육 영상을 틀던 노트북이다. 오늘 일을 말해 주는 것은 넣지 않는다(범인을 바로 가리키지 않게). 동기와 과거의 배신만 보인다. 맞물림: R15, R24. 번호 추리: R1, R2(다001→01002), R29("은사님" 유희철), R14, R16.
+질문 HTML :
+<div class="story-content">
+  <p>정형미의 노트북이 잠겨 있다. 비밀번호는 숫자 5자리다.</p>
+  <div class="clue-screen">
+    <div class="screen-head">로그인</div>
+    <p>비밀번호 힌트: 은사님</p>
   </div>
 </div>
-단서 그룹 : 심용택에 대하여
+내용 :
+정형미의 노트북에 2013년 고충 상담 기록 파일이 들어 있다. 상담자 칸에 재무본부 권세영. 함께 저장된 메모: "제보 자료와 제보자 이름, 회장님께 직접 보고함."
+HTML :
+<div class="story-content">
+  <div class="script-direction">정형미의 노트북을 열어 보았다. 2013년 고충 상담 기록 파일이 들어 있다.</div>
+  <div class="divider-gold"></div>
+  <div class="clue-screen">
+    <div class="screen-head">고충 상담 기록 · 2013</div>
+    <p>상담자: 재무본부 권세영</p>
+    <div class="screen-head">함께 저장된 메모</div>
+    <p>제보 자료와 제보자 이름, 회장님께 직접 보고함.</p>
+  </div>
+</div>
+이미지생성용 프롬프트: Use the reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of a slim silver laptop open on the conference table in the ground-floor meeting room, its screen showing a plain login screen with a single password field filled with dots. A thin stack of folders beside it. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L1_회의실
+이미지 주의: 참고 이미지로 L1 하나만 넣는다.
+
+단서 그룹 : 정형미에 대하여
+파일명 : W2_노트북
 
 
-[clue_47]
-코드 : G9
-이름 : 심용택에 대하여#4
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+[clue_40]
+코드 : P7
+이름 : 유정석에 대하여#1
+clueId : 7310bb3a-d591-5fe3-93b5-473bce3ca3f4
+variantId : 65de274d-d8ef-545c-8777-b74d76415118
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 증언
-단계 : [조사 1단계]
+groupId : 23558ed1-354a-57cb-a5df-fcd95fa6793a
+유형 : 관찰
+단계 : [조사 2단계]
 소모AP : 1
-정렬순서 : 640
+정렬순서 : 910
 중요도 : 보통
 핵심 단서 여부 : N
 교환 가능 여부 : Y
 획득 가능 여부 : Y
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음
+획득 조건 존재 여부 : Y
+획득 조건 내용 : 박혜수/정형미/노형철/정준희만 조사 가능
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
-관련 : 여문혁
-의도 : 차 주인이 누구인지는 모른다. 유정석이 아버지가 실종된 날과 맞춰 보면 둘이 함께 사라졌다는 짐작으로 이어지고, 조사 3단계 N7의 "3월 4일 희철"과도 맞는다. 노형철이 기억하는 출근 중단 시점과도 맞는다.
+관련 : 유정석
+의도 : 박혜수의 젖은 소맷단(H1)처럼 피를 씻은 흔적으로 보이게 한다. 실제로는 20:04쯤 통화를 끊고 1층 남자화장실에서 세수를 하다 젖었다. 통화 중 쏟은 눈물을 감추려던 것이다(2026-11-26 사용자 지정, 통화 기록에서 바꿈. 알리바이를 대신 증명해 주는 단서는 두지 않는다).
 내용 :
-"2년 전 2월에 사료관리팀이 다 워크숍을 가서 건물이 빈 날이 있었습니다. 그날 본사에서 나이 지긋한 분이 혼자 오셔서 열쇠를 받아 2층에 한참 계시다 가셨어요." "3월 초에는 여 팀장님이 밤에 손님 차를 타고 나가셨는데, 그 뒤로 못 뵈었습니다."
+유정석의 셔츠 소맷부리가 젖어 있다.
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
-  <div class="divider-gold"></div>
-  <div class="clue-speech">
-    <p>2년 전 2월에 사료관리팀이 다 워크숍을 가서 건물이 빈 날이 있었습니다. 그날 본사에서 나이 지긋한 분이 혼자 오셔서 열쇠를 받아 2층에 한참 계시다 가셨어요.</p>
-    <p>3월 초에는 여 팀장님이 밤에 손님 차를 타고 나가셨는데, 그 뒤로 못 뵈었습니다.</p>
-  </div>
+  <p>유정석의 셔츠 소맷부리가 젖어 있다.</p>
 </div>
-단서 그룹 : 심용택에 대하여
+이미지생성용 프롬프트: Use the reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of a man's hand resting on a thin folder on the conference table in the ground-floor meeting room: the buttoned cuff of a long-sleeved light grey dress shirt, visibly darkened and damp with water at the edge. Only the cuff and hand are in frame. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No faces; no other part of anyone is visible beyond what is described. No text, no letters, no words, no readable numbers.
+레퍼런스: L1_회의실
+이미지 주의: 유정석 역할 이미지의 연회색 셔츠. 얼굴은 넣지 않는다. 참고 이미지로 L1 하나만 넣는다.
+
+단서 그룹 : 유정석에 대하여
+파일명 : P7_젖은_소맷부리
 
 
 [clue_41]
-코드 : G10
-이름 : 심용택에 대하여#5
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+코드 : A10
+이름 : 유정석에 대하여#2
+clueId : f9a61fef-ab83-517c-b660-e8ab04ef6252
+variantId : 0f944544-a526-5864-8754-ba006cbfbb58
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 증언
-단계 : [조사 1단계]
+groupId : 23558ed1-354a-57cb-a5df-fcd95fa6793a
+유형 : 물증
+단계 : [조사 2단계]
 소모AP : 1
-정렬순서 : 650
+정렬순서 : 920
 중요도 : 보통
 핵심 단서 여부 : N
 교환 가능 여부 : Y
 획득 가능 여부 : Y
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음
+획득 조건 존재 여부 : Y
+획득 조건 내용 : 박혜수/정형미/노형철/정준희만 조사 가능
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 유정석
+의도 : 출력본은 A3의 번호와 합쳐 유정석이 하도훈의 뒷담화를 알고 있었다는 동기가 된다. 누가 썼는지는 적지 않는다.
+내용 :
+유정석의 책상 서랍에 접힌 종이 한 장이 들어 있다. 익명 라운지 글 "우리 새 팀장 한 달 보고"를 출력한 것으로, 작성자 ID 익명7315에 동그라미가 쳐져 있다.
+HTML :
+<div class="story-content">
+  <div class="script-direction">유정석의 책상 서랍에 접힌 종이 한 장이 들어 있다. 익명 라운지 글을 출력한 것이다. 작성자 ID에 동그라미가 쳐져 있다.</div>
+  <div class="divider-gold"></div>
+  <div class="clue-paper">
+    <div class="paper-head">익명 라운지</div>
+    <p>우리 새 팀장 한 달 보고</p>
+    <p>작성자: <span class="circled">익명7315</span></p>
+  </div>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of a half-opened office desk drawer at night. Inside lies a single sheet of printed paper folded in half and opened again, showing a printed web forum post. On one small part of the page a hand-drawn circle in black pen stands out. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L4_사료관리팀_사무실, L1_회의실
+이미지 주의: 출력물은 게시판 글 화면을 뽑은 종이다. 동그라미 하나만 또렷하게.
+
+단서 그룹 : 유정석에 대하여
+파일명 : A10_서랍_속_출력물
+
+
+[clue_42]
+코드 : A13
+이름 : 유정석에 대하여#3
+clueId : 72a6287c-b9b4-59fd-8c80-0508aa27e2d4
+variantId : 75685aa5-968e-5b1e-9c18-7d24aec24170
+이미지 : (추후 업로드 예정)
+groupId : 23558ed1-354a-57cb-a5df-fcd95fa6793a
+유형 : 물증
+단계 : [조사 2단계]
+소모AP : 1
+정렬순서 : 930
+중요도 : 보통
+핵심 단서 여부 : N
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : Y
+획득 조건 내용 : 박혜수/정형미/노형철/정준희만 조사 가능
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 유정석
+의도 : 둔기로 오해할 수 있는 사무실 물건. 유정석이 취미로 가꾸는 화분이다. 범행과 무관하다. 흙 위 조약돌로 둔기를 착각하게 하고, 조약돌로 내리친 뒤 창밖 화단으로 떨어뜨렸다는 착각까지 열어 둔다(2026-11-26 사용자 지정). 피 묻은 돌은 없다. 빈자리나 사라진 돌 같은 표시는 두지 않는다. 돌 크기는 적지 않고 플레이어가 상상하게 둔다.
+내용 :
+유정석의 자리 뒤 선반에 화분이 여러 개 놓여 있다. 흙 위에 조약돌이 깔려 있다.
+HTML :
+<div class="story-content">
+  <p>유정석의 자리 뒤 선반에 화분이 여러 개 놓여 있다. 흙 위에 조약돌이 깔려 있다.</p>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of a row of several small potted plants on a wooden shelf, a mix of green foliage plants and small succulents in simple ceramic pots. The soil in each pot is covered with a layer of small smooth pebbles. The office behind is only a soft blur. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L4_사료관리팀_사무실, L1_회의실
+이미지 주의: 화분과 조약돌만 가까이 찍는다. 조약돌이 빠진 자리 같은 흔적은 넣지 않는다.
+
+단서 그룹 : 유정석에 대하여
+파일명 : A13_화분_선반
+
+
+[clue_43]
+코드 : W3
+이름 : 유정석에 대하여#4
+clueId : 4f104247-8137-5045-af3c-d76b9a04ce2d
+variantId : e234b978-1cb5-58a5-a20f-a908ee077273
+이미지 : (추후 업로드 예정)
+groupId : 23558ed1-354a-57cb-a5df-fcd95fa6793a
+유형 : 물증
+단계 : [조사 2단계]
+소모AP : 0
+정렬순서 : 940
+중요도 : 높음
+핵심 단서 여부 : Y
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : Y
+획득 조건 내용 : 박혜수/정형미/노형철/정준희만 조사 가능. 비밀코드 1022 입력. 번호는 유정석의 생일(2026-12-12 10월 12일에서 10월 22일로 옮김, 정준희 환영회와 같은 날).
+비밀코드 목록 : 1022
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 유정석
+의도 : 유희철의 아들이라는 것과 아버지의 실종. 여문혁과 같은 날이라는 연결은 G9와 조사 4단계 M2로 미루려고 날짜를 적지 않았다. 번호 추리: R7, F105.
+질문 HTML :
+<div class="story-content">
+  <p>유정석의 캐비닛이 잠겨 있다. 숫자 4자리를 넣어야 한다.</p>
+  <p>자물쇠 옆에 작은 생일 케이크 스티커가 붙어 있다.</p>
+</div>
+내용 :
+유정석의 캐비닛에 가족관계증명서가 들어 있다. 본인 유정석, 부 유희철. 유희철의 실종 신고 서류가 함께 있다.
+HTML :
+<div class="story-content">
+  <div class="script-direction">유정석의 캐비닛을 열어 보았다.</div>
+  <div class="divider-gold"></div>
+  <p>가족관계증명서가 들어 있다.</p>
+  <div class="clue-paper">
+    <div class="paper-head">가족관계증명서</div>
+    <p>본인: 유정석</p>
+    <p>부: 유희철</p>
+  </div>
+  <p>유희철의 실종 신고 서류가 함께 있다.</p>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of a grey steel office cabinet door in the second-floor office at night, locked with a four-dial combination padlock. Right next to the lock a small cute cake-shaped sticker is stuck on the metal. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L4_사료관리팀_사무실, L1_회의실
+이미지 주의: 자물쇠 옆 케이크 스티커는 질문 글에 나오는 것이라 넣는다.
+
+단서 그룹 : 유정석에 대하여
+파일명 : W3_캐비닛
+
+
+[clue_44]
+코드 : A12
+이름 : 노형철에 대하여#1
+clueId : fa91e01f-855a-5ab9-b1cb-2f60a11b161c
+variantId : 783eb3dc-a790-55b2-af27-991b13143108
+이미지 : (추후 업로드 예정)
+groupId : 8c4b4def-82c6-5d12-8136-29d77c09a115
+유형 : 물증
+단계 : [조사 2단계]
+소모AP : 1
+정렬순서 : 1010
+중요도 : 보통
+핵심 단서 여부 : N
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : Y
+획득 조건 내용 : 박혜수/정형미/유정석/정준희만 조사 가능
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 노형철
+의도 : 둔기로 오해할 수 있는 사무실 물건. A1의 상처 크기와 맞춰 볼 수 있다. 범행과 무관하다. 가짜 흉기라 겉이 깨끗하다는 것까지 적는다(2026-12-11 사용자 지정).
+내용 :
+노형철의 책상 위에 스테인리스 텀블러가 있다. 겉은 깨끗한 편이다.
+HTML :
+<div class="story-content">
+  <p>노형철의 책상 위에 스테인리스 텀블러가 있다. 겉은 깨끗한 편이다.</p>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A plain stainless steel tumbler standing on an office desk at night next to a keyboard and a few file folders. Its brushed metal surface is clean and reflects the cold fluorescent light. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L4_사료관리팀_사무실, L1_회의실
+이미지 주의: 가짜 흉기다. 깨끗하게.
+
+단서 그룹 : 노형철에 대하여
+파일명 : A12_텀블러
+
+
+[clue_45]
+코드 : H2
+이름 : 노형철에 대하여#2
+clueId : f2a31f51-16a3-50c7-bce1-505185ec81ed
+variantId : 9db2ba31-b2e1-52c2-ac02-eedf36d6fea4
+이미지 : (추후 업로드 예정)
+groupId : 8c4b4def-82c6-5d12-8136-29d77c09a115
+유형 : 물증
+단계 : [조사 2단계]
+소모AP : 1
+정렬순서 : 1020
+중요도 : 보통
+핵심 단서 여부 : N
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : Y
+획득 조건 내용 : 박혜수/정형미/유정석/정준희만 조사 가능
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 노형철
+의도 : 모르고 보면 정준희에게 마음을 전하려고 준비한 선물로 보인다. A8("형철이 말에는 잘 웃는다"), G5와 합치면 하도훈과 노형철이 같은 신입에게 마음을 쓰고 있었다는 의심이 된다. 실제로는 자기 고백글 때문에 소문에 휘말린 정준희에게 사과하려고 사 둔 것이다. 누구에게 줄 것인지는 쓰지 않는다(2026-11-26 사용자 지정, 팔꿈치 페인트에서 바꿈).
+내용 :
+노형철 책상의 아래 서랍에 리본을 묶은 작은 상자가 있다. 상자 안에는 마카롱이 가지런히 들어 있다.
+HTML :
+<div class="story-content">
+  <p>노형철 책상의 아래 서랍에 리본을 묶은 작은 상자가 있다. 상자 안에는 마카롱이 가지런히 들어 있다.</p>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of an opened lower desk drawer at night. Inside sits a small white gift box with a thin ribbon untied beside it, the lid lifted to show a neat row of pastel-colored macarons. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L4_사료관리팀_사무실, L1_회의실
+
+단서 그룹 : 노형철에 대하여
+파일명 : H2_마카롱_상자
+
+
+[clue_46]
+코드 : W4
+이름 : 노형철에 대하여#3
+clueId : 4791dfa7-0e5a-539e-9b61-15700d546328
+variantId : feb160cd-db99-56bb-89bb-3a8b5d22d799
+이미지 : (추후 업로드 예정)
+groupId : 8c4b4def-82c6-5d12-8136-29d77c09a115
+유형 : 물증
+단계 : [조사 2단계]
+소모AP : 0
+정렬순서 : 1030
+중요도 : 높음
+핵심 단서 여부 : Y
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : Y
+획득 조건 내용 : 박혜수/정형미/유정석/정준희만 조사 가능. 비밀코드 05087 입력. 번호는 전임 팀장의 사번.
+비밀코드 목록 : 05087
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 노형철
+의도 : 고백글의 출처와 위협의 존재. 소방수라는 말은 쓰지 않는다. 만년필은 2000년에 근속 20주년이면 1980년 입사자, 곧 창업 멤버의 물건이라는 추리로 여문혁과의 관계를 짐작하게 한다. 누구에게 받았는지는 쓰지 않는다. 번호 추리: 게시판 T1, T3(사료관리팀 전용).
+질문 HTML :
+<div class="story-content">
+  <p>노형철의 책상 서랍이 번호 자물쇠로 잠겨 있다. 숫자 5자리를 맞춰야 한다.</p>
+  <p>자물쇠에 "팀장님 것"이라고 적힌 견출지가 붙어 있다.</p>
+</div>
+내용 :
+노형철의 책상 서랍에 낡은 수첩이 들어 있다. 띄어쓰기 없이 빽빽한 글이 몇 편 있고, 그중 한 편은 단체방의 고백글과 똑같다. 보낸 사람 이름이 없는 인쇄물: "자료를 넘기지 않으면 배임으로 처리한다. 정태호와 같은 최후를 맞고 싶지 않다면 생각을 고쳐라." 여문혁의 이름이 적힌 감사보고서 초안이 함께 있다. 서랍 구석에 낡은 만년필이 케이스에 담겨 있다. 몸통에 "DH상사 근속 20주년 기념 2000"이라고 새겨져 있다.
+HTML :
+<div class="story-content">
+  <div class="script-direction">노형철의 책상 서랍을 열어 보았다.</div>
+  <div class="divider-gold"></div>
+  <p>낡은 수첩이 들어 있다. 띄어쓰기 없이 빽빽한 글이 몇 편 있고, 그중 한 편은 단체방의 고백글과 똑같다.</p>
+  <p>보낸 사람 이름이 없는 인쇄물이 있다.</p>
+  <div class="clue-paper">
+    <p>자료를 넘기지 않으면 배임으로 처리한다. 정태호와 같은 최후를 맞고 싶지 않다면 생각을 고쳐라.</p>
+  </div>
+  <p>여문혁의 이름이 적힌 감사보고서 초안이 함께 있다.</p>
+  <p>서랍 구석에 낡은 만년필이 케이스에 담겨 있다. 몸통에 글자가 새겨져 있다.</p>
+  <div class="clue-plate">
+    <p>DH상사 근속 20주년 기념 2000</p>
+  </div>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of the top drawer of an office desk at night, locked with a small five-dial combination lock. A small white label sticker with a short handwritten note is stuck on the lock. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L4_사료관리팀_사무실, L1_회의실
+이미지 주의: 견출지 글씨는 읽히지 않게(질문 글이 알려 준다).
+
+단서 그룹 : 노형철에 대하여
+파일명 : W4_잠긴_서랍
+
+
+[clue_47]
+코드 : A11
+이름 : 정준희에 대하여#1
+clueId : 84057b72-7f8d-5201-88c0-77a5762c68a2
+variantId : 4f2536a5-6fb7-5c92-a1f4-194349d4268f
+이미지 : (추후 업로드 예정)
+groupId : e57d514d-46fd-5807-8387-f025226a2f89
+유형 : 물증
+단계 : [조사 2단계]
+소모AP : 1
+정렬순서 : 1110
+중요도 : 높음
+핵심 단서 여부 : Y
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : Y
+획득 조건 내용 : 박혜수/정형미/유정석/노형철만 조사 가능
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 전원
-의도 : 꽁초 두 개. 아침에 비어 있었다는 것은 심용택에 대하여#1에 있다. 둘을 합쳐야 오늘 흡연구역에서 피운 담배가 두 개뿐이라는 것이 드러난다(2026-12-10). 유정석의 18:36 흡연(정형미와 함께)과 맞추면 그 뒤로 여기서 담배를 피운 사람이 없다는 추리가 된다. 박혜수와 정형미의 '담배' 말과 어긋나는지는 이 짝으로만 드러난다(2026-11-17 사용자 지정, 점검표 문장 삭제, 밸런스 조정). 1층에는 서쪽 창이 없어 창 너머로 보는 관찰 단서(옛 코드 D2)를 경비원 증언으로 바꿨다. 심용택은 부지 입구 경비실에서 정문으로 불려 오는 길에 서쪽 흡연구역을 지난다(2026-11-18 사용자 지정).
+의도 : 둔기로 오해할 수 있는 사무실 물건. A1의 상처 크기와 맞춰 볼 수 있다. 범행과 무관하다. 가짜 흉기라 겉이 깨끗하다는 것까지 적는다(2026-12-11 사용자 지정).
 내용 :
-"아까 불려 들어오면서 서쪽 흡연구역을 지나왔습니다. 재떨이에 꽁초가 두 개 있었습니다."
+철거 준비로 꺼내 둔 공구상자가 정준희의 책상 옆에 열려 있다. 망치와 드라이버가 들어 있다. 공구들은 낡았지만 깨끗한 편이다.
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
+  <p>철거 준비로 꺼내 둔 공구상자가 정준희의 책상 옆에 열려 있다. 망치와 드라이버가 들어 있다. 공구들은 낡았지만 깨끗한 편이다.</p>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. An old red metal toolbox standing open on the floor beside an office desk at night. Inside the top tray lie a claw hammer and a few screwdrivers. The tools are old, with worn handles, but clean. Archive boxes stacked nearby for the coming demolition. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L4_사료관리팀_사무실, L1_회의실
+이미지 주의: 가짜 흉기다. 낡았지만 깨끗하게. 피나 얼룩은 넣지 않는다.
+
+단서 그룹 : 정준희에 대하여
+파일명 : A11_공구상자
+
+
+[clue_48]
+코드 : B6
+이름 : 정준희에 대하여#2
+clueId : bf50f5aa-b67c-530f-97da-d63ce89c31b2
+variantId : 0db78448-ef21-5015-ac8c-ef963a95b34a
+이미지 : (추후 업로드 예정)
+groupId : e57d514d-46fd-5807-8387-f025226a2f89
+유형 : 기록
+단계 : [조사 2단계]
+소모AP : 1
+정렬순서 : 1120
+중요도 : 보통
+핵심 단서 여부 : N
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : Y
+획득 조건 내용 : 박혜수/정형미/유정석/노형철만 조사 가능
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 정준희
+의도 : 정준희가 정태호와 이어지는 자료를 뒤졌다는 흔적. 정태호라는 이름은 쓰지 않는다. R1, R4, R6, C2와 맞춰 보면 드러나고, A8과 합치면 하도훈이 이것을 알았다는 동기가 된다.
+내용 :
+문서고 일일 업무 일지다. 담당 정준희. 10/19: 사보 1994년, 사보 2001년, 창업 멤버 사진. 10/20: 2008년 영업본부 인사 자료(대장에는 있으나 자리에 없음).
+HTML :
+<div class="story-content">
+  <div class="script-direction">문서고 일일 업무 일지다.</div>
   <div class="divider-gold"></div>
-  <div class="clue-speech">
-    <p>아까 불려 들어오면서 서쪽 흡연구역을 지나왔습니다. 재떨이에 꽁초가 두 개 있었습니다.</p>
+  <div class="clue-paper">
+    <div class="paper-head">담당: 정준희</div>
+    <p>10/19: 사보 1994년, 사보 2001년, 창업 멤버 사진</p>
+    <p>10/20: 2008년 영업본부 인사 자료 (대장에는 있으나 자리에 없음)</p>
   </div>
 </div>
-단서 그룹 : 심용택에 대하여
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of a clipboard holding a daily work log sheet, filling most of the frame, resting on the edge of a grey steel archive shelf. The ruled log has several rows filled in by hand in neat small handwriting, with a pen clipped to the board. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L5_문서고, L1_회의실
+이미지 주의: 일지만 가까이 찍는다.
+
+단서 그룹 : 정준희에 대하여
+파일명 : B6_업무_일지
+
+
+[clue_49]
+코드 : W5
+이름 : 정준희에 대하여#3
+clueId : 9af7379e-8883-5e9a-a04b-1cedbac681c1
+variantId : 5178cf47-b5e9-5d09-b28d-ab54dfee4909
+이미지 : (추후 업로드 예정)
+groupId : e57d514d-46fd-5807-8387-f025226a2f89
+유형 : 물증
+단계 : [조사 2단계]
+소모AP : 0
+정렬순서 : 1130
+중요도 : 높음
+핵심 단서 여부 : Y
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : Y
+획득 조건 내용 : 박혜수/정형미/유정석/노형철만 조사 가능. 비밀코드 02002 입력. 번호는 정태호의 사번.
+비밀코드 목록 : 02002
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 정준희
+의도 : 사진의 생김새는 C2, P4와 맞춰 보게 한다. 닮았다는 말과 아버지라는 말은 쓰지 않는다. 번호 추리: R1, R2(나002→02002), R5, R6.
+질문 HTML :
+<div class="story-content">
+  <p>정준희의 사물함이 잠겨 있다. 숫자 5자리를 넣어야 한다.</p>
+  <p>번호판 옆에 작은 글씨로 "아빠"라고 적혀 있다.</p>
+</div>
+내용 :
+정준희의 사물함에 옛 사진 한 장이 들어 있다. 키가 크고 턱에 면도 자국이 짙은 남자와, 작고 야윈 남자가 나란히 서 있다. 낡은 명함도 한 장 있다. "DH상사 영업본부 정태호"
+HTML :
+<div class="story-content">
+  <div class="script-direction">정준희의 사물함을 열어 보았다.</div>
+  <div class="divider-gold"></div>
+  <p>옛 사진 한 장이 들어 있다. 키가 크고 턱에 면도 자국이 짙은 남자와, 작고 야윈 남자가 나란히 서 있다.</p>
+  <p>낡은 명함도 한 장 있다.</p>
+  <div class="clue-paper">
+    <p>DH상사 영업본부</p>
+    <p><strong>정태호</strong></p>
+  </div>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of a narrow grey steel staff locker door at night, with a five-digit push-button keypad lock. Beside the keypad a tiny handwritten word is written in small letters. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L4_사료관리팀_사무실, L1_회의실
+이미지 주의: 번호판 옆 작은 글씨는 읽히지 않게(질문 글이 알려 준다).
+
+단서 그룹 : 정준희에 대하여
+파일명 : W5_사물함
 
 
 ---
 
-## 조사 2단계 [옥상]
+
+## 조사 3단계 [옥상]
 
 
-[clue_48]
+[clue_50]
 코드 : R-1
 이름 : 옥상#1
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+clueId : 624c5338-fe8d-5d3b-a382-7ef3ee85aaa0
+variantId : 23adfc7b-e812-52cf-a1d8-dc0db7f07663
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
+groupId : 79637b07-3ce0-54e5-8b38-d8e1359bd307
 유형 : 현장
-단계 : [조사 2단계]
+단계 : [조사 3단계]
 소모AP : 0
 정렬순서 : 210
 중요도 : 높음
@@ -1607,7 +1961,7 @@ groupId : (DB 등록 시)
 시작 표시 상태 : 앞면
 단계 시작시 자동 획득 : N
 관련 : 전원
-의도 : 실내 범행 가설을 흔드는 전환점. 차 주인은 적지 않는다. 노형철의 차이고 조사 2단계의 유정석·노형철 지침으로 드러난다(2026-11-30). 정준희·유정석·박혜수가 들은 소리, 탕비실 창의 위치와 이어진다. 탕비실 창 아래 화단의 작은 돌들은 조사 1단계에서 찾지 못한 흉기가 화단에 섞여 있을 수 있다는 생각으로 이끈다. 밖에서 던졌다는 가설과, 안에서 내리친 뒤 창밖으로 떨어뜨렸다는 가설(A13 화분 조약돌)이 함께 선다(2026-11-26 사용자 지정). 어두운 화단은 밤에 멀리서 창가의 사람을 제대로 알아보기 어렵다는 오살 추리의 재료다. 2026-12-11 "화단 서쪽 끝"과 "25m"를 뺐다(서쪽 끝을 짚으면 바로 답이 보인다, 사용자 지정). 거리는 B1 도면의 건물 길이와 2층 도면으로 재게 하고, 돌이 서쪽에서 왔다는 것은 A1 상처 위치(동쪽을 보다 뒤통수와 왼쪽 귀 사이)로 추리하게 한다. 정형미는 화단 밖에서 서쪽 끝의 돌을 주워 던졌다. 하도훈이 있던 창은 불 꺼진 2층 탕비실 창이다. 도면으로 잰 25m쯤은 게시판 R27 댓글의 맨손 15m보다 멀어, 맨손으로는 안 된다는 방패가 된다. 열린 1층 화장실 창은 쓰지 않는다(도면과 D3로 안다, 2026-11-26 사용자 지정).
+의도 : 실내 범행 가설을 흔드는 전환점. 차 주인은 적지 않는다. 노형철의 차이고 조사 3단계의 유정석·노형철 지침으로 드러난다(2026-11-30). 정준희·유정석·박혜수가 들은 소리, 탕비실 창의 위치와 이어진다. 탕비실 창 아래 화단의 작은 돌들은 조사 1단계에서 찾지 못한 흉기가 화단에 섞여 있을 수 있다는 생각으로 이끈다. 밖에서 던졌다는 가설과, 안에서 내리친 뒤 창밖으로 떨어뜨렸다는 가설(A13 화분 조약돌)이 함께 선다(2026-11-26 사용자 지정). 어두운 화단은 밤에 멀리서 창가의 사람을 제대로 알아보기 어렵다는 오살 추리의 재료다. 2026-12-11 "화단 서쪽 끝"과 "25m"를 뺐다(서쪽 끝을 짚으면 바로 답이 보인다, 사용자 지정). 거리는 B1 도면의 건물 길이와 2층 도면으로 재게 하고, 돌이 서쪽에서 왔다는 것은 A1 상처 위치(동쪽을 보다 뒤통수와 왼쪽 귀 사이)로 추리하게 한다. 정형미는 화단 밖에서 서쪽 끝의 돌을 주워 던졌다. 하도훈이 있던 창은 불 꺼진 2층 탕비실 창이다. 도면으로 잰 25m쯤은 게시판 R27 댓글의 맨손 15m보다 멀어, 맨손으로는 안 된다는 방패가 된다. 열린 1층 화장실 창은 쓰지 않는다(도면과 D3로 안다, 2026-11-26 사용자 지정).
 내용 :
 북쪽 난간 아래로 건물 뒤편이 보인다. 북쪽 벽을 따라 화단이 이어진다. 키 작은 나무와 꽃 사이로 흙 위에 작은 돌들이 깔려 있다. 화단이 끝나는 곳 너머, 동쪽 주차장 맨 안쪽 칸에 차 한 대가 서 있다. 보안등 불빛에 앞유리의 금이 보인다. 보안등은 주차장에만 있어서 화단 쪽은 어둡다.
 HTML :
@@ -1615,18 +1969,23 @@ HTML :
   <p>북쪽 난간 아래로 건물 뒤편이 보인다. 북쪽 벽을 따라 화단이 이어진다. 키 작은 나무와 꽃 사이로 흙 위에 작은 돌들이 깔려 있다.</p>
   <p>화단이 끝나는 곳 너머, 동쪽 주차장 맨 안쪽 칸에 차 한 대가 서 있다. 보안등 불빛에 앞유리의 금이 보인다. 보안등은 주차장에만 있어서 화단 쪽은 어둡다.</p>
 </div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Looking down from a rooftop over a metal railing at late night, the top rail running across the foreground. Far below, a narrow flowerbed runs along the foot of the wall, low shrubs and flowers with small stones scattered over the soil, lying in darkness. At the edge of the view, a single security lamp lights one parked car from above, and a crack runs across its windshield. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, sparse dim light, orange glow of a security lamp from outside, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L7_옥상, L1_회의실
+이미지 주의: 난간 너머로 내려다보는 구도 하나로, 화단과 금 간 앞유리만 보인다. 화단 서쪽 끝이나 거리를 짚는 표시를 넣지 않는다. 차 번호판은 읽히지 않게.
+
 단서 그룹 : 옥상
+파일명 : R1_건물_뒤편
 
 
-[clue_49]
+[clue_51]
 코드 : R-2
 이름 : 옥상#2
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+clueId : 5ea56727-3127-5d1c-83a2-66a292349ff7
+variantId : 01258680-432e-5e18-8151-ce0a325fa1bc
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
+groupId : 79637b07-3ce0-54e5-8b38-d8e1359bd307
 유형 : 현장
-단계 : [조사 2단계]
+단계 : [조사 3단계]
 소모AP : 0
 정렬순서 : 220
 중요도 : 보통
@@ -1646,18 +2005,23 @@ HTML :
   <p>옥상 구석에 철제 사다리가 있다. 녹슬고 발판이 여러 개 떨어져 나가 쓸 수 없다.</p>
   <p>바닥에는 낙엽이 쌓여 있다. 방금 올라온 곳 말고는 밟힌 자국이 없다.</p>
 </div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of an old steel ladder leaning in the corner of a concrete rooftop parapet at late night, badly rusted, several rungs broken off and missing so it cannot be used. Fallen leaves are piled thick and undisturbed around its feet on the roof surface. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, sparse dim light, orange glow of a security lamp from outside, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L7_옥상, L1_회의실
+이미지 주의: 사다리와 그 둘레만 가까이 찍는다.
+
 단서 그룹 : 옥상
+파일명 : R2_녹슨_사다리
 
 
-[clue_50]
+[clue_52]
 코드 : R-3
 이름 : 옥상#3
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+clueId : 27b069bf-b52c-500b-8c16-6486330c9308
+variantId : da94bb20-330a-5586-8ec2-d12565c51a36
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
+groupId : 79637b07-3ce0-54e5-8b38-d8e1359bd307
 유형 : 현장
-단계 : [조사 2단계]
+단계 : [조사 3단계]
 소모AP : 0
 정렬순서 : 230
 중요도 : 높음
@@ -1677,18 +2041,23 @@ HTML :
   <p>동쪽 난간 바깥쪽 벽에 외벽 청소용 고리가 박혀 있다.</p>
   <p>아래쪽 벽에 볼트 자국이 줄지어 있다. 자국은 옥상까지 이어지지 않고 벽 중간에서 끊긴다. 벽에는 발 디딜 곳이 없다.</p>
 </div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up looking down over a rooftop railing at late night onto the outside of a plain concrete wall. A steel wall-cleaning hook is fixed into the wall just outside the railing. Lower down, a vertical row of old bolt marks runs down the wall and stops halfway, not reaching the roof. The wall surface between them is smooth with no footholds. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, sparse dim light, orange glow of a security lamp from outside, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L7_옥상, L1_회의실
+이미지 주의: 난간 바깥 벽만 내려다보며 찍는다. 미닫이문(벽과 같은 색으로 칠한 곳)과 끈은 넣지 않는다.
+
 단서 그룹 : 옥상
+파일명 : R3_외벽_고리
 
 
-[clue_51]
+[clue_53]
 코드 : R-4
 이름 : 고리를 쓸 방법
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+clueId : 592b4c1b-7415-59a1-9081-9a0758c96621
+variantId : ea7f182f-2f0f-560b-a14d-420b47a1325b
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
+groupId : 79637b07-3ce0-54e5-8b38-d8e1359bd307
 유형 : 장치
-단계 : [조사 2단계]
+단계 : [조사 3단계]
 소모AP : 0
 정렬순서 : 240
 중요도 : 높음
@@ -1701,7 +2070,7 @@ groupId : (DB 등록 시)
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 전원
-의도 : 조사 2단계 진행 조건. 코드에 성공하면 앞면으로 전원에게 공개되어 단계가 넘어간다. 게시판에서 "매듭"을 검색하면 K1과 F179, F180이 함께 걸리므로 읽고 골라야 한다.
+의도 : 조사 3단계 진행 조건. 코드에 성공하면 앞면으로 전원에게 공개되어 단계가 넘어간다. 게시판에서 "매듭"을 검색하면 K1과 F179, F180이 함께 걸리므로 읽고 골라야 한다.
 질문 HTML :
 <div class="story-content">
   <p>내려간 뒤에 끈을 거둬야 아무도 따라오지 못한다. 동쪽 난간의 고리에 끈을 어떻게 묶어야 할까?</p>
@@ -1714,23 +2083,101 @@ HTML :
   <div class="divider-gold"></div>
   <p>도적 매듭으로 묶으면 사람이 매달려도 버티고, 내려간 뒤 아래에서 끝을 당겨 끈을 회수할 수 있다.</p>
 </div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Extreme close-up of a single steel wall-cleaning hook fixed into the outer face of a concrete parapet at late night, its curve catching the orange glow of a distant security lamp. Nothing tied to it. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, sparse dim light, orange glow of a security lamp from outside, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L7_옥상, L1_회의실
+이미지 주의: 풀기 전에도 보이는 그림이라 매듭이나 끈은 넣지 않는다(답을 보여 주면 안 된다).
+
 단서 그룹 : 옥상
+파일명 : R4_고리
 
 
 ---
 
-## 조사 3단계 [1.5층]
+## 조사 4단계 [1.5층]
 
 
-[clue_52]
+[clue_54]
+코드 : M8
+이름 : 1.5층#1
+clueId : 1d478345-4023-52e2-99f4-17dc2516e9cc
+variantId : a14b7b44-c271-5d0a-b122-fb05ce06d73e
+이미지 : (추후 업로드 예정)
+groupId : 6948dc3a-944d-5749-aae1-a2576704ec0a
+유형 : 장치
+단계 : [조사 4단계]
+소모AP : 0
+정렬순서 : 110
+중요도 : 높음
+핵심 단서 여부 : Y
+교환 가능 여부 : N
+획득 가능 여부 : N
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음
+시작 표시 상태 : 앞면
+단계 시작시 자동 획득 : N
+관련 : 전원
+의도 : 탈출 장면으로 이어진다. 바깥 사다리가 치워지면 갇히므로 여문혁이 안에 둔 여벌이다. 공개 단서라 AP가 들지 않는다.
+내용 :
+문 옆에 접이식 사다리가 있다. 낡았지만 쓸 수 있다. 문밖으로 내리면 땅에 닿는다.
+HTML :
+<div class="story-content">
+  <p>문 옆에 접이식 사다리가 있다. 낡았지만 쓸 수 있다. 문밖으로 내리면 땅에 닿는다.</p>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A folded aluminum step ladder, old and scuffed but sturdy, leaning against the wall right next to a small closed door in a hidden low-ceilinged storage room. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L8_1.5층, L1_회의실
+
+단서 그룹 : 1.5층
+파일명 : M8_접이식_사다리
+
+
+[clue_55]
+코드 : M9
+이름 : 1.5층#2
+clueId : c1a56160-93fb-59f9-9696-fb45688ee3e7
+variantId : fb1409cf-5006-55f7-b708-931397053729
+이미지 : (추후 업로드 예정)
+groupId : 6948dc3a-944d-5749-aae1-a2576704ec0a
+유형 : 물증
+단계 : [조사 4단계]
+소모AP : 0
+정렬순서 : 120
+중요도 : 높음
+핵심 단서 여부 : Y
+교환 가능 여부 : N
+획득 가능 여부 : N
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음
+시작 표시 상태 : 앞면
+단계 시작시 자동 획득 : N
+관련 : 박혜수, 노형철, 정준희, 유정석
+의도 : 편지 다섯 통이 있다는 것만 보여 준다. 겉봉의 이름으로 여문혁과 박혜수가 사사로운 사이였다는 것, 다른 사람들과의 관계를 짐작하게 한다. 내용은 엔딩 Z1에서 읽는다. 공개 단서라 AP가 들지 않는다.
+내용 :
+책상 서랍에 봉투 다섯 통이 들어 있다. 모두 봉해져 있고, 겉봉에 받는 사람만 적혀 있다. "혜수에게", "형철에게", "태호에게", "희철에게", "두환 형님께".
+HTML :
+<div class="story-content">
+  <div class="script-direction">책상 서랍에 봉투 다섯 통이 들어 있다. 모두 봉해져 있고, 겉봉에 받는 사람만 적혀 있다.</div>
+  <div class="divider-gold"></div>
+  <div class="clue-hand hand-old">
+    <p>혜수에게 · 형철에게 · 태호에게 · 희철에게 · 두환 형님께</p>
+  </div>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of an opened desk drawer in a hidden low-ceilinged storage room. Inside lie five old sealed letter envelopes in a neat stack, each with a short handwritten name on the front. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L8_1.5층, L1_회의실
+이미지 주의: 받는 사람 이름은 읽히지 않게.
+
+단서 그룹 : 1.5층
+파일명 : M9_봉투_다섯_통
+
+
+[clue_56]
 코드 : M6
 이름 : 1.5층#3
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+clueId : 98f53056-8891-5ab0-8e65-8cefb5c117cb
+variantId : 8bea3f75-6c65-51f0-8b9d-2cc008b6fc06
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
+groupId : 6948dc3a-944d-5749-aae1-a2576704ec0a
 유형 : 기록
-단계 : [조사 3단계]
+단계 : [조사 4단계]
 소모AP : 1
 정렬순서 : 130
 중요도 : 높음
@@ -1758,18 +2205,22 @@ HTML :
     <p>대표이사 · 단독 주주: 김영철</p>
   </div>
 </div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A thick bundle of photocopied ledgers and contracts bound with a black binder clip on an old wooden desk in a hidden low-ceilinged storage room, a corporate registration copy tucked into the middle, its edge showing. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L8_1.5층, L1_회의실
+
 단서 그룹 : 1.5층
+파일명 : M6_장부와_계약서
 
 
-[clue_54]
+[clue_57]
 코드 : N2
 이름 : 1.5층#4
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+clueId : f37a7d6b-da7e-5c4a-84a4-298ce55d6fc7
+variantId : 4b2fb5ea-ca6c-548e-91c8-6548da409bdb
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
+groupId : 6948dc3a-944d-5749-aae1-a2576704ec0a
 유형 : 기록
-단계 : [조사 3단계]
+단계 : [조사 4단계]
 소모AP : 1
 정렬순서 : 150
 중요도 : 보통
@@ -1796,18 +2247,22 @@ HTML :
     <p>결과: 통과</p>
   </div>
 </div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. An old original board meeting minutes document with a typed agenda and signature lines, an archive number stamped in one corner, lying on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L8_1.5층, L1_회의실
+
 단서 그룹 : 1.5층
+파일명 : N2_이사회_회의록
 
 
-[clue_55]
+[clue_58]
 코드 : N3
 이름 : 1.5층#5
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+clueId : b3393be6-0c47-5fcd-bd13-8cef36ae13ea
+variantId : badc3000-4431-5687-9ede-a04f7fa820a2
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
+groupId : 6948dc3a-944d-5749-aae1-a2576704ec0a
 유형 : 기록
-단계 : [조사 3단계]
+단계 : [조사 4단계]
 소모AP : 1
 정렬순서 : 160
 중요도 : 보통
@@ -1832,18 +2287,22 @@ HTML :
     <p>정태호: 상무, 사번 02002. 퇴직.</p>
   </div>
 </div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. An old original personnel order document with a typed table of names and positions, an archive number stamped in one corner, lying on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L8_1.5층, L1_회의실
+
 단서 그룹 : 1.5층
+파일명 : N3_인사_서류
 
 
-[clue_56]
+[clue_59]
 코드 : N4
 이름 : 1.5층#6
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+clueId : 696c48ac-2bb6-5939-ac76-821c3bc6a5fe
+variantId : 0b93197b-8322-5027-b737-75a0b3f2b38c
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
+groupId : 6948dc3a-944d-5749-aae1-a2576704ec0a
 유형 : 기록
-단계 : [조사 3단계]
+단계 : [조사 4단계]
 소모AP : 1
 정렬순서 : 170
 중요도 : 높음
@@ -1876,18 +2335,22 @@ HTML :
     <p>거래하던 여행사에 물어보니 표가 쓰이지 않았다고 한다.</p>
   </div>
 </div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. An old postal envelope with a postmark, a short handwritten letter, and a printed flight reservation confirmation with a handwritten note in its margin, laid out together on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L8_1.5층, L1_회의실
+
 단서 그룹 : 1.5층
+파일명 : N4_우편과_항공권
 
 
-[clue_58]
+[clue_60]
 코드 : M3
 이름 : 1.5층#7
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+clueId : fc2e4195-5653-581a-8ed3-f9f5033a685e
+variantId : 38fc6980-159b-5808-82d8-01928c040f4c
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
+groupId : 6948dc3a-944d-5749-aae1-a2576704ec0a
 유형 : 기록
-단계 : [조사 3단계]
+단계 : [조사 4단계]
 소모AP : 1
 정렬순서 : 190
 중요도 : 높음
@@ -1913,18 +2376,22 @@ HTML :
     <p>결재자: 김두환</p>
   </div>
 </div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. An old printed expense approval form lying on top of a stack of files on an old wooden desk in a hidden low-ceilinged storage room, a small archive number stamped in one corner and signature boxes at the bottom. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L8_1.5층, L1_회의실
+
 단서 그룹 : 1.5층
+파일명 : M3_지출_결의서
 
 
-[clue_59]
+[clue_61]
 코드 : N6
 이름 : 1.5층#8
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+clueId : dfb36af3-526f-545b-b8a5-5e339626aa50
+variantId : 7c6b9526-f0e8-5ec4-b22e-7341013688cf
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
+groupId : 6948dc3a-944d-5749-aae1-a2576704ec0a
 유형 : 기록
-단계 : [조사 3단계]
+단계 : [조사 4단계]
 소모AP : 1
 정렬순서 : 200
 중요도 : 보통
@@ -1953,18 +2420,22 @@ HTML :
     <p>가 보니 빈 사무실이다.</p>
   </div>
 </div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A photocopy of a business registration certificate with a short handwritten note scribbled in its margin, lying on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L8_1.5층, L1_회의실
+
 단서 그룹 : 1.5층
+파일명 : N6_사업자등록증
 
 
-[clue_60]
+[clue_62]
 코드 : M1
 이름 : 1.5층#9
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+clueId : 9d4800a3-d909-5f6c-9401-c730d61bd259
+variantId : c180678d-6b72-5af7-846d-2b77d6d35d20
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
+groupId : 6948dc3a-944d-5749-aae1-a2576704ec0a
 유형 : 기록
-단계 : [조사 3단계]
+단계 : [조사 4단계]
 소모AP : 1
 정렬순서 : 210
 중요도 : 높음
@@ -1991,18 +2462,22 @@ HTML :
     <p>희철이 아들도 재작년에 회사에 들어왔다.</p>
   </div>
 </div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Several sheets of old notepaper, densely covered in cramped handwriting without spacing, lying scattered on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L8_1.5층, L1_회의실
+
 단서 그룹 : 1.5층
+파일명 : M1_여문혁의_메모
 
 
-[clue_61]
+[clue_63]
 코드 : N7
 이름 : 1.5층#10
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+clueId : 681146ba-ff11-503d-be13-f975f68755dd
+variantId : 4660a9fb-611f-5062-b790-bb57e04f5f50
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
+groupId : 6948dc3a-944d-5749-aae1-a2576704ec0a
 유형 : 기록
-단계 : [조사 3단계]
+단계 : [조사 4단계]
 소모AP : 1
 정렬순서 : 220
 중요도 : 높음
@@ -2029,18 +2504,23 @@ HTML :
     <p>3월 4일 · 희철</p>
   </div>
 </div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. An old flip desk calendar standing open on an old wooden desk in a hidden low-ceilinged storage room. The month grid is mostly empty; only five of the date boxes have a few handwritten words in them. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L8_1.5층, L1_회의실
+이미지 주의: 다섯 칸에만 글씨. 날짜 숫자는 읽히지 않게.
+
 단서 그룹 : 1.5층
+파일명 : N7_탁상_달력
 
 
-[clue_63]
+[clue_64]
 코드 : N8
 이름 : 1.5층#11
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+clueId : 126cd444-8442-5ff9-a9b6-8c8630c37c94
+variantId : 0f65e374-a0aa-546f-90a2-a8ab19ef9733
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
+groupId : 6948dc3a-944d-5749-aae1-a2576704ec0a
 유형 : 기록
-단계 : [조사 3단계]
+단계 : [조사 4단계]
 소모AP : 1
 정렬순서 : 240
 중요도 : 보통
@@ -2063,18 +2543,22 @@ HTML :
     <p>자기 글자를 정해 두고, 그 글자 바로 뒤의 글자만 모아 읽는다. '나'는 나다.</p>
   </div>
 </div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A single sheet of yellowed paper with a few handwritten lines, a round brown coffee cup ring stained into one corner, lying on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L8_1.5층, L1_회의실
+
 단서 그룹 : 1.5층
+파일명 : N8_잔_자국_종이
 
 
-[clue_69]
+[clue_65]
 코드 : N10
 이름 : 1.5층#12
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
+clueId : cc03573f-b355-5b7a-86ab-c226bd93a52f
+variantId : 330a3298-2c51-5c54-98e6-1202e11508da
 이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
+groupId : 6948dc3a-944d-5749-aae1-a2576704ec0a
 유형 : 기록
-단계 : [조사 3단계]
+단계 : [조사 4단계]
 소모AP : 1
 정렬순서 : 250
 중요도 : 보통
@@ -2097,188 +2581,8 @@ HTML :
     <p>2024년 1월 9일. 점심때 도훈이가 내 책상 서랍을 열고 있었다. 옛날 자료가 궁금했다고 한다. 수첩은 더 깊이 넣어 두었다.</p>
   </div>
 </div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A single page torn out of an old bound journal, its torn edge ragged, a few lines of handwriting on it, lying on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L8_1.5층, L1_회의실
+
 단서 그룹 : 1.5층
-
-
-[clue_67]
-코드 : M9
-이름 : 1.5층#2
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 물증
-단계 : [조사 3단계]
-소모AP : 0
-정렬순서 : 120
-중요도 : 높음
-핵심 단서 여부 : Y
-교환 가능 여부 : N
-획득 가능 여부 : N
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음
-시작 표시 상태 : 앞면
-단계 시작시 자동 획득 : N
-관련 : 박혜수, 노형철, 정준희, 유정석
-의도 : 편지 다섯 통이 있다는 것만 보여 준다. 겉봉의 이름으로 여문혁과 박혜수가 사사로운 사이였다는 것, 다른 사람들과의 관계를 짐작하게 한다. 내용은 엔딩 Z1에서 읽는다. 공개 단서라 AP가 들지 않는다.
-내용 :
-책상 서랍에 봉투 다섯 통이 들어 있다. 모두 봉해져 있고, 겉봉에 받는 사람만 적혀 있다. "혜수에게", "형철에게", "태호에게", "희철에게", "두환 형님께".
-HTML :
-<div class="story-content">
-  <div class="script-direction">책상 서랍에 봉투 다섯 통이 들어 있다. 모두 봉해져 있고, 겉봉에 받는 사람만 적혀 있다.</div>
-  <div class="divider-gold"></div>
-  <div class="clue-hand hand-old">
-    <p>혜수에게 · 형철에게 · 태호에게 · 희철에게 · 두환 형님께</p>
-  </div>
-</div>
-단서 그룹 : 1.5층
-
-
-[clue_66]
-코드 : M8
-이름 : 1.5층#1
-clueId : (DB 등록 시)
-variantId : (DB 등록 시)
-이미지 : (추후 업로드 예정)
-groupId : (DB 등록 시)
-유형 : 장치
-단계 : [조사 3단계]
-소모AP : 0
-정렬순서 : 110
-중요도 : 높음
-핵심 단서 여부 : Y
-교환 가능 여부 : N
-획득 가능 여부 : N
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음
-시작 표시 상태 : 앞면
-단계 시작시 자동 획득 : N
-관련 : 전원
-의도 : 탈출 장면으로 이어진다. 바깥 사다리가 치워지면 갇히므로 여문혁이 안에 둔 여벌이다. 공개 단서라 AP가 들지 않는다.
-내용 :
-문 옆에 접이식 사다리가 있다. 낡았지만 쓸 수 있다. 문밖으로 내리면 땅에 닿는다.
-HTML :
-<div class="story-content">
-  <p>문 옆에 접이식 사다리가 있다. 낡았지만 쓸 수 있다. 문밖으로 내리면 땅에 닿는다.</p>
-</div>
-단서 그룹 : 1.5층
-
-
-[clue_F1]
-코드 : F1
-이름 : 2층#8
-clueId : 3fb42ab2-4f2a-4c9f-b432-17d42d0cf40f
-variantId : 4936d514-787e-442d-ba4a-7e27aebb89cd
-이미지 : https://res.cloudinary.com/dkzctfx9z/image/upload/v1795708369/murdex/images/7f71ed57-6b1d-4e54-9921-a11be7f511b6/clue_variant/c6047a2e-222c-4f0e-b031-f639619888c0/file_ftupb2.jpg (images/도면도_1층.png)
-groupId : ba7cfbad-a9b8-5f57-bbdf-aaef6aa703de
-유형 : 기록
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 480
-중요도 : 높음
-핵심 단서 여부 : N
-교환 가능 여부 : N
-획득 가능 여부 : N
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 전원
-의도 : 건물 도면. 2층 문서고에 보관된 것으로, 조사하면 소유되지 않고 모두에게 공개된다. AP 1(2026-11-27 사용자 지정: 도면도 조사로 찾아야 한다).
-내용 :
-문서고에 보관된 역사관 1층 도면이다.
-HTML :
-<div class="story-content">
-  <p>문서고에 보관된 역사관 1층 도면이다.</p>
-</div>
-단서 그룹 : 2층
-
-
-[clue_F2]
-코드 : F2
-이름 : 2층#9
-clueId : bd5c6f1a-467e-4c52-8d45-9827c9df1b8a
-variantId : f0227b15-fae1-4627-8375-ac9d686e9fc1
-이미지 : https://res.cloudinary.com/dkzctfx9z/image/upload/v1795708373/murdex/images/7f71ed57-6b1d-4e54-9921-a11be7f511b6/clue_variant/c6047a2e-222c-4f0e-b031-f639619888c0/file_qhfvtm.jpg (images/도면도_2층.png)
-groupId : ba7cfbad-a9b8-5f57-bbdf-aaef6aa703de
-유형 : 기록
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 490
-중요도 : 높음
-핵심 단서 여부 : N
-교환 가능 여부 : N
-획득 가능 여부 : N
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 전원
-의도 : 건물 도면. 2층 문서고에 보관된 것으로, 조사하면 소유되지 않고 모두에게 공개된다. AP 1(2026-11-27 사용자 지정: 도면도 조사로 찾아야 한다).
-내용 :
-문서고에 보관된 역사관 2층 도면이다.
-HTML :
-<div class="story-content">
-  <p>문서고에 보관된 역사관 2층 도면이다.</p>
-</div>
-단서 그룹 : 2층
-
-
-[clue_F3]
-코드 : F3
-이름 : 2층#10
-clueId : 1c2366a5-a02c-4789-8cc0-960c61bd75dc
-variantId : 58ec3e32-adc6-41c1-b404-06ee78b85482
-이미지 : https://res.cloudinary.com/dkzctfx9z/image/upload/v1795708377/murdex/images/7f71ed57-6b1d-4e54-9921-a11be7f511b6/clue_variant/c6047a2e-222c-4f0e-b031-f639619888c0/file_lt9pt5.jpg (images/도면도_옥상.png)
-groupId : ba7cfbad-a9b8-5f57-bbdf-aaef6aa703de
-유형 : 기록
-단계 : [조사 1단계]
-소모AP : 1
-정렬순서 : 500
-중요도 : 높음
-핵심 단서 여부 : N
-교환 가능 여부 : N
-획득 가능 여부 : N
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음
-시작 표시 상태 : 뒷면
-단계 시작시 자동 획득 : N
-관련 : 전원
-의도 : 건물 도면. 2층 문서고에 보관된 것으로, 조사하면 소유되지 않고 모두에게 공개된다. AP 1(2026-11-27 사용자 지정: 도면도 조사로 찾아야 한다).
-내용 :
-문서고에 보관된 역사관 옥상 도면이다.
-HTML :
-<div class="story-content">
-  <p>문서고에 보관된 역사관 옥상 도면이다.</p>
-</div>
-단서 그룹 : 2층
-
-
-[clue_F4]
-코드 : F4
-이름 : 1.5층 도면
-clueId : 3a7eaa50-d3c9-4290-bb50-b365251ee181
-variantId : a3dff5e3-99ca-4e2e-b712-6252c87e623a
-이미지 : https://res.cloudinary.com/dkzctfx9z/image/upload/v1795708381/murdex/images/7f71ed57-6b1d-4e54-9921-a11be7f511b6/clue_variant/c6047a2e-222c-4f0e-b031-f639619888c0/file_eyhl45.jpg (images/도면도_1.5층.png)
-groupId : 142d487c-e967-53d5-8bf0-ef88448e5d41
-유형 : 기록
-단계 : [조사 1단계]
-소모AP : 0
-정렬순서 : 311
-중요도 : 높음
-핵심 단서 여부 : N
-교환 가능 여부 : N
-획득 가능 여부 : N
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음
-시작 표시 상태 : 숨김(D4를 풀면 앞면)
-단계 시작시 자동 획득 : N
-관련 : 전원
-의도 : 1.5층 도면. 숨겨져 있다가 누군가 층별 안내 화면(D4)에 1.5를 넣어 풀면 그 순간 보드에 앞면으로 놓인다(clue_dependency INVESTIGATE→HIDDEN_TO_FRONT). 여문혁이 숨겨둔 보물지도 같은 것이라 기밀이며 빈칸으로 둔다(2026-11-27 사용자 지정). 퍼즐에서 나오는 카드라 이름 규칙의 예외로 이름을 남긴다.
-내용 :
-층별 안내 화면에 1.5층 도면이 뜬다.
-HTML :
-<div class="story-content">
-  <p>층별 안내 화면에 1.5층 도면이 뜬다.</p>
-</div>
-단서 그룹 : 1층
+파일명 : N10_뜯어낸_일지

@@ -58,7 +58,7 @@ https://res.cloudinary.com/dkzctfx9z/image/upload/v1796377022/murdex/images/7f71
         사료관리팀이 일하는 역사관이었다. 글을 올린 사람도, 소문의 당사자도 그곳 직원이었기 때문이다.
       </p>
       <p>
-        오늘 저녁 6시, 역사관 1층 회의실에 <span class="character-jeonghyeongmi">정형미</span> 차장과 <span class="character-yoojeongseok">유정석</span> 팀장, <span class="character-nohyeongcheol">노형철</span> 대리, <span class="character-jeongjunhee">정준희</span> 사원이 모였다.
+                2026년 10월 22일 목요일 저녁 6시, 역사관 1층 회의실에 <span class="character-jeonghyeongmi">정형미</span> 차장과 <span class="character-yoojeongseok">유정석</span> 팀장, <span class="character-nohyeongcheol">노형철</span> 대리, <span class="character-jeongjunhee">정준희</span> 사원이 모였다.
         30분쯤 지나 <span class="character-parkhyesu">박혜수</span> 전략실장이 예정에 없이 들어왔다.
         "회장님이 이번 일을 재밌어하셔서, 제가 대신 좀 보러 왔어요."
       </p>
@@ -201,6 +201,25 @@ https://res.cloudinary.com/dkzctfx9z/image/upload/v1796377022/murdex/images/7f71
   </section>
 
   <section class="content-section">
+    <div class="section-title">롤플레잉 가이드</div>
+    <p class="guide-text">인물에 어울리는 말투를 골라 봤습니다. 꼭 지키지 않아도 되니 편하게 참고해 주세요.</p>
+    <div class="subsection-title">추천 말투 · 책임 회피형</div>
+    <p>무엇이든 딱 잘라 말하지 않습니다. "~라고 말씀드리기는 어려운 부분이 있습니다", "~로 보기에는 다소 무리가 있지 않나 싶습니다"처럼 빙빙 돌려 빠져나갑니다. 예) "그 보고서를 제가 승인했다고 말씀드리기는 어려운 부분이 있습니다. 검토만 했다고 보는 게 맞지 않나 싶고요."</p>
+    <details class="hint-box">
+      <summary>교토식 화법</summary>
+      <p>싫은 소리를 직접 하지 않고 칭찬이나 걱정처럼 돌려 말하는 화법입니다. 듣는 사람이 속뜻을 알아채야 합니다. 책임 회피 말투와 함께 쓰면 잘 어울립니다.</p>
+      <ul class="sub-list" style="margin: 0; padding: 0 0.8rem 0.7rem">
+        <li>"보고서가 참 자유분방하네요." → 형식이 엉망이다.</li>
+        <li>"목소리가 시원시원하시네요." → 시끄럽다.</li>
+        <li>"시계가 참 멋지네요." → 시간이 많이 지났으니 이제 가 달라.</li>
+        <li>"기발한 생각이네요. 저는 생각도 못 했어요." → 말도 안 된다.</li>
+        <li>"꼼꼼하게 다 읽어 보셨나 봐요." → 너무 오래 걸렸다.</li>
+        <li>"다음에 꼭 같이 식사해요." → 그럴 생각이 없다.</li>
+      </ul>
+    </details>
+  </section>
+
+  <section class="content-section">
     <div class="section-title">인물 관계</div>
     <div class="subsection-title">
       <span class="character-parkhyesu">박혜수에 대해</span>
@@ -277,27 +296,15 @@ https://res.cloudinary.com/dkzctfx9z/image/upload/v1796377022/murdex/images/7f71
 
 9. 단계별 역할 지침
 
-[전반부 조사] (조사 1단계)
+[조사 1단계]
 <div class="story-content">
   <section class="content-section">
     <div class="section-title">목표 - <span class="character-jeonghyeongmi">정형미</span></div>
     <ul class="goal-list">
       <li>
-        <strong>의심</strong>: 끝까지 범인으로 지목되지 않는다. 범인으로 몰리면 회장이 맡긴 일도, 당신이 이끌어 온 소방수도 함께 드러난다.
-      </li>
-      <li>
-        <strong>숨길 것</strong>: 오늘 회장과 주고받은 메시지가 휴대폰에 그대로 남아 있다. 누가 그것을 보면 오늘 밤 일이 모두 드러난다. 그래서 휴대폰은 되도록 아무에게도 보여 주지 않는다.
+        <strong>범인 지목 피하기</strong>: 끝까지 범인으로 지목되지 않는다. 범인으로 몰리면 회장이 맡긴 일도, 당신이 이끌어 온 소방수도 함께 드러난다.
       </li>
     </ul>
-  </section>
-  <section class="content-section">
-    <div class="section-title">비밀코드 힌트</div>
-    <p class="hint-note">먼저 직접 풀어 보고, 그래도 풀리지 않을 때 펼쳐 보세요. 다섯 사람의 힌트가 각각 다릅니다. 모두 모으면 답을 찾을 수 있습니다.</p>
-    <details class="hint-box">
-      <summary>층별 안내 화면 힌트</summary>
-      <p>안내 화면에 넣을 답은 고백글 속에 숨어 있습니다.</p>
-      <p>고백글을 처음 적어 둔 수첩이 이 건물 어딘가에 남아 있습니다.</p>
-    </details>
   </section>
 </div>
 
@@ -307,10 +314,7 @@ https://res.cloudinary.com/dkzctfx9z/image/upload/v1796377022/murdex/images/7f71
     <div class="section-title">목표 - <span class="character-jeonghyeongmi">정형미</span></div>
     <ul class="goal-list">
       <li>
-        <strong>의심</strong>: 끝까지 범인으로 지목되지 않는다. 범인으로 몰리면 회장이 맡긴 일도, 당신이 이끌어 온 소방수도 함께 드러난다.
-      </li>
-      <li>
-        <strong>숨길 것</strong>: 오늘 회장과 주고받은 메시지가 휴대폰에 그대로 남아 있다. 누가 그것을 보면 오늘 밤 일이 모두 드러난다. 그래서 휴대폰은 되도록 아무에게도 보여 주지 않는다.
+        <strong>범인 지목 피하기</strong>: 끝까지 범인으로 지목되지 않는다. 범인으로 몰리면 회장이 맡긴 일도, 당신이 이끌어 온 소방수도 함께 드러난다.
       </li>
     </ul>
   </section>
@@ -318,25 +322,48 @@ https://res.cloudinary.com/dkzctfx9z/image/upload/v1796377022/murdex/images/7f71
     <div class="section-title">비밀코드 힌트</div>
     <p class="hint-note">먼저 직접 풀어 보고, 그래도 풀리지 않을 때 펼쳐 보세요. 다섯 사람의 힌트가 각각 다릅니다. 모두 모으면 답을 찾을 수 있습니다.</p>
     <details class="hint-box">
-      <summary>동쪽 난간 힌트</summary>
-      <p>이 회사에는 별별 모임이 다 있습니다. 쓸데없어 보이는 것을 배우는 사람들도 있습니다.</p>
+      <summary>다음 단계로 진행하려면</summary>
+      <p><strong>1층 전시실의 층별 안내 화면을 풀어야 합니다.</strong></p>
+      <p>안내 화면에 넣을 답은 고백글 속에 숨어 있습니다.</p>
+      <p>고백글을 처음 적어 둔 수첩이 이 건물 어딘가에 남아 있습니다.</p>
     </details>
   </section>
 </div>
 
-[조사 3단계~최종 추리]
+[조사 3단계]
 <div class="story-content">
   <section class="content-section">
     <div class="section-title">목표 - <span class="character-jeonghyeongmi">정형미</span></div>
     <ul class="goal-list">
       <li>
-        <strong>의심</strong>: 끝까지 범인으로 지목되지 않는다. 범인으로 몰리면 회장이 맡긴 일도, 당신이 이끌어 온 소방수도 함께 드러난다.
+        <strong>범인 지목 피하기</strong>: 끝까지 범인으로 지목되지 않는다. 범인으로 몰리면 회장이 맡긴 일도, 당신이 이끌어 온 소방수도 함께 드러난다.
+      </li>
+    </ul>
+  </section>
+  <section class="content-section">
+    <div class="section-title">비밀코드 힌트</div>
+    <p class="hint-note">먼저 직접 풀어 보고, 그래도 풀리지 않을 때 펼쳐 보세요. 다섯 사람의 힌트가 각각 다릅니다. 모두 모으면 답을 찾을 수 있습니다.</p>
+    <details class="hint-box">
+      <summary>다음 단계로 진행하려면</summary>
+      <p><strong>옥상의 고리를 쓸 방법을 풀어야 합니다.</strong></p>
+      <p>이 회사에는 별별 모임이 다 있습니다. 쓸데없어 보이는 것을 배우는 사람들도 있습니다.</p>
+    </details>
+  </section>
+</div>
+
+[조사 4단계~최종 추리]
+<div class="story-content">
+  <section class="content-section">
+    <div class="section-title">목표 - <span class="character-jeonghyeongmi">정형미</span></div>
+    <ul class="goal-list">
+      <li>
+        <strong>범인 지목 피하기</strong>: 끝까지 범인으로 지목되지 않는다. 범인으로 몰리면 회장이 맡긴 일도, 당신이 이끌어 온 소방수도 함께 드러난다.
       </li>
       <li>
-        <strong>1.5층</strong>: 1.5층에서 나온 자료를 손에 넣어 회장에게 가져간다.
+        <strong>1.5층 자료 회수</strong>: 1.5층에서 나온 자료를 손에 넣어 회장에게 가져간다.
       </li>
       <li>
-        <strong>탈출 (추가 목표)</strong>: 혼자 먼저 1.5층을 빠져나가고, 남은 사람들은 내려오지 못하게 한다.
+        <strong>혼자 탈출 (추가 목표)</strong>: 혼자 먼저 1.5층을 빠져나가고, 남은 사람들은 내려오지 못하게 한다.
       </li>
     </ul>
   </section>

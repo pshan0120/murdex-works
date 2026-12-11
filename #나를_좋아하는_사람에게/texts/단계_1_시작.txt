@@ -17,9 +17,10 @@ PROLOGUE
 N
 
 6. BGM
-(추후 업로드 예정)
+https://res.cloudinary.com/dkzctfx9z/video/upload/v1796977974/murdex/images/7f71ed57-6b1d-4e54-9921-a11be7f511b6/audio/c6047a2e-222c-4f0e-b031-f639619888c0/file_zgskbz.mp3
+# Cold Trail (Suspense Piano Cinematic) (AlexGrohl, Pixabay). 절제된 펠트 피아노, 사무실의 차분한 겉모습 아래 긴장. (2026-12-11 선정)
 
-# Suno Prompt: Modern Korean corporate office ambience, soft muted electric piano, faint fluorescent hum texture, light awkward tension under a calm surface, restrained mystery, constant unchanging intensity from start to end, no build-up, no climax, no fade in or out, instrumental, no vocals, short steady seamless loop
+# Suno Prompt(참고, 미사용): Modern Korean corporate office ambience, soft muted electric piano, faint fluorescent hum texture, light awkward tension under a calm surface, restrained mystery, constant unchanging intensity from start to end, no build-up, no climax, no fade in or out, instrumental, no vocals, short steady seamless loop
 
 7. 단계 설명
 
@@ -27,19 +28,21 @@ N
   <div class="section-title">1. 들어가며</div>
   <p>안녕하세요, <span class="highlight">#나를_좋아하는_사람에게</span>의 작가입니다. 사내 메신저 단체방에 올라온 고백글 하나로 다섯 사람이 한자리에 모였습니다. 본격적인 시작에 앞서 아래 설명을 꼼꼼히 확인해 주시기 바랍니다.</p>
   <div class="section-title">2. 준비</div>
-  <p>지금 보고 계신 <span class="highlight">단계 설명</span>을 먼저 읽고, <span class="highlight">내 역할</span>에서 자신이 맡은 인물의 설정, 행적, 목표를 충분히 숙지해 주세요. 역할지의 분량이 적지 않으니 시간을 넉넉히 쓰셔도 됩니다.</p>
+  <p>지금 보고 계신 <span class="highlight">단계 설명</span>을 먼저 읽고, <span class="highlight">내 역할</span>에서 자신이 맡은 인물의 설정, 행적, 목표를 충분히 숙지해 주세요. 역할 내용이 길어서 시간을 넉넉히 쓰셔도 됩니다.</p>
   <div class="section-title">3. 전체 게임 단계 흐름</div>
-  <p>이 작품은 아래 10단계로 진행됩니다.</p>
+  <p>이 작품은 아래 12단계로 진행됩니다.</p>
   <table>
     <thead><tr><th>단계명</th><th style="width: 18%">유형</th><th style="width: 16%">시간</th><th style="width: 18%">지급 AP</th></tr></thead>
     <tbody>
       <tr><td>시작</td><td>프롤로그</td><td>15분</td><td>-</td></tr>
       <tr><td>장면 1</td><td>서사</td><td>-</td><td>-</td></tr>
-      <tr><td>조사 1단계</td><td>조사</td><td>50분</td><td>인당 9</td></tr>
+      <tr><td>조사 1단계</td><td>조사</td><td>25분</td><td>인당 5</td></tr>
       <tr><td>장면 2</td><td>서사</td><td>-</td><td>-</td></tr>
-      <tr><td>조사 2단계</td><td>조사</td><td>5분</td><td>-</td></tr>
+      <tr><td>조사 2단계</td><td>조사</td><td>25분</td><td>인당 4</td></tr>
       <tr><td>장면 3</td><td>서사</td><td>-</td><td>-</td></tr>
-      <tr><td>조사 3단계</td><td>조사</td><td>20분</td><td>인당 2</td></tr>
+      <tr><td>조사 3단계</td><td>조사</td><td>5분</td><td>-</td></tr>
+      <tr><td>장면 4</td><td>서사</td><td>-</td><td>-</td></tr>
+      <tr><td>조사 4단계</td><td>조사</td><td>20분</td><td>인당 2</td></tr>
       <tr><td>최종 추리</td><td>추리</td><td>15분</td><td>-</td></tr>
       <tr><td>최종 질문</td><td>결론</td><td>10분</td><td>-</td></tr>
       <tr><td>끝</td><td>에필로그</td><td>무제한</td><td>-</td></tr>
@@ -47,15 +50,22 @@ N
   </table>
   <div class="section-title">4. 소통 방식</div>
   <ul>
-    <li><span class="highlight">조사</span>: 따로 마련된 추리 시간은 없습니다. 조사하면서 언제든 이야기하고 함께 추리하세요. <span class="highlight">밀담</span>도 할 수 있으니, 다른 사람에게 들키고 싶지 않은 이야기는 두세 사람이 따로 나누세요.</li>
-    <li><span class="highlight">최종 추리</span>: 모든 조사가 끝난 뒤, 돌아가며 한 마디씩 하고 생각을 정리하는 시간입니다.</li>
-    <li><span class="highlight">기밀 유지</span>: 자신의 역할 정보와 단계별 지침은 다른 플레이어에게 직접 보여 주면 안 됩니다. 말로 전하는 것은 자유입니다. 비밀 탭의 내용은 들켜도 불이익은 없지만, 되도록 숨겨 주세요.</li>
+    <li><span class="highlight">대화</span>: 조사 단계에는 따로 정해진 토론 시간이 없습니다. 단서를 조사하면서 언제든 이야기하고 함께 추리하세요.</li>
+    <li><span class="highlight">밀담</span>: 다른 사람에게 들려주고 싶지 않은 이야기는 몇 사람끼리 따로 할 수 있습니다. 오프라인이라면 잠시 자리를 옮겨 이야기하세요.</li>
+    <li><span class="highlight">기밀 유지</span>: 내 역할의 공개, 상세, 비밀, 지침 탭은 다른 플레이어에게 화면으로 보여 주면 안 됩니다. 말로 전하는 것은 괜찮습니다. 비밀 탭의 내용은 들켜도 불이익이 없지만, 되도록 숨겨 주세요.</li>
   </ul>
+  <div class="guide-box">
+    <p>
+      <strong>온라인 음성 채팅 안내</strong><br>
+      머덱스 안에서 바로 음성 채팅을 할 수 있습니다. 화면 위쪽 참가자 줄 오른쪽의 전화기 버튼을 누르세요. 음성 채널은 전체 채널과 밀담 채널 두 개(<strong>밀담 1, 밀담 2</strong>)로 나뉩니다. 밀담을 하려면 채널 상자를 눌러 옮기면 됩니다. 단계가 바뀌면 모두 전체 채널로 돌아옵니다.
+    </p>
+  </div>
   <div class="section-title">5. 단서 규칙</div>
   <ul>
-    <li><span class="highlight">AP</span>: 단서를 조사할 때마다 1AP를 씁니다. 남은 AP는 다음 단계로 이월되지 않습니다.</li>
+    <li><span class="highlight">AP</span>: 단서를 조사하면 보통 1AP를 씁니다. AP가 들지 않는 단서도 있습니다. 남은 AP는 다음 단계로 이월되지 않습니다.</li>
     <li><span class="highlight">소유권</span>: 단서를 조사하면 조사한 사람이 그 단서를 소유합니다. 다른 사람이 소유한 단서는 조사할 수 없습니다. 어떤 단서는 소유할 수 없고, 누군가 조사하는 순간 모두에게 공개됩니다.</li>
-    <li><span class="highlight">비밀코드</span>: 잠긴 단서는 비밀코드를 넣어야 조사할 수 있습니다. AP는 들지 않습니다. 코드를 틀려도 불이익이 없습니다. 잠긴 단서에는 실마리가 함께 보입니다. 모두가 함께 풀어야 하는 층별 안내 화면과 옥상 난간은 역할 지침에 힌트가 접혀 있습니다. 사람마다 힌트가 다르니 서로 알려 주세요.</li>
+    <li><span class="highlight">비밀코드</span>: 잠긴 단서는 비밀코드를 넣어야 조사할 수 있습니다. AP는 들지 않습니다. 코드를 틀려도 불이익이 없습니다. 잠긴 단서에는 실마리가 함께 보입니다. 단서에 따라 지침 탭에 힌트가 접혀 있기도 합니다. 사람마다 받은 힌트가 다를 수 있으니, 막히면 서로 알려 주세요.</li>
+    <li><span class="highlight">함께보기와 건네주기</span>: 함께보기는 내 단서를 다른 사람에게 한 번 보여 줍니다. 건네주기는 단서를 아예 넘겨줍니다.</li>
     <li><span class="highlight">보드 공개</span>: 내 단서를 게임보드에 공개하면 모두가 볼 수 있습니다. 공개하면 내 단서에서 빠지며 되돌릴 수 없습니다.</li>
   </ul>
   <div class="section-title">6. 액션</div>
@@ -63,7 +73,7 @@ N
   <div class="section-title">7. 사내 게시판</div>
   <p>작품 안에는 DH그룹의 <span class="highlight">사내 게시판</span>이 있습니다. 조사 1단계부터 단계 설명에 있는 버튼으로 새 탭에서 열어 볼 수 있습니다. 게시판을 보는 데에는 AP가 들지 않습니다. 글이 많으니 찾을 말을 정해 검색해 보세요.</p>
   <div class="section-title">8. 다음 단계 안내</div>
-  <p>다 읽었다면 화면의 <span class="highlight">NEXT</span> 버튼을 눌러 장면 1로 넘어갈 준비가 됐다고 알려 주세요.</p>
+  <p>역할을 다 읽었다면, 화면 <span class="highlight">NEXT</span> 버튼을 눌러 다음 단계(장면 1)로 진행해 주세요.</p>
 </div>
 
 8. 대본 관리 (구조화, DB 입력용)

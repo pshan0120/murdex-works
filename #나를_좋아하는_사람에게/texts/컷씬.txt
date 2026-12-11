@@ -4,13 +4,13 @@
 * 빛 3단계: 화풍은 하나로 두고 빛만 바꾼다.
   - 빛 A (시작): 해 질 무렵. early evening dusk, warm yellowish ceiling lights, the last deep-blue daylight outside the windows, calm and slightly awkward mood
   - 빛 B (장면 1 ~ 조사 1단계): 밤. night, cold white fluorescent light, pitch-black windows, hushed tension
-  - 빛 C (조사 2단계 ~ 끝): 깊은 밤. late night, sparse dim light, orange glow of a security lamp, deep shadows, heavy tension
+  - 빛 C (조사 3단계 ~ 끝): 깊은 밤. late night, sparse dim light, orange glow of a security lamp, deep shadows, heavy tension
 * 전환 원칙:
   - 컷씬은 그 단계가 시작될 때 나온다. 자막과 그림에는 직전 단계까지 플레이어가 이미 아는 것만 쓴다. 그 단계를 진행해야 알게 되는 것, 다음에 올 사람이나 사건을 예고하는 말은 넣지 않는다(2026-11-17 사용자 지정).
   - 시작 단계 컷은 작품 소개문에 나온 내용까지만 쓴다. 역할지를 읽어야 아는 날짜, 부서, 인물 세부는 쓰지 않는다. "역사관"이라는 이름도 장면 1 대본에서 처음 나오므로 시작 컷에는 쓰지 않는다.
   - 장면 뒤의 컷은 그 장면 대본에 나온 사실까지만 쓴다. 각 컷 아래 "근거"에 대본 줄 번호를 적었다.
   - 장면 1에도 컷씬을 두지 않는다(2026-11-24 컷 1 삭제). 대본이 오후 5시 반 하도훈의 퇴근 장면으로 시작한다. 그 시각은 시작 단계 컷 3이 이미 보여 준다.
-  - 장면 2, 장면 3, 최종 추리, 최종 질문에는 컷씬을 두지 않는다. 장면 2는 대본 [1]이 전조등과 승합차로 시작해 같은 장면을 두 번 보게 되고, 장면 3은 옷가지를 이어 끈을 만드는 장면이라 그림이 허리띠를 강조하면 J1과의 연결을 대신 짚어 주게 된다.
+  - 장면 3, 장면 4, 최종 추리, 최종 질문에는 컷씬을 두지 않는다. 장면 3는 대본 [1]이 전조등과 승합차로 시작해 같은 장면을 두 번 보게 되고, 장면 4은 옷가지를 이어 끈을 만드는 장면이라 그림이 허리띠를 강조하면 J1과의 연결을 대신 짚어 주게 된다.
   - 단서로 나오는 물건(사다리, 끈, 난간 고리, 볼트 자국, 봉투, 쪽지 등)은 그리지 않는다. 시신, 피, 흉기도 그리지 않는다.
   - 인물의 생김새도 대본에 나온 만큼만 그린다. 심용택은 장면 1 [32]의 "몸집이 큰"까지만 쓰고, 흰머리는 단서 G8에서 나오므로 모자로 가린다.
   - 자막은 상황 묘사이고, 플레이어에게 무엇을 하라고 말하지 않는다.
@@ -94,7 +94,7 @@ Widescreen aspect ratio, 16:9. A long, narrow second-floor corridor in an old of
 * 파일명: 단계3_조사1_컷2
 
 ########################################
-[단계 5: 조사 2단계]
+[단계 7: 조사 3단계]
 ########################################
 
 ========================================
@@ -104,7 +104,7 @@ Widescreen aspect ratio, 16:9. A long, narrow second-floor corridor in an old of
 옥상 문은 아직 버티고 있습니다.
 문 너머에서 쿵, 쿵 울리는 소리가 이어집니다. 경찰이 언제 올지는 알 수 없습니다.
 
-* 근거: 장면 2 [14], [18]
+* 근거: 장면 3 [14], [18]
 
 * 이미지 프롬프트:
 Widescreen aspect ratio, 16:9. The rooftop of an old two-story building at night, seen from the roof looking back at a heavy steel stairwell door in a small concrete housing, the door shut and locked with an ordinary door lock. A faint orange glow rises from a security lamp somewhere below the edge of the roof. Cracked concrete roof surface, a low worn parapet in the foreground, scattered city lights far away. Semi-realistic digital painting, painterly brushwork, natural muted palette, late night, sparse dim light, orange glow of a security lamp from below, deep shadows, heavy tension, subtle film grain. No people. No ladders, no ropes, no hooks or rings on the parapet. No text, no letters, no words, no readable numbers.
@@ -112,7 +112,7 @@ Widescreen aspect ratio, 16:9. The rooftop of an old two-story building at night
 * 파일명: 단계5_조사2_컷1
 
 ########################################
-[단계 7: 조사 3단계]
+[단계 9: 조사 4단계]
 ########################################
 
 ========================================
@@ -122,7 +122,7 @@ Widescreen aspect ratio, 16:9. The rooftop of an old two-story building at night
 위에서 옥상 문을 두드리는 소리가 멀게 들립니다.
 휴대폰 불빛이 닿지 않는 곳은 온통 어둠입니다.
 
-* 근거: 장면 3 [15], [16]
+* 근거: 장면 4 [15], [16]
 
 * 이미지 프롬프트:
 Widescreen aspect ratio, 16:9. A cramped, narrow hidden room with a very low ceiling, lit only by the white beam of a smartphone flashlight held by someone just outside the frame. In the beam: an old wooden desk and a single chair, piles of yellowed papers and cardboard boxes, everything under a thick layer of dust, dust particles floating in the light. The rest of the room falls into deep darkness. Semi-realistic digital painting, painterly brushwork, natural muted palette of worn varnished wood and yellowed paper, late night, a single cold phone flashlight beam, deep shadows, heavy tension, subtle film grain. No people visible. No ladders, no ropes, no envelopes, no notes, no USB drives. No text, no letters, no words, no readable numbers.
@@ -130,7 +130,7 @@ Widescreen aspect ratio, 16:9. A cramped, narrow hidden room with a very low cei
 * 파일명: 단계7_조사3_컷1
 
 ########################################
-[단계 10: 끝]
+[단계 12: 끝]
 ########################################
 
 ========================================
@@ -139,7 +139,7 @@ Widescreen aspect ratio, 16:9. A cramped, narrow hidden room with a very low cei
 * 자막:
 그날 밤, 역사관.
 
-* 근거: 장면 2 [12]. 엔딩 E1~E4 어디에서나 사실인 장면만 쓴다(경찰 도착 여부, 사람의 위치는 그리지 않는다).
+* 근거: 장면 3 [12]. 엔딩 E1~E4 어디에서나 사실인 장면만 쓴다(경찰 도착 여부, 사람의 위치는 그리지 않는다).
 
 * 이미지 프롬프트:
 Widescreen aspect ratio, 16:9. The entrance of an old building at night, seen from outside: a glass double door with one pane shattered, shards of glass scattered on the worn stone step and the floor inside, the dark lobby beyond. An orange security lamp above lights the scene from one side. Nobody there. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, sparse dim light, orange glow of a security lamp, deep shadows, quiet aftermath, subtle film grain. No people, no vehicles, no police lights. No text, no letters, no words, no signboard lettering.

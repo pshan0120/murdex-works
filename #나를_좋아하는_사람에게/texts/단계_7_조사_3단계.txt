@@ -11,38 +11,37 @@ StepID : (DB 등록 시)
 INVESTIGATION
 
 4. 예상 소요 시간
-20분
+5분
 
 5. 자동 진행 여부
 N
 
 6. BGM
-(추후 업로드 예정)
+https://res.cloudinary.com/dkzctfx9z/video/upload/v1796977989/murdex/images/7f71ed57-6b1d-4e54-9921-a11be7f511b6/audio/c6047a2e-222c-4f0e-b031-f639619888c0/file_rytqkr.mp3
+# Dead Drop (Thriller Suspense) (AlexGrohl, Pixabay). 박동하는 베이스와 둔탁한 타격음, 옥상에서 쫓기는 긴장. (2026-12-11 선정)
 
-# Suno Prompt: Hushed archival dark ambient, slow low piano, dusty stillness, soft sustained melancholy strings, quiet revelation, constant unchanging intensity from start to end, no build-up, no climax, no fade in or out, instrumental, no vocals, short steady seamless loop
+# Suno Prompt(참고, 미사용): Urgent rooftop night ambience, cold wind texture, relentless low pulse, tense short string stabs, heavy distant door impacts, constant unchanging intensity from start to end, no build-up, no climax, no fade in or out, instrumental, no vocals, short steady seamless loop
 
-7. 지급 AP
-박혜수 (부장) : 2
-정형미 (차장) : 2
-유정석 (과장) : 2
-노형철 (대리) : 2
-정준희 (사원) : 2
-
-8. 단계 설명
+7. 단계 설명
 
 <div class="story-content">
-  <div class="section-title">1. 단서 조사</div>
-  <p>역할 지침이 새로 나왔으니 <span class="highlight">내 역할</span>을 먼저 확인하고, 게임보드에서 1.5층의 단서를 조사해 주세요. 이번 단계에는 2AP가 주어집니다. 모두가 나눠 조사하면 단서를 전부 볼 수 있습니다.</p>
-  <div class="section-title">2. 대화와 추리</div>
-  <p>조사하면서 언제든 이야기하고 함께 추리하세요. <span class="highlight">밀담</span>도 할 수 있습니다. 말로 설명하기 어려운 단서는 <span class="highlight">보드 공개</span>로 보여 줄 수 있습니다.</p>
-  <p><span class="highlight">사내 게시판</span>도 계속 볼 수 있습니다.</p>
+  <p class="emphasis">옥상 문이 쿵쿵 울리고 있습니다. 시간이 많지 않습니다.</p>
+  <div class="section-title">1. 옥상 살펴보기</div>
+  <p>이번 단계의 단서는 모두 공개되어 있고 AP를 쓰지 않습니다. 대화하면서 함께 살펴보고, 옥상에서 본 것을 지금까지의 추리와 맞춰 보세요.</p>
+  <div class="section-title">2. 다음 단계로 넘어가려면</div>
+  <p class="emphasis">이번 단계에는 꼭 조사해야 다음 단계로 넘어갈 수 있는 단서가 있습니다. 그 단서를 조사하기 전에는 준비 완료를 할 수 없습니다.</p>
+  <p>잠긴 단서는 비밀코드를 넣어 엽니다. 코드를 틀려도 불이익이 없습니다. 지침 탭에 접힌 힌트가 있다면 막혔을 때 서로 알려 주세요.</p>
+  <div class="section-title">3. 사내 게시판</div>
+  <p>DH그룹의 사내 게시판을 새 탭에서 열어 볼 수 있습니다. 게시판을 보는 데에는 AP가 들지 않습니다. 글이 많으니 찾을 말을 정해 검색해 보세요.</p>
   <p><a href="/tools/site/dh-intranet" target="_blank" rel="noopener" style="display: inline-block; padding: 8px 18px; background: #d4af37; color: #0a0705; font-weight: bold; border-radius: 6px; text-decoration: none;">사내 게시판 열기</a></p>
   <div class="section-title">다음 단계 안내</div>
-  <p>조사를 마쳤다면, 화면 <span class="highlight">NEXT</span> 버튼을 눌러 다음 단계(최종 추리)로 진행해 주세요.</p>
+  <p>조사를 마쳤다면, 화면 <span class="highlight">NEXT</span> 버튼을 눌러 다음 단계(장면 4)로 진행해 주세요.</p>
 </div>
 
-9. 대본 관리 (구조화, DB 입력용)
+8. 대본 관리 (구조화, DB 입력용)
 
 ※ 이 단계에는 대본이 없다.
 ※ 단계 설정 "단서 공개 허용"을 켠다.
-※ 다음 단계 전 리마인더(DB story_step.pre_next_reminder): 남은 AP는 이월되지 않습니다. 조사하지 못한 단서가 있는지 확인하고 진행하세요.
+※ 지급 AP를 두지 않는다. 옥상 단서 R-1~R-4는 모두 AP 0이다.
+※ 단계 게이트(REQUIRED_CLUE): 단서 R-4(고리를 쓸 방법)가 앞면으로 공개되어야 다음 단계로 넘어간다. 잠김 문구(진행 안내): "꼭 조사해야 하는 단서가 아직 남아 있습니다. 막혔다면 지침 탭의 힌트를 펼쳐 보세요." 단서 이름은 지침의 접힌 힌트를 펼쳐야 보인다(2026-12-12).
+※ 시간이 지나도 소방수가 실제로 들어오지는 않는다(기획 §5).
