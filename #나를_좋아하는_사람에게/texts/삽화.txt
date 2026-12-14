@@ -1,4 +1,4 @@
-[#나를_좋아하는_사람에게 대본 삽화 9장] 2026-12-08
+[#나를_좋아하는_사람에게 대본 삽화 11장] 2026-12-08 (10, 11은 2026-12-14 컷씬에서 옮김)
 
 * 사용 방식: 게화와 같다. 새 줄을 만들지 않고, 대본 줄의 글 위에 그림을 한 장 붙인다(line_html 맨 앞에 <img>). 대본 파일에는 그 줄에 `이미지: 파일명`을 적어 둔다. 모두 지시문 줄이라 음성과 겹치지 않는다.
 * 저장 위치: images/illustrations/ (파일명.png). 업로드 뒤 주소는 등록_삽화이미지.json에 둔다.
@@ -7,11 +7,11 @@
 * 빛: 컷씬의 빛 A(해 질 녘), B(밤 형광등), C(깊은 밤 경비등)에 경광등과 새벽을 더한다.
 * 주의
   - 그림은 그 줄에 적힌 사실까지만 보여 준다. 줄에 없는 단서 물건(담배, 돌, 케이크, 사다리 외의 소품)은 넣지 않는다.
-  - 장면 4의 끈은 허리띠가 눈에 띄지 않게 뭉뚱그려 그린다(컷씬에서 장면 4을 뺀 이유와 같다).
+  - 장면 4의 끈은 벨트가 눈에 띄지 않게 뭉뚱그려 그린다(컷씬에서 장면 4을 뺀 이유와 같다).
   - 피, 상처, 흉기는 그리지 않는다. 얼굴은 알아볼 수 없게 한다(뒷모습, 그늘, 멀리서).
   - 하도훈: 작고 마른 20대 후반 남자, 짧은 검은 머리, 짙은 숯색 가을 재킷.
   - 노형철: 20대 후반 남자, 짧은 검은 머리, 흰 셔츠에 청록색 니트 조끼.
-  - 정형미: 155cm로 작고 마른 40대 초반 여자, 어깨 길이 머리를 낮게 묶음, 흰 일회용 마스크, 낙타색 트렌치코트(장면 4부터는 허리띠 없이 앞이 풀려 있음).
+  - 정형미: 155cm로 작고 마른 40대 초반 여자, 어깨 길이 머리를 낮게 묶음, 흰 일회용 마스크, 낙타색 트렌치코트(장면 4부터는 벨트 없이 앞이 풀려 있음).
 
 ========================================
 [삽화 1] 장면 1 [8]
@@ -102,3 +102,23 @@ Use the reference image only for the painting style. Widescreen aspect ratio, 16
 Use the reference image only for the painting style. Widescreen aspect ratio, 16:9. A Korean funeral hall in the daytime, a long altar banked with rows of white chrysanthemums in the soft-focus background, the memorial portrait itself out of frame. Mourners in black clothes stand in quiet groups, all seen from behind or turned away. Among them, slightly apart, stands a small, slim woman in a plain black mourning suit, her shoulder-length dark hair tied in a neat low ponytail, wearing a clean, spotless white disposable face mask, seen in a three-quarter back view so her face cannot be recognized; she holds her hands folded in front of her, perfectly composed. Soft, even indoor light, muted black and white palette with the cream walls, still and quietly chilling mood. Semi-realistic digital painting, painterly brushwork, natural muted palette, subtle film grain. No recognizable faces. No text, no letters, no words, no readable numbers, no writing on ribbons or wreaths.
 
 * 파일명: 09_E4_장례식장
+
+========================================
+[삽화 10] 장면 3 [27]
+========================================
+* 붙일 줄: 다섯은 문이 버티는 동안 옥상을 뒤져 내려갈 방법을 찾기로 한다.
+* 참고 이미지: L7_옥상(옥상 배치·빛), L1_회의실(화풍)
+* 이미지 프롬프트:
+Use the first reference image as the exact rooftop layout, stairwell door housing and parapet. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The rooftop of an old two-story building at night, seen from the roof looking back at a heavy steel stairwell door in a small concrete housing, the door shut and locked with an ordinary door lock. A faint orange glow rises from a security lamp somewhere below the edge of the roof. Cracked concrete roof surface, a low worn parapet in the foreground, scattered city lights far away. Semi-realistic digital painting, painterly brushwork, natural muted palette, late night, sparse dim light, orange glow of a security lamp from below, deep shadows, heavy tension, subtle film grain. No people. No ladders, no ropes, no hooks or rings on the parapet. No text, no letters, no words, no readable numbers.
+
+* 파일명: 10_장면3_옥상문
+
+========================================
+[삽화 11] 장면 4 [20]
+========================================
+* 붙일 줄: 다섯은 저마다 휴대폰 불을 켜고 방 안을 살피기 시작한다.
+* 참고 이미지: L8_1.5층(숨은 방 배치), L1_회의실(화풍)
+* 이미지 프롬프트:
+Use the first reference image as the exact hidden low-ceilinged room and its furniture. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. A cramped, narrow hidden room with a very low ceiling, lit only by the white beam of a smartphone flashlight held by someone just outside the frame. In the beam: an old wooden desk and a single chair, piles of yellowed papers and cardboard boxes, everything under a thick layer of dust, dust particles floating in the light. The rest of the room falls into deep darkness. Semi-realistic digital painting, painterly brushwork, natural muted palette of worn varnished wood and yellowed paper, late night, a single cold phone flashlight beam, deep shadows, heavy tension, subtle film grain. No people visible. No ladders, no ropes, no envelopes, no notes, no USB drives. No text, no letters, no words, no readable numbers.
+
+* 파일명: 11_장면4_숨은방

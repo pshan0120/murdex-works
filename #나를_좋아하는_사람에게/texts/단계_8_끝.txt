@@ -1,0 +1,68 @@
+StoryID : 7f71ed57-6b1d-4e54-9921-a11be7f511b6
+StepID : (DB 등록 시)
+
+1. 순서
+
+8
+
+2. 단계 이름
+끝
+
+3. 단계 유형
+EPILOGUE
+
+4. 예상 소요 시간
+무제한
+
+5. 자동 진행 여부
+N
+
+6. BGM
+https://res.cloudinary.com/dkzctfx9z/video/upload/v1796978009/murdex/images/7f71ed57-6b1d-4e54-9921-a11be7f511b6/audio/c6047a2e-222c-4f0e-b031-f639619888c0/file_rkgvsf.mp3
+# Final Ember (Sad Piano Story) (AlexGrohl, Pixabay). 서정적인 피아노, 씁쓸하고 조용한 결말. (2026-12-11 선정)
+
+# Suno Prompt(참고, 미사용): Bittersweet quiet ending, soft piano, warm distant strings, gentle melancholy, constant unchanging intensity from start to end, no build-up, no climax, no fade in or out, instrumental, no vocals, short steady seamless loop
+
+7. 단계 설명
+
+<div class="story-content">
+  <div class="section-title">1. 개요</div>
+  <p>모두의 답에 따라 결말이 정해졌습니다. 이제 결말 대본을 함께 소리 내어 읽어 봅시다.</p>
+  <div class="section-title">2. 결말 읽는 순서</div>
+  <p>결말은 두 개까지 나올 수 있습니다. 화면에 붙은 순서대로, <span class="highlight">첫 번째 결말</span>을 끝까지 읽은 다음 <span class="highlight">두 번째 결말</span>로 넘어가 주세요.</p>
+  <ul>
+    <li><strong>첫 번째 결말</strong>: 사다리를 내려간 뒤 그날 밤 일이 어떻게 끝나는지 다룹니다. 누가 먼저 내려갔는지, 경찰에게 누구를 말했는지, 경찰에 신고했는지에 따라 달라집니다.</li>
+    <li><strong>두 번째 결말</strong>: USB를 맡은 사람이 그 뒤에 어떻게 하는지 다룹니다.</li>
+  </ul>
+  <p>투표 결과는 결말 제목 아래 <span class="highlight">이 결말에 이른 선택</span>에서 볼 수 있습니다.</p>
+  <div class="section-title">3. 대본 낭독</div>
+  <p>대본은 한 줄씩 열립니다. <span class="highlight">다음으로 진행</span> 버튼은 지금 줄을 맡은 사람에게만 보입니다. 나머지 사람의 화면에는 누가 진행 중인지 나옵니다.</p>
+  <ul>
+    <li><strong>내 역할의 대사</strong>: 연기하듯 소리 내어 읽어 주세요.</li>
+    <li><strong>NPC 대사</strong>: 경비원, 형사처럼 아무도 맡지 않은 인물의 대사는 담당 플레이어가 대신 읽어 주세요.</li>
+    <li><strong>지시문</strong>: 담당 플레이어가 소리 내어 읽어 주세요.</li>
+  </ul>
+  <p>담당 플레이어가 자리를 비워도 잠시 뒤 다음 줄로 넘어갑니다.</p>
+  <div class="section-title">4. 나에게 온 편지</div>
+  <p>결말 아래에는 그날 밤 나눠 가진 봉투 속 편지가 있습니다. 내 역할 앞으로 온 편지만 보입니다. 낭독을 마친 뒤 혼자 읽어 보세요. 다른 사람에게 들려줄지는 각자 정하면 됩니다.</p>
+  <div class="section-title">5. 사건의 진상</div>
+  <p>결말 대본을 끝까지 읽으면 아래에 해설이 나타납니다. 사건의 진상, 그날 저녁의 시간표, 단서 해설, 작가의 말이 차례로 나옵니다. 함께 읽으면서 어떤 단서를 놓쳤는지 이야기해 보세요.</p>
+  <div class="section-title">6. 전체 기록 확인</div>
+  <p>해설 아래 버튼을 누르면 이 작품의 모든 기록을 볼 수 있습니다.</p>
+  <ul>
+    <li><span class="highlight">모든 단서</span>: 이번 플레이에서 찾지 못한 단서까지 모두 볼 수 있습니다.</li>
+    <li><span class="highlight">모든 엔딩</span>: 이번에 나오지 않은 결말도 읽을 수 있습니다.</li>
+    <li><span class="highlight">모든 역할시트</span>: 다른 사람들의 역할지를 볼 수 있습니다.</li>
+  </ul>
+  <div class="section-title">7. 마치며</div>
+  <p>끝까지 함께해 주셔서 감사합니다. 서로의 비밀을 털어놓으며 충분히 이야기를 나눴다면 <span class="highlight">이용 종료하기</span> 버튼을 눌러 감상평을 남겨 주세요. 먼저 종료해도 다른 사람들은 계속 엔딩 화면을 볼 수 있습니다.</p>
+</div>
+
+8. 대본 관리 (구조화, DB 입력용)
+
+※ 엔딩은 이 단계에 등록한다. 대본과 판정 규칙은 texts/엔딩_대본.txt, 편지 본문은 texts/엔딩_편지.txt가 정본이다.
+
+9. 아웃트로 (Step.outro 필드)
+
+※ 그날 밤의 진실. 2026-12-10 엔딩(옛 Z0)에서 옮겼다. 모든 결말과 편지 뒤에 "에필로그" 칸으로 나온다. 2026-12-10 게화·바스타즈처럼 1. 사건의 진상 / 2. 시간표 / 3. 단서 해설 / 4. 작가의 말로 늘렸다.
+→ 본문은 texts/아웃트로.txt가 정본이다.
