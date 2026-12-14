@@ -6,7 +6,7 @@ StoryID : 7f71ed57-6b1d-4e54-9921-a11be7f511b6
 ※ 이미지생성용 프롬프트(2026-12-11): 비율 16:9. 게임 카드는 3:4로 잘려 흐리게 깔리고 상세 창에서는 전체가 보이므로 주 피사체를 크고 가운데에 둔다. 화풍과 빛은 이미지_화풍_시험_프롬프트.txt를 따른다(조사 1단계 빛 B, 옥상 빛 C, 1.5층은 빛 C에 낡은 형광등). "레퍼런스"는 이미지_레퍼런스_프롬프트.txt의 쓰는 법대로 장소 레퍼런스(첫째)와 L1_회의실(화풍, 둘째)이다. 탕비실은 레퍼런스가 없어 삽화 02_장면1_탕비실을 쓰고, 회의실 단서는 L1 하나로 공간과 화풍을 함께 잡는다. 모든 단서는 물건 하나를 가까이 찍는 구도로 그린다. 방 전체가 나오면 생성기가 레퍼런스의 배치를 바꿔 버리므로(2026-12-11 층별 안내 화면이 동상 자리에 생김), 레퍼런스는 재질과 빛만 따르게 한다("materials, colors and lighting"). 단서 글에 적힌 사실까지만 그리고, 사람 얼굴·피·상처·흉기는 넣지 않으며, 글자와 숫자는 읽히지 않게 한다. 잠긴 단서는 풀기 전에도 같은 그림이 보이므로 잠긴 물건만 그린다. 도면 4장은 이미 이미지가 있어 프롬프트가 없다. 만든 그림은 images/clues/에 "파일명.png"로 두고, 업로드 뒤 주소를 "이미지" 칸에 적는다.
 ※ 공개 단서, 코드 진행 단서는 획득 가능 여부 N으로 둔다. 플랫폼에서 N은 보드에 남아, 앞면이면 처음부터 보이고 뒷면이면 첫 조사자가 AP를 쓰거나 코드에 성공하는 순간 전원에게 공개된다(게화 지도 단서와 같은 방식, investigate_clue_use_case 확인).
 ※ 페어플레이 원칙(내용/HTML 필드): 관찰 가능한 사실만 제공하고, 결론·동기·정체에 대한 어떤 단정도 서술자가 대신 내리지 않는다. 신원 라벨과 수식을 붙이지 않는다. 한 건으로 결론이 나지 않게 한다. 동기를 지워 주는 단서는 만들지 않는다.
-※ AP: AP는 시간을 쓰는 느낌이므로 조사 1단계 단서는 소모 AP 1을 기본으로 한다(사용자 지정). 예외는 둘이다. 하도훈의 시신은 모두 함께 발견했으므로 공개하고, 층별 안내 화면은 진행이 막히지 않게 AP 0으로 둔다(비밀코드는 그대로 풀어야 한다). 비밀코드가 걸린 단서 6개(W1~W5, A5)도 AP 0이다. AP를 남겨야 남의 잠긴 단서를 열 수 있다는 생각을 하기 어렵기 때문이다(2026-12-04 사용자 지정). 그래서 AP를 쓰는 단서는 40개다. 역할당 9 AP(5명 합계 45). 단서 40 + 전원 엿보기 5 = 45로 딱 맞는다. 경찰 신고(노형철, 정준희, 유정석, AP 1)를 하면 그만큼 단서나 엿보기를 포기해야 한다(2026-12-04 사용자 지정, 10에서 9로 내림). 강제 공개 단서는 없다. 조사 3단계에는 AP가 없다. 조사 4단계는 역할당 2 AP(합계 10)이고 AP를 쓰는 단서도 10개라 남지 않는다. 엿보기를 하면 그만큼 단서를 포기해야 한다(2026-12-04 사용자 지정, 3에서 2로 내림). 사람에 관한 단서는 "누구에 대하여"로 묶고, 역할 묶음의 단서는 당사자가 조사할 수 없다(역할 제한 ALLOWED_ROLE, 사용자 지정). 하도훈과 심용택 묶음 안의 수첩 메모와 증언도 그 메모·증언이 가리키는 역할은 조사할 수 없다. 나머지는 누구나 조사할 수 있다. 액션은 역할액션_공통.txt.
+※ AP: AP는 시간을 쓰는 느낌이므로 조사 1단계 단서는 소모 AP 1을 기본으로 한다(사용자 지정). 예외는 둘이다. 하도훈의 시신은 모두 함께 발견했으므로 공개하고, 층별 안내 화면은 진행이 막히지 않게 AP 0으로 둔다(비밀코드는 그대로 풀어야 한다). 비밀코드가 걸린 단서 6개(W1~W5, A5)도 AP 0이다. AP를 남겨야 남의 잠긴 단서를 열 수 있다는 생각을 하기 어렵기 때문이다(2026-12-04 사용자 지정). 그래서 AP를 쓰는 단서는 40개다. 역할당 9 AP(5명 합계 45). 단서 40 + 전원 엿보기 5 = 45로 딱 맞는다. 경찰 신고(노형철, 정준희, 유정석, AP 1)를 하면 그만큼 단서나 엿보기를 포기해야 한다(2026-12-04 사용자 지정, 10에서 9로 내림). 강제 공개 단서는 없다. 조사 3단계에는 AP가 없다. 조사 4단계는 역할당 2 AP(합계 10)이고 AP를 쓰는 단서도 10개라 남지 않는다. 엿보기를 하면 그만큼 단서를 포기해야 한다(2026-12-04 사용자 지정, 3에서 2로 내림). 사람에 관한 단서는 "누구에 대하여"로 묶고, 역할 묶음의 단서는 당사자가 조사할 수 없다(역할 제한 ALLOWED_ROLE, 사용자 지정). 하도훈과 우대준 묶음 안의 수첩 메모와 증언도 그 메모·증언이 가리키는 역할은 조사할 수 없다. 나머지는 누구나 조사할 수 있다. 액션은 역할액션_공통.txt.
 
 ---
 
@@ -33,12 +33,12 @@ groupId : 142d487c-e967-53d5-8bf0-ef88448e5d41
 시작 표시 상태 : 숨김(D4를 풀면 앞면)
 단계 시작시 자동 획득 : N
 관련 : 전원
-의도 : 1.5층 도면. 숨겨져 있다가 누군가 층별 안내 화면(D4)에 1.5를 넣어 풀면 그 순간 보드에 앞면으로 놓인다(clue_dependency INVESTIGATE→HIDDEN_TO_FRONT). 여문혁이 숨겨둔 보물지도 같은 것이라 기밀이며 빈칸으로 둔다(2026-11-27 사용자 지정). 퍼즐에서 나오는 카드라 이름 규칙의 예외로 이름을 남긴다.
+의도 : 1.5층 도면. 숨겨져 있다가 누군가 층별 안내 화면(D4)에 1.5를 넣어 풀면 그 순간 보드에 앞면으로 놓인다(clue_dependency INVESTIGATE→HIDDEN_TO_FRONT). 여문혁이 숨겨둔 보물지도 같은 것이라 기밀이며 빈칸으로 둔다(2026-11-27 사용자 지정). 그림의 문이 작아 알아보기 어려워 동쪽 벽의 문 위치만 글로 적는다. 1층 하역장 출입문 바로 위라는 것과 계단이 없다는 것은 적지 않는다(2026-12-13 사용자 지정). 퍼즐에서 나오는 카드라 이름 규칙의 예외로 이름을 남긴다.
 내용 :
-층별 안내 화면에 1.5층 도면이 뜬다.
+층별 안내 화면에 1.5층 도면이 뜬다. 동쪽 벽에 작은 문 하나가 그려져 있다.
 HTML :
 <div class="story-content">
-  <p>층별 안내 화면에 1.5층 도면이 뜬다.</p>
+  <p>층별 안내 화면에 1.5층 도면이 뜬다. 동쪽 벽에 작은 문 하나가 그려져 있다.</p>
 </div>
 단서 그룹 : 1층
 
@@ -367,8 +367,12 @@ HTML :
 <div class="story-content">
   <div class="script-direction">문서고 맨 아래 칸에 있던 이 건물의 등기 서류다.</div>
   <div class="divider-gold"></div>
-  <div class="clue-paper">
-    <p>첫 소유자: 주식회사 두환상사</p>
+  <div class="clue-paper doc-cert">
+    <p class="doc-title">등기부 등본</p>
+    <table class="doc-table">
+      <tr><th>첫 소유자</th><td>주식회사 두환상사</td></tr>
+    </table>
+    <span class="doc-seal">관인</span>
   </div>
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of an old yellowed property registration document lying on top of a cardboard archive box, filling most of the frame. Typed lines in a ruled form and a faded red official seal stamp near the bottom. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
@@ -605,10 +609,10 @@ groupId : abe3c9d5-a336-4634-a06c-58bc3eba0008
 관련 : 하도훈
 의도 : 채찍 소리, L2와 맞물리는 레드 헤링. 오늘 생긴 상처가 아니라는 것은 '배어 나온 피가 없다'는 관찰로만 준다. 장면 묘사와 관계 언급은 금지.
 내용 :
-하도훈의 셔츠 아래 등과 손목에 가늘고 긴 자국이 여러 줄 있다.  셔츠에 배어 나온 피는 없다.
+하도훈의 등과 손목에 가늘고 긴 자국이 여러 줄 있다.  셔츠에 배어 나온 피는 없다.
 HTML :
 <div class="story-content">
-  <p>하도훈의 셔츠 아래 등과 손목에 가늘고 긴 자국이 여러 줄 있다. </p>
+  <p>하도훈의 등과 손목에 가늘고 긴 자국이 여러 줄 있다. </p>
   <p>셔츠에 배어 나온 피는 없다.</p>
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of a young man's limp hand and wrist resting on beige floor tiles, the cuff of a dark shirt sleeve pushed up a little. Across the wrist run several thin, long, faded pale lines, old healed marks. No fresh wounds, no blood. Only the hand, wrist and sleeve are in frame. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No faces; no other part of anyone is visible beyond what is described. No text, no letters, no words, no readable numbers.
@@ -737,13 +741,13 @@ groupId : abe3c9d5-a336-4634-a06c-58bc3eba0008
 관련 : 유정석
 의도 : 유정석의 동기를 심는다. 풀어 주는 내용은 넣지 않는다(사용자 지정).
 내용 :
-하도훈의 업무 수첩 한 쪽에 메모가 적혀 있고 인사 발령 출력본이 끼워져 있다. "팀장 사번 01. 2년 만에 팀장. 누가 밀어줬나"
+하도훈의 업무 수첩 한 쪽에 메모가 적혀 있고 인사 발령 출력본이 끼워져 있다. "여 팀장님 안 나오시고 두 달 만에 새 팀장. 본사 대리가 바로 팀장. 누가 밀어줬나?"
 HTML :
 <div class="story-content">
   <div class="script-direction">하도훈의 업무 수첩 한 쪽에 적힌 메모다. 인사 발령 출력본이 끼워져 있다.</div>
   <div class="divider-gold"></div>
   <div class="clue-hand hand-pen">
-    <p>팀장 사번 01. 2년 만에 팀장. 누가 밀어줬나</p>
+    <p>여 팀장님 안 나오시고 두 달 만에 새 팀장. 본사 대리가 바로 팀장. 누가 밀어줬나?</p>
   </div>
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small worn brown leather work notebook lying open on an office desk at night. One page is covered with short handwritten notes in blue pen, and a folded printed office document is tucked between the pages, sticking out at the top edge. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
@@ -840,7 +844,7 @@ HTML :
 
 [clue_23]
 코드 : G8
-이름 : 심용택의 증언#1
+이름 : 우대준의 증언#1
 clueId : bf85da19-eb14-560b-942a-a4ce0e2effaa
 variantId : ff260388-5ce6-5fda-8dfe-5b00b7cd3ce1
 이미지 : (추후 업로드 예정)
@@ -857,13 +861,13 @@ groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
 획득 조건 내용 : 없음
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
-관련 : 심용택
-의도 : 2026-12-10 외형 묘사를 증언으로 바꿨다(사용자 지정, 외형은 단계 2 지시문으로 옮김). 아침에 재떨이가 비어 있었다는 것(심용택의 증언#3와 합치면 오늘 흡연구역에서 피운 담배는 두 개뿐), 새벽에 비가 왔다는 것, 시신 발견 뒤 건물 안 바닥이 깨끗했다는 것. 도면(창 아래가 화단)과 합쳐야 창으로 드나든 사람이 없다는 것이 드러난다.
+관련 : 우대준
+의도 : 2026-12-10 외형 묘사를 증언으로 바꿨다(사용자 지정, 외형은 단계 2 지시문으로 옮김). 아침에 재떨이가 비어 있었다는 것(우대준의 증언#3와 합치면 오늘 흡연구역에서 피운 담배는 두 개뿐), 새벽에 비가 왔다는 것, 시신 발견 뒤 건물 안 바닥이 깨끗했다는 것. 도면(창 아래가 화단)과 합쳐야 창으로 드나든 사람이 없다는 것이 드러난다.
 내용 :
 "아침에 출근하면 건물 밖을 한 바퀴 돌면서 청소부터 합니다. 주차장 청소에 쓰레기통 정리까지 하는데, 재떨이도 그때 비웁니다. 오늘 아침에도 깨끗이 비워 뒀습니다." "그렇게 한 바퀴 돌 때 보니 새벽에 내린 비로 땅이 젖어 있었습니다. 이런 날은 흙이 묻어 들어오기 쉬워서, 아까 불려 들어온 뒤에 건물 안을 한 번 둘러봤습니다. 바닥은 다 깨끗했습니다."
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
+  <div class="script-direction">경비원 우대준에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
   <div class="clue-speech">
     <p>아침에 출근하면 건물 밖을 한 바퀴 돌면서 청소부터 합니다. 주차장 청소에 쓰레기통 정리까지 하는데, 재떨이도 그때 비웁니다. 오늘 아침에도 깨끗이 비워 뒀습니다.</p>
@@ -872,15 +876,15 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(심용택의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 10장(우대준의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
-단서 그룹 : 심용택의 증언
+단서 그룹 : 우대준의 증언
 파일명 : G_경비실
 
 
 [clue_24]
 코드 : G6
-이름 : 심용택의 증언#2
+이름 : 우대준의 증언#2
 clueId : 4dfd5224-5a94-50ec-8f8a-942885955f37
 variantId : 91fcd0d4-a223-5726-9778-2225249b3ee4
 이미지 : (추후 업로드 예정)
@@ -903,7 +907,7 @@ groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
 "하도훈 주임은 5시 50분에 나가는 걸 봤습니다. 다시 들어오는 건 못 봤어요." "6시 20분부터 50분까지는 경비실에서 저녁을 먹느라 입구를 제대로 못 봤습니다."
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
+  <div class="script-direction">경비원 우대준에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
   <div class="clue-speech">
     <p>하도훈 주임은 5시 50분에 나가는 걸 봤습니다. 다시 들어오는 건 못 봤어요.</p>
@@ -912,15 +916,15 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(심용택의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 10장(우대준의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
-단서 그룹 : 심용택의 증언
+단서 그룹 : 우대준의 증언
 파일명 : G_경비실
 
 
 [clue_25]
 코드 : G10
-이름 : 심용택의 증언#3
+이름 : 우대준의 증언#3
 clueId : b2b2517b-94d1-591a-ae65-f63415180bbf
 variantId : c8670693-7a62-5c8a-be99-82e0eae62e76
 이미지 : (추후 업로드 예정)
@@ -938,12 +942,12 @@ groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 전원
-의도 : 꽁초 두 개. 아침에 비어 있었다는 것은 심용택의 증언#1에 있다. 둘을 합쳐야 오늘 흡연구역에서 피운 담배가 두 개뿐이라는 것이 드러난다(2026-12-10). 유정석의 18:36 흡연(정형미와 함께)과 맞추면 그 뒤로 여기서 담배를 피운 사람이 없다는 추리가 된다. 박혜수와 정형미의 '담배' 말과 어긋나는지는 이 짝으로만 드러난다(2026-11-17 사용자 지정, 점검표 문장 삭제, 밸런스 조정). 1층에는 서쪽 창이 없어 창 너머로 보는 관찰 단서(옛 코드 D2)를 경비원 증언으로 바꿨다. 심용택은 부지 입구 경비실에서 정문으로 불려 오는 길에 서쪽 흡연구역을 지난다(2026-11-18 사용자 지정).
+의도 : 꽁초 두 개. 아침에 비어 있었다는 것은 우대준의 증언#1에 있다. 둘을 합쳐야 오늘 흡연구역에서 피운 담배가 두 개뿐이라는 것이 드러난다(2026-12-10). 유정석의 18:36 흡연(정형미와 함께)과 맞추면 그 뒤로 여기서 담배를 피운 사람이 없다는 추리가 된다. 박혜수와 정형미의 '담배' 말과 어긋나는지는 이 짝으로만 드러난다(2026-11-17 사용자 지정, 점검표 문장 삭제, 밸런스 조정). 1층에는 서쪽 창이 없어 창 너머로 보는 관찰 단서(옛 코드 D2)를 경비원 증언으로 바꿨다. 우대준은 부지 입구 경비실에서 정문으로 불려 오는 길에 서쪽 흡연구역을 지난다(2026-11-18 사용자 지정).
 내용 :
 "아까 불려 들어오면서 서쪽 흡연구역을 지나왔습니다. 재떨이에 꽁초가 두 개 있었습니다."
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
+  <div class="script-direction">경비원 우대준에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
   <div class="clue-speech">
     <p>아까 불려 들어오면서 서쪽 흡연구역을 지나왔습니다. 재떨이에 꽁초가 두 개 있었습니다.</p>
@@ -951,9 +955,9 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(심용택의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 10장(우대준의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
-단서 그룹 : 심용택의 증언
+단서 그룹 : 우대준의 증언
 파일명 : G_경비실
 
 
@@ -964,7 +968,7 @@ HTML :
 
 [clue_26]
 코드 : G7
-이름 : 심용택의 증언#4
+이름 : 우대준의 증언#4
 clueId : 917a0f56-7290-5a87-bdf5-f5069c603e1e
 variantId : 33e1a912-f0f7-5b43-85bf-29a5c3332c26
 이미지 : (추후 업로드 예정)
@@ -987,7 +991,7 @@ groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
 "재작년 겨울쯤부터 퇴근 시간이 지나도 2층에 불이 켜져 있는 날이 가끔 있었습니다. 그 전에는 없던 일이라 야근이 늘었나 보다 했죠."
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
+  <div class="script-direction">경비원 우대준에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
   <div class="clue-speech">
     <p>재작년 겨울쯤부터 퇴근 시간이 지나도 2층에 불이 켜져 있는 날이 가끔 있었습니다. 그 전에는 없던 일이라 야근이 늘었나 보다 했죠.</p>
@@ -995,15 +999,15 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(심용택의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 10장(우대준의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
-단서 그룹 : 심용택의 증언
+단서 그룹 : 우대준의 증언
 파일명 : G_경비실
 
 
 [clue_27]
 코드 : G9
-이름 : 심용택의 증언#5
+이름 : 우대준의 증언#5
 clueId : 07398dd2-5cd4-5e84-a2a4-b2bdb5359c27
 variantId : f0616201-5549-55bb-bc36-95ca6c6920d4
 이미지 : (추후 업로드 예정)
@@ -1026,7 +1030,7 @@ groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
 "2년 전 2월에 사료관리팀이 다 워크숍을 가서 건물이 빈 날이 있었습니다. 그날 본사에서 나이 지긋한 분이 혼자 오셔서 열쇠를 받아 2층에 한참 계시다 가셨어요." "3월 초에는 여 팀장님이 밤에 손님 차를 타고 나가셨는데, 그 뒤로 못 뵈었습니다."
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
+  <div class="script-direction">경비원 우대준에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
   <div class="clue-speech">
     <p>2년 전 2월에 사료관리팀이 다 워크숍을 가서 건물이 빈 날이 있었습니다. 그날 본사에서 나이 지긋한 분이 혼자 오셔서 열쇠를 받아 2층에 한참 계시다 가셨어요.</p>
@@ -1035,15 +1039,15 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(심용택의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 10장(우대준의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
-단서 그룹 : 심용택의 증언
+단서 그룹 : 우대준의 증언
 파일명 : G_경비실
 
 
 [clue_28]
 코드 : G2
-이름 : 심용택의 증언#6
+이름 : 우대준의 증언#6
 clueId : 62bf42b1-aa8f-51ef-b926-99b883bab747
 variantId : b99320c0-cf41-5f42-93e6-110879e7b601
 이미지 : (추후 업로드 예정)
@@ -1066,7 +1070,7 @@ groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
 "정형미 차장님이 오늘 차에서 내리자마자 주차장 구석에서 담배를 꺼내 무시더라고요. 흡연구역은 서쪽이라고 알려 드렸습니다."
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
+  <div class="script-direction">경비원 우대준에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
   <div class="clue-speech">
     <p>정형미 차장님이 오늘 차에서 내리자마자 주차장 구석에서 담배를 꺼내 무시더라고요. 흡연구역은 서쪽이라고 알려 드렸습니다.</p>
@@ -1074,15 +1078,15 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(심용택의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 10장(우대준의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
-단서 그룹 : 심용택의 증언
+단서 그룹 : 우대준의 증언
 파일명 : G_경비실
 
 
 [clue_29]
 코드 : G3
-이름 : 심용택의 증언#7
+이름 : 우대준의 증언#7
 clueId : a93d724e-06b4-507f-a7c6-c9f4458e19d0
 variantId : c240f560-ccfb-5bfa-88bf-125dd06743f9
 이미지 : (추후 업로드 예정)
@@ -1105,7 +1109,7 @@ groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
 "하도훈 주임이 탕비실 창가에서 담배를 피우다가 꽁초를 바로 아래 화단에 버리는 걸 몇 번 봤습니다. 유정석 팀장님께 말씀드린 적도 있습니다."
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
+  <div class="script-direction">경비원 우대준에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
   <div class="clue-speech">
     <p>하도훈 주임이 탕비실 창가에서 담배를 피우다가 꽁초를 바로 아래 화단에 버리는 걸 몇 번 봤습니다. 유정석 팀장님께 말씀드린 적도 있습니다.</p>
@@ -1113,15 +1117,15 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(심용택의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 10장(우대준의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
-단서 그룹 : 심용택의 증언
+단서 그룹 : 우대준의 증언
 파일명 : G_경비실
 
 
 [clue_30]
 코드 : G4
-이름 : 심용택의 증언#8
+이름 : 우대준의 증언#8
 clueId : 442c7069-2fa7-5457-b1c2-151164b7acfc
 variantId : c1b7618e-035a-51e6-8b14-0915ce6a85c4
 이미지 : (추후 업로드 예정)
@@ -1144,7 +1148,7 @@ groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
 "이번 주에 노형철 대리님과 하도훈 주임이 경비실 앞에서 언성을 높이는 걸 봤습니다. 무슨 얘기인지는 못 들었습니다."
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
+  <div class="script-direction">경비원 우대준에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
   <div class="clue-speech">
     <p>이번 주에 노형철 대리님과 하도훈 주임이 경비실 앞에서 언성을 높이는 걸 봤습니다. 무슨 얘기인지는 못 들었습니다.</p>
@@ -1152,15 +1156,15 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(심용택의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 10장(우대준의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
-단서 그룹 : 심용택의 증언
+단서 그룹 : 우대준의 증언
 파일명 : G_경비실
 
 
 [clue_31]
 코드 : G5
-이름 : 심용택의 증언#9
+이름 : 우대준의 증언#9
 clueId : 5631cf5a-90ac-5c66-8b22-d830a51de738
 variantId : 25a72106-4c8c-5ecf-810a-a9b6cc4b4874
 이미지 : (추후 업로드 예정)
@@ -1180,26 +1184,26 @@ groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
 관련 : 정준희
 의도 : A8과 맞물려 정준희의 동기로 읽힌다. 건넨 물건이 유자차라는 것은 쓰지 않는다.
 내용 :
-"하도훈 주임이 경비실 앞까지 따라 나와서 정준희 씨에게 뭔가를 건네려는 걸 봤습니다. 받지 않고 지나가시더군요."
+"어제 하도훈 주임이 경비실 앞까지 따라 나와서 정준희 씨에게 뭔가를 건네려는 걸 봤습니다. 받지 않고 지나가시더군요."
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
+  <div class="script-direction">경비원 우대준에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
   <div class="clue-speech">
-    <p>하도훈 주임이 경비실 앞까지 따라 나와서 정준희 씨에게 뭔가를 건네려는 걸 봤습니다. 받지 않고 지나가시더군요.</p>
+    <p>어제 하도훈 주임이 경비실 앞까지 따라 나와서 정준희 씨에게 뭔가를 건네려는 걸 봤습니다. 받지 않고 지나가시더군요.</p>
   </div>
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(심용택의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 10장(우대준의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
-단서 그룹 : 심용택의 증언
+단서 그룹 : 우대준의 증언
 파일명 : G_경비실
 
 
 [clue_32]
 코드 : A15
-이름 : 심용택의 증언#10
+이름 : 우대준의 증언#10
 clueId : af324072-c704-5856-b1c7-e591be0ed0f3
 variantId : 7eea5ff1-e65e-5ef8-a96b-cc40e245e54b
 이미지 : (추후 업로드 예정)
@@ -1219,21 +1223,21 @@ groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
 관련 : 정형미
 의도 : 다른 역할처럼 정형미에게도 겉보기 동기를 준다(사용자 지정). W2와 맞물린다. 실제로 정형미는 그를 신경 쓰지 않았다. 2026-12-11 하도훈의 수첩 메모(옛 하도훈에 대하여#5)를 경비원 증언으로 옮겼다(사용자 지정: 퇴근 직전에 수첩에 적는 것이 어색함). 경비실은 건물 안이 보이지 않으므로 차로 나가던 하도훈이 경비실 앞에서 한 말을 전한다. 코드 A15와 DB 레코드는 그대로 쓴다.
 내용 :
-"하도훈 주임이 여섯 시 다 돼서 차를 몰고 나가다가 경비실 앞에서 창문을 내리더라고요." "1층 복도에서 정형미 차장님하고 부딪혀서 쏟아진 서류를 주워 드렸답니다. 그게 고충 상담 기록이었다고 하더군요."
+"하도훈 주임이 여섯 시 다 돼서 차를 몰고 나가다가 경비실 앞에서 창문을 내리고 얘기하더라고요." "1층 복도에서 정형미 차장님하고 부딪혀서 쏟아진 서류를 주워 드렸답니다. 그게 고충 상담 기록이었다고 하더군요."
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 심용택에게 들은 이야기다.</div>
+  <div class="script-direction">경비원 우대준에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
   <div class="clue-speech">
-    <p>하도훈 주임이 여섯 시 다 돼서 차를 몰고 나가다가 경비실 앞에서 창문을 내리더라고요.</p>
+    <p>하도훈 주임이 여섯 시 다 돼서 차를 몰고 나가다가 경비실 앞에서 창문을 내리고 얘기하더라고요.</p>
     <p>1층 복도에서 정형미 차장님하고 부딪혀서 쏟아진 서류를 주워 드렸답니다. 그게 고충 상담 기록이었다고 하더군요.</p>
   </div>
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(심용택의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 10장(우대준의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
-단서 그룹 : 심용택의 증언
+단서 그룹 : 우대준의 증언
 파일명 : G_경비실
 
 [clue_33]
@@ -1345,7 +1349,7 @@ groupId : 38a82340-925e-5477-94bb-cfaf473aed7a
   <p>잠금 화면 배경은 단체 사진이다. 사진 속 현수막에 "2003 영업본부 워크숍"이라고 적혀 있다.</p>
 </div>
 내용 :
-박혜수의 휴대폰이다. 오늘 통화 기록에 18:20 발신 1건이 있다. 상대는 010-XXXX-2916이다. 저장되지 않은 번호다. 사진첩에 옛 결재 서류를 찍은 사진이 있다. 날짜는 2012년 9월과 2024년 3월이다. 지출 명목은 둘 다 "소방 안전 특별 점검비", 지급처는 "한결안전관리"다. 결재자 칸은 가려져 있다.
+박혜수의 휴대폰이다. 오늘 통화 기록에 18:20 발신 1건이 있다. 상대는 010-XXXX-2916이다. 저장되지 않은 번호다. 사진첩에 옛 결재 서류를 찍은 사진이 있다. 날짜는 2012년 9월과 2024년 3월이다. 지출 명목은 둘 다 "소방 안전 특별 점검비", 지급처는 "한결안전관리"다.
 HTML :
 <div class="story-content">
   <div class="script-direction">박혜수의 휴대폰을 열어 보았다.</div>
@@ -1355,10 +1359,20 @@ HTML :
     <p>18:20 발신 · 010-XXXX-2916</p>
   </div>
   <p>저장되지 않은 번호다.</p>
-  <p>사진첩에 옛 결재 서류를 찍은 사진이 있다. 결재자 칸은 가려져 있다.</p>
-  <div class="clue-paper">
-    <p>2012년 9월 · 지출 명목: 소방 안전 특별 점검비 · 지급처: 한결안전관리</p>
-    <p>2024년 3월 · 지출 명목: 소방 안전 특별 점검비 · 지급처: 한결안전관리</p>
+  <p>사진첩에 옛 결재 서류를 찍은 사진이 있다.</p>
+  <div class="clue-paper doc-form doc-photo">
+    <table class="doc-table">
+      <tr><th>일자</th><td>2012년 9월</td></tr>
+      <tr><th>지출 명목</th><td>소방 안전 특별 점검비</td></tr>
+      <tr><th>지급처</th><td>한결안전관리</td></tr>
+    </table>
+  </div>
+  <div class="clue-paper doc-form doc-photo">
+    <table class="doc-table">
+      <tr><th>일자</th><td>2024년 3월</td></tr>
+      <tr><th>지출 명목</th><td>소방 안전 특별 점검비</td></tr>
+      <tr><th>지급처</th><td>한결안전관리</td></tr>
+    </table>
   </div>
 </div>
 이미지생성용 프롬프트: Use the reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of a woman's slim black smartphone lying on the conference table in the ground-floor meeting room. The lock screen glows with a faded old group photo as wallpaper: a crowd of tiny figures standing in rows under a long banner, too small to show any faces, with a blurred keypad overlay. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
@@ -1592,7 +1606,7 @@ HTML :
 <div class="story-content">
   <div class="script-direction">유정석의 책상 서랍에 접힌 종이 한 장이 들어 있다. 익명 라운지 글을 출력한 것이다. 작성자 ID에 동그라미가 쳐져 있다.</div>
   <div class="divider-gold"></div>
-  <div class="clue-paper">
+  <div class="clue-paper doc-print">
     <div class="paper-head">익명 라운지</div>
     <p>우리 새 팀장 한 달 보고</p>
     <p>작성자: <span class="circled">익명7315</span></p>
@@ -1662,25 +1676,30 @@ groupId : 23558ed1-354a-57cb-a5df-fcd95fa6793a
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 유정석
-의도 : 유희철의 아들이라는 것과 아버지의 실종. 여문혁과 같은 날이라는 연결은 G9와 조사 4단계 M2로 미루려고 날짜를 적지 않았다. 번호 추리: R7, F105.
+의도 : 유희철의 아들이라는 것과 아버지의 실종. 2026-12-13 사용자 지정으로 실종 신고 접수증을 서류 모양으로 더했다. 실종 일시 2024년 3월 4일, 신고는 사흘 뒤 3월 7일 오전 10시 20분(시각은 서류처럼 보이게 정한 것, 다른 단서와 잇지 않음). 가족관계증명서는 빼고 신고자 칸 "유정석 (아들)"으로 부자 관계를 보여 준다(2026-12-13 사용자 지정). 휴대폰, 차 이야기는 넣지 않는다. 인상착의 "마른 체격"은 1층 창업 멤버 사진의 "마른 편"과 맞추고, "양복 차림"은 출근 차림으로 더했다. 날짜는 유정석 역할지에도 있어 말로 나올 수 있고, M2는 폐기됐으므로, 여문혁과 같은 날이라는 연결은 G9("2년 전 3월 초 밤")와 조사 4단계 탁상 달력("3월 4일 희철")에서 맞춰진다. 번호 추리: R7, F105.
 질문 HTML :
 <div class="story-content">
   <p>유정석의 캐비닛이 잠겨 있다. 숫자 4자리를 넣어야 한다.</p>
   <p>자물쇠 옆에 작은 생일 케이크 스티커가 붙어 있다.</p>
 </div>
 내용 :
-유정석의 캐비닛에 가족관계증명서가 들어 있다. 본인 유정석, 부 유희철. 유희철의 실종 신고 서류가 함께 있다.
+유정석의 캐비닛에 실종 신고 접수증이 들어 있다. 신고 일시 2024년 3월 7일 오전 10시 20분, 실종자 유희철(남, 1960년생), 인상착의 마른 체격, 양복 차림, 실종 일시 2024년 3월 4일, 실종 경위 "출근한다며 집을 나선 뒤 돌아오지 않음.", 신고자 유정석(아들).
 HTML :
 <div class="story-content">
   <div class="script-direction">유정석의 캐비닛을 열어 보았다.</div>
   <div class="divider-gold"></div>
-  <p>가족관계증명서가 들어 있다.</p>
-  <div class="clue-paper">
-    <div class="paper-head">가족관계증명서</div>
-    <p>본인: 유정석</p>
-    <p>부: 유희철</p>
+  <div class="clue-paper doc-cert">
+    <p class="doc-title">실종 신고 접수증</p>
+    <table class="doc-table">
+      <tr><th>신고 일시</th><td>2024년 3월 7일 오전 10시 20분</td></tr>
+      <tr><th>실종자</th><td>유희철 (남, 1960년생)</td></tr>
+      <tr><th>인상착의</th><td>마른 체격, 양복 차림</td></tr>
+      <tr><th>실종 일시</th><td>2024년 3월 4일</td></tr>
+      <tr><th>실종 경위</th><td>출근한다며 집을 나선 뒤 돌아오지 않음.</td></tr>
+      <tr><th>신고자</th><td>유정석 (아들)</td></tr>
+    </table>
+    <span class="doc-seal">관인</span>
   </div>
-  <p>유희철의 실종 신고 서류가 함께 있다.</p>
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of a grey steel office cabinet door in the second-floor office at night, locked with a four-dial combination padlock. Right next to the lock a small cute cake-shaped sticker is stuck on the metal. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L4_사료관리팀_사무실, L1_회의실
@@ -1794,7 +1813,7 @@ HTML :
   <div class="divider-gold"></div>
   <p>낡은 수첩이 들어 있다. 띄어쓰기 없이 빽빽한 글이 몇 편 있고, 그중 한 편은 단체방의 고백글과 똑같다.</p>
   <p>보낸 사람 이름이 없는 인쇄물이 있다.</p>
-  <div class="clue-paper">
+  <div class="clue-paper doc-print doc-mono">
     <p>자료를 넘기지 않으면 배임으로 처리한다. 정태호와 같은 최후를 맞고 싶지 않다면 생각을 고쳐라.</p>
   </div>
   <p>여문혁의 이름이 적힌 감사보고서 초안이 함께 있다.</p>
@@ -1873,10 +1892,12 @@ HTML :
 <div class="story-content">
   <div class="script-direction">문서고 일일 업무 일지다.</div>
   <div class="divider-gold"></div>
-  <div class="clue-paper">
-    <div class="paper-head">담당: 정준희</div>
-    <p>10/19: 사보 1994년, 사보 2001년, 창업 멤버 사진</p>
-    <p>10/20: 2008년 영업본부 인사 자료 (대장에는 있으나 자리에 없음)</p>
+  <div class="clue-paper doc-form">
+    <p class="doc-note">담당: 정준희</p>
+    <table class="doc-table">
+      <tr><th>10/19</th><td>사보 1994년, 사보 2001년, 창업 멤버 사진</td></tr>
+      <tr><th>10/20</th><td>2008년 영업본부 인사 자료 (대장에는 있으나 자리에 없음)</td></tr>
+    </table>
   </div>
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of a clipboard holding a daily work log sheet, filling most of the frame, resting on the edge of a grey steel archive shelf. The ruled log has several rows filled in by hand in neat small handwriting, with a pen clipped to the board. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
@@ -1908,23 +1929,34 @@ groupId : e57d514d-46fd-5807-8387-f025226a2f89
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 정준희
-의도 : 사진의 생김새는 C2, P4와 맞춰 보게 한다. 닮았다는 말과 아버지라는 말은 쓰지 않는다. 번호 추리: R1, R2(나002→02002), R5, R6.
+의도 : 사진의 생김새는 C2, P4와 맞춰 보게 한다. 닮았다는 말과 아버지라는 말은 쓰지 않는다. 실종 전단은 날짜를 적지 않는다(2026-12-13 추가: 정보가 적다는 사용자 지적. 박혜수 결재 사진 2012년 9월과 조사 4단계 전에 엮이지 않게, 유정석 캐비닛과 같은 방식). 번호 추리: R1, R2(나002→02002), R5, R6.
 질문 HTML :
 <div class="story-content">
   <p>정준희의 사물함이 잠겨 있다. 숫자 5자리를 넣어야 한다.</p>
   <p>번호판 옆에 작은 글씨로 "아빠"라고 적혀 있다.</p>
 </div>
 내용 :
-정준희의 사물함에 옛 사진 한 장이 들어 있다. 키가 크고 턱에 면도 자국이 짙은 남자와, 작고 야윈 남자가 나란히 서 있다. 낡은 명함도 한 장 있다. "DH상사 영업본부 정태호"
+정준희의 사물함에 옛 사진 한 장이 들어 있다. 키가 크고 턱에 면도 자국이 짙은 남자와, 작고 야윈 남자가 나란히 서 있다. 낡은 명함도 한 장 있다. "DH상사 영업본부 정태호" 접힌 전단도 한 장 있다. "사람을 찾습니다 / 정태호 / 해외 출장을 간다며 집을 나선 뒤 연락이 끊겼습니다."
 HTML :
 <div class="story-content">
   <div class="script-direction">정준희의 사물함을 열어 보았다.</div>
   <div class="divider-gold"></div>
   <p>옛 사진 한 장이 들어 있다. 키가 크고 턱에 면도 자국이 짙은 남자와, 작고 야윈 남자가 나란히 서 있다.</p>
   <p>낡은 명함도 한 장 있다.</p>
-  <div class="clue-paper">
-    <p>DH상사 영업본부</p>
-    <p><strong>정태호</strong></p>
+  <div class="clue-paper doc-card">
+    <p class="card-org">DH상사 · 영업본부</p>
+    <p class="card-name">정태호</p>
+  </div>
+  <p>접힌 전단 한 장도 있다.</p>
+  <div class="clue-paper doc-flyer">
+    <p class="flyer-title">사람을 찾습니다</p>
+    <div class="flyer-body">
+      <div class="flyer-photo"></div>
+      <div>
+        <p class="flyer-name">정태호</p>
+        <p>해외 출장을 간다며 집을 나선 뒤 연락이 끊겼습니다.</p>
+      </div>
+    </div>
   </div>
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of a narrow grey steel staff locker door at night, with a five-digit push-button keypad lock. Beside the keypad a tiny handwritten word is written in small letters. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
@@ -2152,10 +2184,10 @@ groupId : 6948dc3a-944d-5749-aae1-a2576704ec0a
 관련 : 박혜수, 노형철, 정준희, 유정석
 의도 : 편지 다섯 통이 있다는 것만 보여 준다. 겉봉의 이름으로 여문혁과 박혜수가 사사로운 사이였다는 것, 다른 사람들과의 관계를 짐작하게 한다. 내용은 엔딩 Z1에서 읽는다. 공개 단서라 AP가 들지 않는다.
 내용 :
-책상 서랍에 봉투 다섯 통이 들어 있다. 모두 봉해져 있고, 겉봉에 받는 사람만 적혀 있다. "혜수에게", "형철에게", "태호에게", "희철에게", "두환 형님께".
+책상 서랍에 봉투 다섯 개가 들어 있다. 모두 봉해져 있고, 겉봉에 받는 사람만 적혀 있다. "혜수에게", "형철에게", "태호에게", "희철에게", "두환 형님께".
 HTML :
 <div class="story-content">
-  <div class="script-direction">책상 서랍에 봉투 다섯 통이 들어 있다. 모두 봉해져 있고, 겉봉에 받는 사람만 적혀 있다.</div>
+  <div class="script-direction">책상 서랍에 봉투 다섯 개가 들어 있다. 모두 봉해져 있고, 겉봉에 받는 사람만 적혀 있다.</div>
   <div class="divider-gold"></div>
   <div class="clue-hand hand-old">
     <p>혜수에게 · 형철에게 · 태호에게 · 희철에게 · 두환 형님께</p>
@@ -2191,18 +2223,22 @@ groupId : 6948dc3a-944d-5749-aae1-a2576704ec0a
 관련 : 김영철
 의도 : 1번 줄기(김두환이 숨기려 한 것). 누구의 회사인지는 함께 끼운 등기 사본에 있고(옛 N1을 합침, 2026-12-03), 왜 문제가 됐는지는 N2, N3과 맞춰야 나온다. W4의 감사보고서 초안과 수법을 대조할 수 있다. 엔딩을 가르는 USB는 단서가 아니라 최종 추리 대본에서 나오고 투표로 정한다.
 내용 :
-장부 사본과 계약서 묶음이다. 2005년부터 2008년까지 DH상사의 물류가 모두 두영물류에 맡겨져 있다. 계약서의 운임은 같은 해 다른 업체 견적의 세 배가 넘는다. 두영물류의 법인 등기 사본이 함께 끼워져 있다. 2005년 설립. 대표이사이자 단독 주주는 김영철이다.
+장부 사본과 계약서 묶음이다. 2005년부터 2008년까지 DH상사의 물류는 모두 두영물류가 맡았다. 계약서의 운임은 같은 해 다른 업체 견적의 세 배가 넘는다. 두영물류의 법인 등기 사본이 함께 끼워져 있다. 2005년 설립. 대표이사이자 단독 주주는 김영철이다.
 HTML :
 <div class="story-content">
   <div class="script-direction">장부 사본과 계약서 묶음이다.</div>
   <div class="divider-gold"></div>
-  <p> 2005년부터 2008년까지 DH상사의 물류가 모두 두영물류에 맡겨져 있다.</p>
+  <p> 2005년부터 2008년까지 DH상사의 물류는 모두 두영물류가 맡았다.</p>
   <p>계약서의 운임은 같은 해 다른 업체 견적의 세 배가 넘는다.</p>
   <p>두영물류의 법인 등기 사본이 함께 끼워져 있다.</p>
-  <div class="clue-paper">
-    <div class="paper-head">법인 등기 · 두영물류</div>
-    <p>설립: 2005년</p>
-    <p>대표이사 · 단독 주주: 김영철</p>
+  <div class="clue-paper doc-cert">
+    <p class="doc-title">법인 등기</p>
+    <table class="doc-table">
+      <tr><th>상호</th><td>두영물류</td></tr>
+      <tr><th>설립</th><td>2005년</td></tr>
+      <tr><th>대표이사 · 단독 주주</th><td>김영철</td></tr>
+    </table>
+    <span class="doc-seal">관인</span>
   </div>
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A thick bundle of photocopied ledgers and contracts bound with a black binder clip on an old wooden desk in a hidden low-ceilinged storage room, a corporate registration copy tucked into the middle, its edge showing. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
@@ -2239,12 +2275,15 @@ HTML :
 <div class="story-content">
   <div class="script-direction">이사회 회의록 원본이다. 모서리에 문서고 관리 번호 A-08-112가 찍혀 있다.</div>
   <div class="divider-gold"></div>
-  <div class="clue-paper">
-    <div class="paper-head">이사회 회의록 · 2008년 6월 2일</div>
-    <p>안건: 두영물류와의 물류 계약 연장 승인</p>
-    <p>의장: 김두환</p>
-    <p>반대: 여문혁 전무, 정태호 상무</p>
-    <p>결과: 통과</p>
+  <div class="clue-paper doc-form">
+    <p class="doc-title">이사회 회의록</p>
+    <table class="doc-table">
+      <tr><th>일자</th><td>2008년 6월 2일</td></tr>
+      <tr><th>안건</th><td>두영물류와의 물류 계약 연장 승인</td></tr>
+      <tr><th>의장</th><td>김두환</td></tr>
+      <tr><th>반대</th><td>여문혁 전무, 정태호 상무</td></tr>
+      <tr><th>결과</th><td>통과</td></tr>
+    </table>
   </div>
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. An old original board meeting minutes document with a typed agenda and signature lines, an archive number stamped in one corner, lying on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
@@ -2281,10 +2320,14 @@ HTML :
 <div class="story-content">
   <div class="script-direction">인사 서류 원본이다. 모서리에 문서고 관리 번호 A-08-131이 찍혀 있다.</div>
   <div class="divider-gold"></div>
-  <div class="clue-paper">
-    <div class="paper-head">인사 서류 · 2008년 6월 30일</div>
-    <p>여문혁: 전무, 사번 02001. 사료관리팀 팀장, 사번 05087로 발령.</p>
-    <p>정태호: 상무, 사번 02002. 퇴직.</p>
+  <div class="clue-paper doc-form">
+    <p class="doc-title">인사 서류</p>
+    <p class="doc-note">2008년 6월 30일</p>
+    <table class="doc-table doc-grid">
+      <tr><th>성명</th><th>이전</th><th>발령</th></tr>
+      <tr><td>여문혁</td><td>전무, 사번 02001</td><td>사료관리팀 팀장, 사번 05087</td></tr>
+      <tr><td>정태호</td><td>상무, 사번 02002</td><td>퇴직</td></tr>
+    </table>
   </div>
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. An old original personnel order document with a typed table of names and positions, an archive number stamped in one corner, lying on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
@@ -2325,10 +2368,12 @@ HTML :
     <p>전무님, 9월 3일에 나갑니다. 돌아와서 말씀드리겠습니다.</p>
   </div>
   <p>그의 이름으로 된 항공권 예약 확인서가 함께 있다.</p>
-  <div class="clue-paper">
+  <div class="clue-paper doc-print">
     <div class="paper-head">항공권 예약 확인서</div>
-    <p>탑승객: 정태호</p>
-    <p>출발: 2012년 9월 3일</p>
+    <table class="doc-table">
+      <tr><th>탑승객</th><td>정태호</td></tr>
+      <tr><th>출발</th><td>2012년 9월 3일</td></tr>
+    </table>
   </div>
   <p>여백에 손글씨가 있다.</p>
   <div class="clue-hand hand-old">
@@ -2369,11 +2414,16 @@ HTML :
 <div class="story-content">
   <div class="script-direction">지출 결의서 원본이다. 모서리에 문서고 관리 번호 B-12-247이 찍혀 있다.</div>
   <div class="divider-gold"></div>
-  <div class="clue-paper">
-    <div class="paper-head">지출 결의서 · 2012년 9월 4일</div>
-    <p>지출 명목: 소방 안전 특별 점검비</p>
-    <p>지급처: 한결안전관리</p>
-    <p>결재자: 김두환</p>
+  <div class="clue-paper doc-form">
+    <div class="form-top">
+      <p class="doc-title">지출 결의서</p>
+      <table class="form-sign"><tr><th>담당</th><th>결재</th></tr><tr><td></td><td class="sign">김두환</td></tr></table>
+    </div>
+    <table class="doc-table">
+      <tr><th>일자</th><td>2012년 9월 4일</td></tr>
+      <tr><th>지출 명목</th><td>소방 안전 특별 점검비</td></tr>
+      <tr><th>지급처</th><td>한결안전관리</td></tr>
+    </table>
   </div>
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. An old printed expense approval form lying on top of a stack of files on an old wooden desk in a hidden low-ceilinged storage room, a small archive number stamped in one corner and signature boxes at the bottom. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
@@ -2410,10 +2460,13 @@ HTML :
 <div class="story-content">
   <div class="script-direction">한결안전관리의 사업자등록증 사본이다.</div>
   <div class="divider-gold"></div>
-  <div class="clue-paper">
-    <div class="paper-head">사업자등록증</div>
-    <p>상호: 한결안전관리</p>
-    <p>대표자: 유희철</p>
+  <div class="clue-paper doc-cert">
+    <p class="doc-title">사업자등록증</p>
+    <table class="doc-table">
+      <tr><th>상호</th><td>한결안전관리</td></tr>
+      <tr><th>대표자</th><td>유희철</td></tr>
+    </table>
+    <span class="doc-seal">관인</span>
   </div>
   <p>여백에 손글씨가 있다.</p>
   <div class="clue-hand hand-old">
@@ -2523,8 +2576,8 @@ groupId : 6948dc3a-944d-5749-aae1-a2576704ec0a
 단계 : [조사 4단계]
 소모AP : 1
 정렬순서 : 240
-중요도 : 보통
-핵심 단서 여부 : N
+중요도 : 높음
+핵심 단서 여부 : Y
 교환 가능 여부 : Y
 획득 가능 여부 : Y
 획득 조건 존재 여부 : N
@@ -2532,9 +2585,9 @@ groupId : 6948dc3a-944d-5749-aae1-a2576704ec0a
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 여문혁
-의도 : 이 방에 들어왔으면 암호는 이미 풀린 뒤라 풀이는 쓰지 않고 규칙만 적는다(사용자 지정). 누가 어느 글자인지는 적지 않고 "'나'는 나다"로만 쓴다(2026-12-09 사용자 지정, 옛 "가 김두환, 나 여문혁과 정태호, 다 유희철." 줄은 정태호를 '나'에 넣어 순서가 맞지 않아 삭제). 정준희의 기억(술자리에서 두 사람이 들여다보던 종이 한 장)과 게시판 R5의 여문혁 비밀 댓글("그 종이는 아직 내가 갖고 있네")이 가리키는 종이가 이것이다. 잔 자국은 그 술자리와 잇는 장치다(2026-11-27 사용자 승인). Z0에서 풀어 준다.
+의도 : 이 방에 들어왔으면 암호는 이미 풀린 뒤라 풀이는 쓰지 않고 규칙만 적는다(사용자 지정). 누가 어느 글자인지는 적지 않고 "'나'는 나다"로만 쓴다(2026-12-09 사용자 지정, 옛 "가 김두환, 나 여문혁과 정태호, 다 유희철." 줄은 정태호를 '나'에 넣어 순서가 맞지 않아 삭제). 정준희의 기억(술자리에서 두 사람이 들여다보던 종이 한 장)과 게시판 R5의 여문혁 비밀 댓글("그 종이는 아직 내가 갖고 있네")이 가리키는 종이가 이것이다. 잔 자국은 그 술자리와 잇는 장치다(2026-11-27 사용자 승인). Z0에서 풀어 준다. 2026-12-13 사용자 지정: 규칙만으로는 조사한 사람이 새로 얻는 것이 없어 종이 밑에 둘만 찍은 옛 사진을 더했다. 뒷면 글은 "동물원에서. 혜수와." 한 줄만 쓰고 생김새(머리 모양, 옷)는 적지 않는다. 고백글의 "너"를 가리키는 유일한 단서다. 고백글, 서랍 속 봉투 "혜수에게", 탁상 달력 "박 실장에게 말함"과 맞추면 여문혁이 가장 믿던 사람이 박혜수였다는 것이 드러난다. 장소는 창경원을 쓰지 않는다(창경원 동물원은 1983년에 닫았고, 1979년생 박혜수의 이십 대는 1999~2008년이라 과천 서울대공원, 곧 과천의 동물원이다. 사진 뒷면과 박혜수 역할지에는 "동물원"이라고 쓴다, 2026-12-13 사용자 지정).
 내용 :
-누렇게 바랜 종이 한 장이다. 귀퉁이에 동그란 잔 자국이 배어 있다. "자기 글자를 정해 두고, 그 글자 바로 뒤의 글자만 모아 읽는다. '나'는 나다."
+누렇게 바랜 종이 한 장이다. 귀퉁이에 동그란 잔 자국이 배어 있다. "자기 글자를 정해 두고, 그 글자 바로 뒤의 글자만 모아 읽는다. '나'는 나다." 종이 밑에 옛 사진 한 장이 있다. 코끼리 우리 앞에서 남녀가 나란히 서 있다. 남자가 여자보다 한참 나이 들어 보인다. 뒷면에 글씨가 있다. "동물원에서. 혜수와."
 HTML :
 <div class="story-content">
   <div class="script-direction">누렇게 바랜 종이 한 장이다. 귀퉁이에 동그란 잔 자국이 배어 있다.</div>
@@ -2542,8 +2595,12 @@ HTML :
   <div class="clue-hand hand-old">
     <p>자기 글자를 정해 두고, 그 글자 바로 뒤의 글자만 모아 읽는다. '나'는 나다.</p>
   </div>
+  <p>종이 밑에 옛 사진 한 장이 있다. 코끼리 우리 앞에서 남녀가 나란히 서 있다. 남자가 여자보다 한참 나이 들어 보인다. 뒷면에 글씨가 있다.</p>
+  <div class="clue-hand hand-old">
+    <p>동물원에서. 혜수와.</p>
+  </div>
 </div>
-이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A single sheet of yellowed paper with a few handwritten lines, a round brown coffee cup ring stained into one corner, lying on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A single sheet of yellowed paper with a few handwritten lines, a round brown coffee cup ring stained into one corner, and a small faded color photograph half tucked under it showing a thin middle-aged man and a much younger woman standing side by side in front of a zoo elephant enclosure, their faces small and indistinct, lying on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L8_1.5층, L1_회의실
 
 단서 그룹 : 1.5층
