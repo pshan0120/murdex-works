@@ -6,7 +6,7 @@ StoryID : 7f71ed57-6b1d-4e54-9921-a11be7f511b6
 ※ 이미지생성용 프롬프트(2026-12-11): 비율 16:9. 게임 카드는 3:4로 잘려 흐리게 깔리고 상세 창에서는 전체가 보이므로 주 피사체를 크고 가운데에 둔다. 화풍과 빛은 이미지_화풍_시험_프롬프트.txt를 따른다(조사 1단계 빛 B, 옥상 빛 C, 1.5층은 빛 C에 낡은 형광등). "레퍼런스"는 이미지_레퍼런스_프롬프트.txt의 쓰는 법대로 장소 레퍼런스(첫째)와 L1_회의실(화풍, 둘째)이다. 탕비실은 레퍼런스가 없어 삽화 02_장면1_탕비실을 쓰고, 회의실 단서는 L1 하나로 공간과 화풍을 함께 잡는다. 모든 단서는 물건 하나를 가까이 찍는 구도로 그린다. 방 전체가 나오면 생성기가 레퍼런스의 배치를 바꿔 버리므로(2026-12-11 층별 안내 화면이 동상 자리에 생김), 레퍼런스는 재질과 빛만 따르게 한다("materials, colors and lighting"). 단서 글에 적힌 사실까지만 그리고, 사람 얼굴·피·상처·흉기는 넣지 않으며, 글자와 숫자는 읽히지 않게 한다. 잠긴 단서는 풀기 전에도 같은 그림이 보이므로 잠긴 물건만 그린다. 도면 4장은 이미 이미지가 있어 프롬프트가 없다. 만든 그림은 images/clues/에 "파일명.png"로 두고, 업로드 뒤 주소를 "이미지" 칸에 적는다.
 ※ 공개 단서, 코드 진행 단서는 획득 가능 여부 N으로 둔다. 플랫폼에서 N은 보드에 남아, 앞면이면 처음부터 보이고 뒷면이면 첫 조사자가 AP를 쓰거나 코드에 성공하는 순간 전원에게 공개된다(게화 지도 단서와 같은 방식, investigate_clue_use_case 확인).
 ※ 페어플레이 원칙(내용/HTML 필드): 관찰 가능한 사실만 제공하고, 결론·동기·정체에 대한 어떤 단정도 서술자가 대신 내리지 않는다. 신원 라벨과 수식을 붙이지 않는다. 한 건으로 결론이 나지 않게 한다. 동기를 지워 주는 단서는 만들지 않는다.
-※ AP: AP는 시간을 쓰는 느낌이므로 조사 1단계 단서는 소모 AP 1을 기본으로 한다(사용자 지정). 예외는 둘이다. 하도훈의 시신은 모두 함께 발견했으므로 공개하고, 층별 안내 화면은 진행이 막히지 않게 AP 0으로 둔다(비밀코드는 그대로 풀어야 한다). 비밀코드가 걸린 단서 6개(W1~W5, A5)도 AP 0이다. AP를 남겨야 남의 잠긴 단서를 열 수 있다는 생각을 하기 어렵기 때문이다(2026-12-04 사용자 지정). 그래서 AP를 쓰는 단서는 40개다. 역할당 9 AP(5명 합계 45). 단서 40 + 전원 엿보기 5 = 45로 딱 맞는다. 경찰 신고(노형철, 정준희, 유정석, AP 1)를 하면 그만큼 단서나 엿보기를 포기해야 한다(2026-12-04 사용자 지정, 10에서 9로 내림). 강제 공개 단서는 없다. 조사 3단계에는 AP가 없다. 조사 4단계는 역할당 2 AP(합계 10)이고 AP를 쓰는 단서도 10개라 남지 않는다. 엿보기를 하면 그만큼 단서를 포기해야 한다(2026-12-04 사용자 지정, 3에서 2로 내림). 사람에 관한 단서는 "누구에 대하여"로 묶고, 역할 묶음의 단서는 당사자가 조사할 수 없다(역할 제한 ALLOWED_ROLE, 사용자 지정). 하도훈과 우대준 묶음 안의 수첩 메모와 증언도 그 메모·증언이 가리키는 역할은 조사할 수 없다. 나머지는 누구나 조사할 수 있다. 액션은 역할액션_공통.txt.
+※ AP: AP는 시간을 쓰는 느낌이므로 조사 1단계 단서는 소모 AP 1을 기본으로 한다(사용자 지정). 예외는 둘이다. 하도훈의 시신은 모두 함께 발견했으므로 공개하고, 층별 안내 화면은 진행이 막히지 않게 AP 0으로 둔다(비밀코드는 그대로 풀어야 한다). 비밀코드가 걸린 단서 6개(W1~W5, A5)도 AP 0이다. AP를 남겨야 남의 잠긴 단서를 열 수 있다는 생각을 하기 어렵기 때문이다(2026-12-04 사용자 지정). 그래서 AP를 쓰는 단서는 40개다. 역할당 9 AP(5명 합계 45). 단서 40 + 전원 엿보기 5 = 45로 딱 맞는다. 경찰 신고(노형철, 정준희, 유정석, AP 1)를 하면 그만큼 단서나 엿보기를 포기해야 한다(2026-12-04 사용자 지정, 10에서 9로 내림). 강제 공개 단서는 없다. 조사 3단계에는 AP가 없다. 조사 4단계는 역할당 2 AP(합계 10)이고 AP를 쓰는 단서도 10개라 남지 않는다. 엿보기를 하면 그만큼 단서를 포기해야 한다(2026-12-04 사용자 지정, 3에서 2로 내림). 사람에 관한 단서는 "누구에 대하여"로 묶고, 역할 묶음의 단서는 당사자가 조사할 수 없다(역할 제한 ALLOWED_ROLE, 사용자 지정). 하도훈과 길성중 묶음 안의 수첩 메모와 증언도 그 메모·증언이 가리키는 역할은 조사할 수 없다. 나머지는 누구나 조사할 수 있다. 액션은 역할액션_공통.txt.
 
 ---
 
@@ -844,7 +844,7 @@ HTML :
 
 [clue_23]
 코드 : G8
-이름 : 우대준의 증언#1
+이름 : 길성중의 증언#1
 clueId : bf85da19-eb14-560b-942a-a4ce0e2effaa
 variantId : ff260388-5ce6-5fda-8dfe-5b00b7cd3ce1
 이미지 : (추후 업로드 예정)
@@ -861,13 +861,13 @@ groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
 획득 조건 내용 : 없음
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
-관련 : 우대준
-의도 : 2026-12-10 외형 묘사를 증언으로 바꿨다(사용자 지정, 외형은 단계 2 지시문으로 옮김). 아침에 재떨이가 비어 있었다는 것(우대준의 증언#3와 합치면 오늘 흡연구역에서 피운 담배는 두 개뿐), 새벽에 비가 왔다는 것, 시신 발견 뒤 건물 안 바닥이 깨끗했다는 것. 도면(창 아래가 화단)과 합쳐야 창으로 드나든 사람이 없다는 것이 드러난다.
+관련 : 길성중
+의도 : 2026-12-10 외형 묘사를 증언으로 바꿨다(사용자 지정, 외형은 단계 2 지시문으로 옮김). 아침에 재떨이가 비어 있었다는 것(길성중의 증언#3와 합치면 오늘 흡연구역에서 피운 담배는 두 개뿐), 새벽에 비가 왔다는 것, 시신 발견 뒤 건물 안 바닥이 깨끗했다는 것. 도면(창 아래가 화단)과 합쳐야 창으로 드나든 사람이 없다는 것이 드러난다.
 내용 :
 "아침에 출근하면 건물 밖을 한 바퀴 돌면서 청소부터 합니다. 주차장 청소에 쓰레기통 정리까지 하는데, 재떨이도 그때 비웁니다. 오늘 아침에도 깨끗이 비워 뒀습니다." "그렇게 한 바퀴 돌 때 보니 새벽에 내린 비로 땅이 젖어 있었습니다. 이런 날은 흙이 묻어 들어오기 쉬워서, 아까 불려 들어온 뒤에 건물 안을 한 번 둘러봤습니다. 바닥은 다 깨끗했습니다."
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 우대준에게 들은 이야기다.</div>
+  <div class="script-direction">경비원 길성중에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
   <div class="clue-speech">
     <p>아침에 출근하면 건물 밖을 한 바퀴 돌면서 청소부터 합니다. 주차장 청소에 쓰레기통 정리까지 하는데, 재떨이도 그때 비웁니다. 오늘 아침에도 깨끗이 비워 뒀습니다.</p>
@@ -876,15 +876,15 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(우대준의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 10장(길성중의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
-단서 그룹 : 우대준의 증언
+단서 그룹 : 길성중의 증언
 파일명 : G_경비실
 
 
 [clue_24]
 코드 : G6
-이름 : 우대준의 증언#2
+이름 : 길성중의 증언#2
 clueId : 4dfd5224-5a94-50ec-8f8a-942885955f37
 variantId : 91fcd0d4-a223-5726-9778-2225249b3ee4
 이미지 : (추후 업로드 예정)
@@ -907,7 +907,7 @@ groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
 "하도훈 주임은 5시 50분쯤 퇴근하는 걸 봤습니다. 다시 들어오는 건 못 봤어요." "6시 20분부터 50분까지는 경비실에서 저녁을 먹느라 입구를 제대로 못 봤습니다."
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 우대준에게 들은 이야기다.</div>
+  <div class="script-direction">경비원 길성중에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
   <div class="clue-speech">
     <p>하도훈 주임은 5시 50분쯤 퇴근하는 걸 봤습니다. 다시 들어오는 건 못 봤어요.</p>
@@ -916,15 +916,15 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(우대준의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 10장(길성중의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
-단서 그룹 : 우대준의 증언
+단서 그룹 : 길성중의 증언
 파일명 : G_경비실
 
 
 [clue_25]
 코드 : G10
-이름 : 우대준의 증언#3
+이름 : 길성중의 증언#3
 clueId : b2b2517b-94d1-591a-ae65-f63415180bbf
 variantId : c8670693-7a62-5c8a-be99-82e0eae62e76
 이미지 : (추후 업로드 예정)
@@ -942,12 +942,12 @@ groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 전원
-의도 : 꽁초 두 개. 아침에 비어 있었다는 것은 우대준의 증언#1에 있다. 둘을 합쳐야 오늘 흡연구역에서 피운 담배가 두 개뿐이라는 것이 드러난다(2026-12-10). 유정석의 18:36 흡연(정형미와 함께)과 맞추면 그 뒤로 여기서 담배를 피운 사람이 없다는 추리가 된다. 박혜수와 정형미의 '담배' 말과 어긋나는지는 이 짝으로만 드러난다(2026-11-17 사용자 지정, 점검표 문장 삭제, 밸런스 조정). 1층에는 서쪽 창이 없어 창 너머로 보는 관찰 단서(옛 코드 D2)를 경비원 증언으로 바꿨다. 우대준은 부지 입구 경비실에서 정문으로 불려 오는 길에 서쪽 흡연구역을 지난다(2026-11-18 사용자 지정).
+의도 : 꽁초 두 개. 아침에 비어 있었다는 것은 길성중의 증언#1에 있다. 둘을 합쳐야 오늘 흡연구역에서 피운 담배가 두 개뿐이라는 것이 드러난다(2026-12-10). 유정석의 18:36 흡연(정형미와 함께)과 맞추면 그 뒤로 여기서 담배를 피운 사람이 없다는 추리가 된다. 박혜수와 정형미의 '담배' 말과 어긋나는지는 이 짝으로만 드러난다(2026-11-17 사용자 지정, 점검표 문장 삭제, 밸런스 조정). 1층에는 서쪽 창이 없어 창 너머로 보는 관찰 단서(옛 코드 D2)를 경비원 증언으로 바꿨다. 길성중은 부지 입구 경비실에서 정문으로 불려 오는 길에 서쪽 흡연구역을 지난다(2026-11-18 사용자 지정).
 내용 :
 "아까 불려 들어오면서 서쪽 흡연구역을 지나왔습니다. 재떨이에 꽁초가 두 개 있었습니다."
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 우대준에게 들은 이야기다.</div>
+  <div class="script-direction">경비원 길성중에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
   <div class="clue-speech">
     <p>아까 불려 들어오면서 서쪽 흡연구역을 지나왔습니다. 재떨이에 꽁초가 두 개 있었습니다.</p>
@@ -955,9 +955,9 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(우대준의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 10장(길성중의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
-단서 그룹 : 우대준의 증언
+단서 그룹 : 길성중의 증언
 파일명 : G_경비실
 
 
@@ -968,7 +968,7 @@ HTML :
 
 [clue_26]
 코드 : G7
-이름 : 우대준의 증언#4
+이름 : 길성중의 증언#4
 clueId : 917a0f56-7290-5a87-bdf5-f5069c603e1e
 variantId : 33e1a912-f0f7-5b43-85bf-29a5c3332c26
 이미지 : (추후 업로드 예정)
@@ -991,7 +991,7 @@ groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
 "재작년 겨울쯤부터 퇴근 시간이 지나도 2층에 불이 켜져 있는 날이 가끔 있었습니다. 그 전에는 없던 일이라 야근이 늘었나 보다 했죠."
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 우대준에게 들은 이야기다.</div>
+  <div class="script-direction">경비원 길성중에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
   <div class="clue-speech">
     <p>재작년 겨울쯤부터 퇴근 시간이 지나도 2층에 불이 켜져 있는 날이 가끔 있었습니다. 그 전에는 없던 일이라 야근이 늘었나 보다 했죠.</p>
@@ -999,15 +999,15 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(우대준의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 10장(길성중의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
-단서 그룹 : 우대준의 증언
+단서 그룹 : 길성중의 증언
 파일명 : G_경비실
 
 
 [clue_27]
 코드 : G9
-이름 : 우대준의 증언#5
+이름 : 길성중의 증언#5
 clueId : 07398dd2-5cd4-5e84-a2a4-b2bdb5359c27
 variantId : f0616201-5549-55bb-bc36-95ca6c6920d4
 이미지 : (추후 업로드 예정)
@@ -1030,7 +1030,7 @@ groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
 "2년 전 2월에 사료관리팀이 다 워크숍을 가서 건물이 빈 날이 있었습니다. 그날 본사에서 나이 지긋한 분이 혼자 오셔서 열쇠를 받아 2층에 한참 계시다 가셨어요." "3월 초에는 여 팀장님이 밤에 손님 차를 타고 나가셨는데, 그 뒤로 못 뵈었습니다."
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 우대준에게 들은 이야기다.</div>
+  <div class="script-direction">경비원 길성중에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
   <div class="clue-speech">
     <p>2년 전 2월에 사료관리팀이 다 워크숍을 가서 건물이 빈 날이 있었습니다. 그날 본사에서 나이 지긋한 분이 혼자 오셔서 열쇠를 받아 2층에 한참 계시다 가셨어요.</p>
@@ -1039,15 +1039,15 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(우대준의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 10장(길성중의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
-단서 그룹 : 우대준의 증언
+단서 그룹 : 길성중의 증언
 파일명 : G_경비실
 
 
 [clue_28]
 코드 : G2
-이름 : 우대준의 증언#6
+이름 : 길성중의 증언#6
 clueId : 62bf42b1-aa8f-51ef-b926-99b883bab747
 variantId : b99320c0-cf41-5f42-93e6-110879e7b601
 이미지 : (추후 업로드 예정)
@@ -1070,7 +1070,7 @@ groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
 "정형미 차장님이 오늘 차에서 내리자마자 주차장 구석에서 담배를 꺼내 무시더라고요. 흡연구역은 서쪽이라고 알려 드렸습니다."
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 우대준에게 들은 이야기다.</div>
+  <div class="script-direction">경비원 길성중에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
   <div class="clue-speech">
     <p>정형미 차장님이 오늘 차에서 내리자마자 주차장 구석에서 담배를 꺼내 무시더라고요. 흡연구역은 서쪽이라고 알려 드렸습니다.</p>
@@ -1078,15 +1078,15 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(우대준의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 10장(길성중의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
-단서 그룹 : 우대준의 증언
+단서 그룹 : 길성중의 증언
 파일명 : G_경비실
 
 
 [clue_29]
 코드 : G3
-이름 : 우대준의 증언#7
+이름 : 길성중의 증언#7
 clueId : a93d724e-06b4-507f-a7c6-c9f4458e19d0
 variantId : c240f560-ccfb-5bfa-88bf-125dd06743f9
 이미지 : (추후 업로드 예정)
@@ -1109,7 +1109,7 @@ groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
 "하도훈 주임이 탕비실 창가에서 담배를 피우다가 꽁초를 바로 아래 화단에 버리는 걸 몇 번 봤습니다. 유정석 팀장님께 말씀드린 적도 있습니다."
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 우대준에게 들은 이야기다.</div>
+  <div class="script-direction">경비원 길성중에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
   <div class="clue-speech">
     <p>하도훈 주임이 탕비실 창가에서 담배를 피우다가 꽁초를 바로 아래 화단에 버리는 걸 몇 번 봤습니다. 유정석 팀장님께 말씀드린 적도 있습니다.</p>
@@ -1117,15 +1117,15 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(우대준의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 10장(길성중의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
-단서 그룹 : 우대준의 증언
+단서 그룹 : 길성중의 증언
 파일명 : G_경비실
 
 
 [clue_30]
 코드 : G4
-이름 : 우대준의 증언#8
+이름 : 길성중의 증언#8
 clueId : 442c7069-2fa7-5457-b1c2-151164b7acfc
 variantId : c1b7618e-035a-51e6-8b14-0915ce6a85c4
 이미지 : (추후 업로드 예정)
@@ -1143,12 +1143,12 @@ groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 노형철
-의도 : 언쟁의 내용은 모른다. A9와 맞물려 노형철의 동기로 읽힌다. 실제로는 하도훈이 따진 일이다. 2026-12-14 동기가 약해 보이지 않게 하도훈이 멱살을 잡고 우대준이 말렸다는 내용을 더했다(사용자 지정).
+의도 : 언쟁의 내용은 모른다. A9와 맞물려 노형철의 동기로 읽힌다. 실제로는 하도훈이 따진 일이다. 2026-12-14 동기가 약해 보이지 않게 하도훈이 멱살을 잡고 길성중이 말렸다는 내용을 더했다(사용자 지정).
 내용 :
 "이번 주에 하도훈 주임이 경비실 앞에서 노형철 대리님한테 언성을 높이더라고요. 노형철 대리님이 뭐라고 한마디 하니까 하도훈 주임이 달려들어서 멱살을 잡았습니다. 제가 나가서 뜯어말렸습니다. 무슨 얘기였는지는 못 들었습니다."
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 우대준에게 들은 이야기다.</div>
+  <div class="script-direction">경비원 길성중에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
   <div class="clue-speech">
     <p>이번 주에 하도훈 주임이 경비실 앞에서 노형철 대리님한테 언성을 높이더라고요. 노형철 대리님이 뭐라고 한마디 하니까 하도훈 주임이 달려들어서 멱살을 잡았습니다. 제가 나가서 뜯어말렸습니다. 무슨 얘기였는지는 못 들었습니다.</p>
@@ -1156,15 +1156,15 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(우대준의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 10장(길성중의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
-단서 그룹 : 우대준의 증언
+단서 그룹 : 길성중의 증언
 파일명 : G_경비실
 
 
 [clue_31]
 코드 : G5
-이름 : 우대준의 증언#9
+이름 : 길성중의 증언#9
 clueId : 5631cf5a-90ac-5c66-8b22-d830a51de738
 variantId : 25a72106-4c8c-5ecf-810a-a9b6cc4b4874
 이미지 : (추후 업로드 예정)
@@ -1187,7 +1187,7 @@ groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
 "어제 하도훈 주임이 정준희 씨를 경비실 앞까지 따라 나와서 뭔가를 내밀더라고요. 정준희 씨는 얼굴이 굳어서 받지도 않고 서둘러 지나갔습니다."
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 우대준에게 들은 이야기다.</div>
+  <div class="script-direction">경비원 길성중에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
   <div class="clue-speech">
     <p>어제 하도훈 주임이 정준희 씨를 경비실 앞까지 따라 나와서 뭔가를 내밀더라고요. 정준희 씨는 얼굴이 굳어서 받지도 않고 서둘러 지나갔습니다.</p>
@@ -1195,15 +1195,15 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(우대준의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 10장(길성중의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
-단서 그룹 : 우대준의 증언
+단서 그룹 : 길성중의 증언
 파일명 : G_경비실
 
 
 [clue_32]
 코드 : A15
-이름 : 우대준의 증언#10
+이름 : 길성중의 증언#10
 clueId : af324072-c704-5856-b1c7-e591be0ed0f3
 variantId : 7eea5ff1-e65e-5ef8-a96b-cc40e245e54b
 이미지 : (추후 업로드 예정)
@@ -1221,12 +1221,12 @@ groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 정형미
-의도 : 다른 역할처럼 정형미에게도 겉보기 동기를 준다(사용자 지정). W2와 맞물린다. 실제로 정형미는 그를 신경 쓰지 않았다. 2026-12-11 하도훈의 수첩 메모(옛 하도훈에 대하여#5)를 경비원 증언으로 옮겼다(사용자 지정: 퇴근 직전에 수첩에 적는 것이 어색함). 우대준이 정형미를 회의실로 안내하다 1층 복도에서 직접 봤다(2026-12-14 사용자 지정). 하도훈이 서류를 봤는지는 우대준의 추측으로만 남긴다. 코드 A15와 DB 레코드는 그대로 쓴다.
+의도 : 다른 역할처럼 정형미에게도 겉보기 동기를 준다(사용자 지정). W2와 맞물린다. 실제로 정형미는 그를 신경 쓰지 않았다. 2026-12-11 하도훈의 수첩 메모(옛 하도훈에 대하여#5)를 경비원 증언으로 옮겼다(사용자 지정: 퇴근 직전에 수첩에 적는 것이 어색함). 길성중이 정형미를 회의실로 안내하다 1층 복도에서 직접 봤다(2026-12-14 사용자 지정). 하도훈이 서류를 봤는지는 길성중의 추측으로만 남긴다. 코드 A15와 DB 레코드는 그대로 쓴다.
 내용 :
 "정형미 차장님을 회의실로 안내해 드리느라 같이 들어갔는데, 하도훈 주임이 휴대폰을 보면서 계단을 내려오다가 차장님하고 부딪혔습니다. 차장님 가방에서 서류가 쏟아졌어요." "하도훈 주임이 서류를 주워 드렸는데, 맨 위 종이에 '고충 상담 기록'이라고 적혀 있더라고요. 주우면서 하도훈 주임도 보지 않았을까요?"
 HTML :
 <div class="story-content">
-  <div class="script-direction">경비원 우대준에게 들은 이야기다.</div>
+  <div class="script-direction">경비원 길성중에게 들은 이야기다.</div>
   <div class="divider-gold"></div>
   <div class="clue-speech">
     <p>정형미 차장님을 회의실로 안내해 드리느라 같이 들어갔는데, 하도훈 주임이 휴대폰을 보면서 계단을 내려오다가 차장님하고 부딪혔습니다. 차장님 가방에서 서류가 쏟아졌어요.</p>
@@ -1235,9 +1235,9 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(우대준의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 10장(길성중의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
-단서 그룹 : 우대준의 증언
+단서 그룹 : 길성중의 증언
 파일명 : G_경비실
 
 [clue_33]

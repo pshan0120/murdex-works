@@ -1474,12 +1474,12 @@
     line-height: 1.6;
 }
 
-/* 경비원 우대준 */
-.story-content .character-woodaejun {
+/* 경비원 길성중 */
+.story-content .character-gilseongjung {
     color: #7f9a8a !important;
     font-weight: 700;
 }
-.story-content .speaker-woodaejun .speaker-label {
+.story-content .speaker-gilseongjung .speaker-label {
     color: #7f9a8a;
     border-bottom: 2px solid #7f9a8a;
     background: rgba(127, 154, 138, 0.08);
