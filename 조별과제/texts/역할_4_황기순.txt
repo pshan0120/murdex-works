@@ -52,10 +52,15 @@ RoleID : 829bb351-5616-4443-b589-6802bcfc353e
       <iframe width="100%" height="250" src="https://www.youtube.com/embed/b93M_P66zw4?si=kQe220oXicst9SoF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
 
-    <div class="role-notice innocent">
-      <div class="role-label">[ 본인 확인 ]</div>
-      <div class="role-text">당신은 <span class="is-innocent">범인이 아닙니다</span>.</div>
-    </div>
+    <details class="role-reveal">
+      <summary>
+        <span class="role-reveal-label">[ 본인 확인 ]</span>
+        <span class="role-reveal-hint"><span class="when-closed">눌러서 확인하세요</span><span class="when-open">접기</span></span>
+      </summary>
+      <div class="role-notice innocent">
+        <div class="role-text">당신은 <span class="is-innocent">범인이 아닙니다</span>.</div>
+      </div>
+    </details>
 
     <p>당신도 처음부터 혼자였던 것은 아니었습니다. 2018년, 갓 입학한 새내기였던 당신은 서투르게나마 동기들과 어울려보려 애썼습니다. 그해 봄 엠티에서 마음에 둔 동기에게 조심스레 다가가 연락처를 물었을 뿐인데, 며칠 뒤 학과 단톡방에는 "뒤를 캐고 다니는 이상한 애가 있다"는 익명 글이 올라왔습니다. 누가 왜 그런 글을 썼는지는 끝내 밝혀지지 않았습니다. 소문은 순식간에 학과 전체로 번졌고, 그날 이후 사람들은 당신과 눈을 마주치는 것조차 꺼렸습니다. 억울함을 호소해도 아무도 귀 기울이지 않았습니다. 하지도 않은 일로 낙인찍힌 그 봄부터, 당신은 소문이라는 것이 사실인지와 상관없이 한 사람을 통째로 무너뜨릴 수 있다는 것을 몸으로 배웠습니다. 그리고 언젠가부터, 당하기만 하던 그 힘을 자신도 한 번쯤 쥐어보고 싶다는 뒤틀린 갈증이 마음 한구석에 눌러앉았습니다.</p>
     <p>2019년 봄, 이과대학 OT에서 <span class="emphasis">정보통계학과</span> 신입생인 <span class="mystery">전지혜</span>를 처음 본 순간 당신은 좋아한다는 감정을 느꼈습니다. 하지만 말 한마디 건네지 못한 채 멀리서 바라보는 쪽을 택했습니다. 그해 여름, <span class="mystery">전지혜</span>가 누군가와 연애를 하고 있다는 사실을 알게 된 뒤, 당신은 자신의 나약함을 원망하며 도망치듯 입대를 선택했습니다.</p>

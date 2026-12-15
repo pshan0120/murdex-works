@@ -196,6 +196,104 @@
     }
 }
 
+/* --- 본인 확인을 접어 두었다가 눌러서 확인 (2026-12-15) ---
+   접힌 상자는 범인/무고 모두 똑같은 모양이고, 색은 펼친 뒤 안쪽 .role-notice에서만 나온다. */
+.story-content details.role-reveal {
+    margin: 1.5rem 0 2rem 0;
+}
+
+.story-content details.role-reveal > summary {
+    display: block;
+    list-style: none;
+    cursor: pointer;
+    text-align: center;
+    padding: 0.9em 1.1em;
+    border: 1px dashed rgba(245, 245, 245, 0.35);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.04);
+    color: #f5f5f5;
+    transition: background 0.2s ease;
+}
+
+.story-content details.role-reveal > summary::-webkit-details-marker {
+    display: none;
+}
+
+.story-content details.role-reveal > summary::marker {
+    content: "";
+}
+
+.story-content details.role-reveal > summary:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.story-content details.role-reveal .role-reveal-label {
+    display: block;
+    font-family: "Nanum Myeongjo", serif;
+    font-size: 0.85em;
+    color: #d0d0d0;
+    margin-bottom: 0.3em;
+}
+
+.story-content details.role-reveal .role-reveal-hint {
+    display: block;
+    font-size: 1.1em;
+    font-weight: 700;
+}
+
+.story-content details.role-reveal .role-reveal-hint .when-open {
+    display: none;
+}
+
+/* 펼친 뒤: '[ 본인 확인 ]'과 '접기'를 색 있는 결과 상자 안쪽 윗줄로 넣는다 */
+.story-content details.role-reveal[open] {
+    position: relative;
+}
+
+.story-content details.role-reveal[open] > summary {
+    position: absolute;
+    top: 0.6em;
+    left: 1.1em;
+    right: 1.1em;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    border: none;
+    background: transparent;
+    animation: fadeSlideDown 0.3s ease-out;
+}
+
+.story-content details.role-reveal[open] > summary:hover {
+    background: transparent;
+}
+
+.story-content details.role-reveal[open] .role-reveal-label,
+.story-content details.role-reveal[open] .role-reveal-hint {
+    display: inline;
+    font-size: 0.8em;
+    margin: 0;
+}
+
+.story-content details.role-reveal[open] .role-reveal-hint .when-closed {
+    display: none;
+}
+
+.story-content details.role-reveal[open] .role-reveal-hint .when-open {
+    display: inline;
+    opacity: 0.6;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.story-content details.role-reveal > .role-notice {
+    margin: 0;
+    padding-top: 2.2em;
+    animation: fadeSlideDown 0.3s ease-out;
+}
+
 /* --- 역할 고지 안내 박스 (비밀 정보용) --- */
 .story-content .role-notice {
     background: rgba(255, 107, 107, 0.1);

@@ -52,10 +52,15 @@ RoleID : c9189b82-8c13-4801-8ded-27b6677dab21
       <iframe width="100%" height="250" src="https://www.youtube.com/embed/QKRTEpvIjWo?si=z8dkttxLETJCd1dK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
 
-    <div class="role-notice">
-      <div class="role-label">[ 본인 확인 ]</div>
-      <div class="role-text">당신은 <span class="is-culprit">범인</span>입니다.</div>
-    </div>
+    <details class="role-reveal">
+      <summary>
+        <span class="role-reveal-label">[ 본인 확인 ]</span>
+        <span class="role-reveal-hint"><span class="when-closed">눌러서 확인하세요</span><span class="when-open">접기</span></span>
+      </summary>
+      <div class="role-notice">
+        <div class="role-text">당신은 <span class="is-culprit">범인</span>입니다.</div>
+      </div>
+    </details>
 
     <p>당신은 늘 <span class="emphasis">잘난 사람</span>으로 불려왔습니다. <span class="emphasis">정보통계학과 19학번</span>, 키 크고 단정한 외모, 운동으로 다져진 몸, 안정적인 성적. 누가 보더라도 모범적인 대학 생활의 표본이었습니다. 당신 역시 그렇게 살아왔다고 믿었습니다.</p>
     <p>입학 첫 해였던 2019년 봄, 당신은 신입생 OT에서 <span class="mystery">전지혜</span>를 만났습니다. 누가 봐도 청순하고 매력적인 인상, 말수가 적고 웃음이 잦지 않은 성격. 처음부터 다가가기 쉬운 사람은 아니었지만, 몇 번 대화를 나눈 뒤에는 이상하게도 계속 생각이 났습니다. 두 사람은 조심스럽게 가까워졌고, 결국 연인이 되었습니다.</p>
