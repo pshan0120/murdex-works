@@ -607,13 +607,13 @@ groupId : abe3c9d5-a336-4634-a06c-58bc3eba0008
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 하도훈
-의도 : 채찍 소리, L2와 맞물리는 레드 헤링. 오늘 생긴 상처가 아니라는 것은 '배어 나온 피가 없다'는 관찰로만 준다. 장면 묘사와 관계 언급은 금지.
+의도 : 채찍 소리, L2와 맞물리는 레드 헤링. 오늘 생긴 상처가 아니라는 것은 '피가 맺힌 자국은 없다'는 관찰로만 준다. 장면 묘사와 관계 언급은 금지.
 내용 :
-하도훈의 등과 손목에 가늘고 긴 자국이 여러 줄 있다.  셔츠에 배어 나온 피는 없다.
+하도훈의 셔츠 소매와 뒷자락을 걷어 보면, 손목과 등의 맨살에 가늘고 긴 자국이 여러 줄 있다. 피가 맺힌 자국은 없다.
 HTML :
 <div class="story-content">
-  <p>하도훈의 등과 손목에 가늘고 긴 자국이 여러 줄 있다. </p>
-  <p>셔츠에 배어 나온 피는 없다.</p>
+  <p>하도훈의 셔츠 소매와 뒷자락을 걷어 보면, 손목과 등의 맨살에 가늘고 긴 자국이 여러 줄 있다.</p>
+  <p>피가 맺힌 자국은 없다.</p>
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of a young man's limp hand and wrist resting on beige floor tiles, the cuff of a dark shirt sleeve pushed up a little. Across the wrist run several thin, long, faded pale lines, old healed marks. No fresh wounds, no blood. Only the hand, wrist and sleeve are in frame. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No faces; no other part of anyone is visible beyond what is described. No text, no letters, no words, no readable numbers.
 레퍼런스: illustrations/02_장면1_탕비실, L1_회의실
@@ -2163,48 +2163,9 @@ HTML :
 파일명 : M8_접이식_사다리
 
 
-[clue_55]
-코드 : M9
-이름 : 1.5층#2
-clueId : c1a56160-93fb-59f9-9696-fb45688ee3e7
-variantId : fb1409cf-5006-55f7-b708-931397053729
-이미지 : (추후 업로드 예정)
-groupId : 6948dc3a-944d-5749-aae1-a2576704ec0a
-유형 : 물증
-단계 : [조사 4단계]
-소모AP : 0
-정렬순서 : 120
-중요도 : 높음
-핵심 단서 여부 : Y
-교환 가능 여부 : N
-획득 가능 여부 : N
-획득 조건 존재 여부 : N
-획득 조건 내용 : 없음
-시작 표시 상태 : 앞면
-단계 시작시 자동 획득 : N
-관련 : 박혜수, 노형철, 정준희, 유정석
-의도 : 편지 다섯 통이 있다는 것만 보여 준다. 겉봉의 이름으로 여문혁과 박혜수가 사사로운 사이였다는 것, 다른 사람들과의 관계를 짐작하게 한다. 내용은 엔딩 Z1에서 읽는다. 공개 단서라 AP가 들지 않는다.
-내용 :
-책상 서랍에 봉투 다섯 개가 들어 있다. 모두 봉해져 있고, 겉봉에 받는 사람만 적혀 있다. "혜수에게", "형철에게", "태호에게", "희철에게", "두환 형님께".
-HTML :
-<div class="story-content">
-  <div class="script-direction">책상 서랍에 봉투 다섯 개가 들어 있다. 모두 봉해져 있고, 겉봉에 받는 사람만 적혀 있다.</div>
-  <div class="divider-gold"></div>
-  <div class="clue-hand hand-old">
-    <p>혜수에게 · 형철에게 · 태호에게 · 희철에게 · 두환 형님께</p>
-  </div>
-</div>
-이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of an opened desk drawer in a hidden low-ceilinged storage room. Inside lie five old sealed letter envelopes in a neat stack, each with a short handwritten name on the front. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
-레퍼런스: L8_1.5층, L1_회의실
-이미지 주의: 받는 사람 이름은 읽히지 않게.
-
-단서 그룹 : 1.5층
-파일명 : M9_봉투_다섯_통
-
-
 [clue_56]
 코드 : M6
-이름 : 1.5층#3
+이름 : 1.5층#2
 clueId : 98f53056-8891-5ab0-8e65-8cefb5c117cb
 variantId : 8bea3f75-6c65-51f0-8b9d-2cc008b6fc06
 이미지 : (추후 업로드 예정)
@@ -2251,7 +2212,7 @@ HTML :
 
 [clue_57]
 코드 : N2
-이름 : 1.5층#4
+이름 : 1.5층#3
 clueId : f37a7d6b-da7e-5c4a-84a4-298ce55d6fc7
 variantId : 4b2fb5ea-ca6c-548e-91c8-6548da409bdb
 이미지 : (추후 업로드 예정)
@@ -2296,7 +2257,7 @@ HTML :
 
 [clue_58]
 코드 : N3
-이름 : 1.5층#5
+이름 : 1.5층#4
 clueId : b3393be6-0c47-5fcd-bd13-8cef36ae13ea
 variantId : badc3000-4431-5687-9ede-a04f7fa820a2
 이미지 : (추후 업로드 예정)
@@ -2340,7 +2301,7 @@ HTML :
 
 [clue_59]
 코드 : N4
-이름 : 1.5층#6
+이름 : 1.5층#5
 clueId : 696c48ac-2bb6-5939-ac76-821c3bc6a5fe
 variantId : 0b93197b-8322-5027-b737-75a0b3f2b38c
 이미지 : (추후 업로드 예정)
@@ -2390,7 +2351,7 @@ HTML :
 
 [clue_60]
 코드 : M3
-이름 : 1.5층#7
+이름 : 1.5층#6
 clueId : fc2e4195-5653-581a-8ed3-f9f5033a685e
 variantId : 38fc6980-159b-5808-82d8-01928c040f4c
 이미지 : (추후 업로드 예정)
@@ -2436,7 +2397,7 @@ HTML :
 
 [clue_61]
 코드 : N6
-이름 : 1.5층#8
+이름 : 1.5층#7
 clueId : dfb36af3-526f-545b-b8a5-5e339626aa50
 variantId : 7c6b9526-f0e8-5ec4-b22e-7341013688cf
 이미지 : (추후 업로드 예정)
@@ -2483,7 +2444,7 @@ HTML :
 
 [clue_62]
 코드 : M1
-이름 : 1.5층#9
+이름 : 1.5층#8
 clueId : 9d4800a3-d909-5f6c-9401-c730d61bd259
 variantId : c180678d-6b72-5af7-846d-2b77d6d35d20
 이미지 : (추후 업로드 예정)
@@ -2501,20 +2462,17 @@ groupId : 6948dc3a-944d-5749-aae1-a2576704ec0a
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 유희철
-의도 : 소방수라는 말이 나오는 유일한 단서. "그 돈이 어디로 나가는지 캐는 사람이 다음 차례다"는 W1(박혜수가 점검비를 캠)과 맞추면 그날 밤 노린 사람이 박혜수였다는 것을 두 장으로 세운다(2026-12-03 사용자 승인). 여문혁에게는 자기를 두고 한 말이기도 하다. 회사 서류의 이름과 잇는 것은 플레이어의 몫이다. 곁에 둔 사람의 이름은 쓰지 않는다. 마지막 줄의 "희철이 아들"과 나란히 두어, 곁에 둔 사람이 정형미(R29 장학생, W2 "은사님", 지금 조직문화팀장)인지 유정석(W3, A7, R7)인지 갈리게 한다. 둘이 같은 사람이라는 결론은 쓰지 않는다(2026-11-17 사용자 지정, 밸런스 조정). 정형미가 유희철 밑에서 일했다는 것은 게시판 R14·R16(R12·R13 소속)으로 찾을 수 있게 남겨 둔다. 유정석 역할지에는 그 관계를 쓰지 않는다.
+의도 : 소방수라는 말이 나오는 유일한 단서. "그 돈이 어디로 나가는지 캐는 사람이 다음 차례다"는 W1(박혜수가 점검비를 캠)과 맞추면 그날 밤 노린 사람이 박혜수였다는 것을 두 장으로 세운다(2026-12-03 사용자 승인). 여문혁에게는 자기를 두고 한 말이기도 하다. 회사 서류의 이름과 잇는 것은 플레이어의 몫이다. 메모만으로는 유희철과 소방수가 이어지지 않는다. M3, N6과 맞춰야 드러난다. 곁에 둔 사람과 희철이 아들 이야기는 뺐다(2026-12-16 사용자 지정, 은사님 암호를 푼 뒤에 읽으면 정형미에게 의심이 몰림).
 내용 :
-"희철이 쪽 사람들은 그 일을 소방수라고 부른다. 불이 나기 전에 끈다는 말이다." "걸림돌이 되는 사람이 사라지고 나면 회사에서 돈이 나간다. 그 일의 값이다." "그러니 그 돈이 어디로 나가는지 캐는 사람이 다음 차례다. 지금 내가 그 돈을 캐고 있다." "희철이는 몇 년 전부터 곁에 한 사람을 두고 그 일을 가르친다고 한다. 누구인지는 아직 모른다." "그러고 보니 희철이 아들도 재작년에 회사에 들어왔다."
+"회사에는 소방수라고 부르는 일이 있다. 불이 나기 전에 끈다는 말이다." "걸림돌이 되는 사람이 사라지고 나면 회사에서 돈이 나간다. 그 일의 대가다." "그러니 그 돈이 어디로 나가는지 캐는 사람이 다음 차례다. 지금 내가 그 돈을 캐고 있다."
 HTML :
 <div class="story-content">
   <div class="script-direction">메모가 적힌 종이 한 장이다.</div>
   <div class="divider-gold"></div>
   <div class="clue-hand hand-old">
-    <p>희철이 쪽 사람들은 그 일을 소방수라고 부른다. 불이 나기 전에 끈다는 말이다.</p>
-    <p>걸림돌이 되는 사람이 사라지고 나면 회사에서 돈이 나간다. 그 일의 값이다.</p>
+    <p>회사에는 소방수라고 부르는 일이 있다. 불이 나기 전에 끈다는 말이다.</p>
+    <p>걸림돌이 되는 사람이 사라지고 나면 회사에서 돈이 나간다. 그 일의 대가다.</p>
     <p>그러니 그 돈이 어디로 나가는지 캐는 사람이 다음 차례다. 지금 내가 그 돈을 캐고 있다.</p>
-    <p>&nbsp;</p>
-    <p>희철이는 몇 년 전부터 곁에 한 사람을 두고 그 일을 가르친다고 한다. 누구인지는 아직 모른다.</p>
-    <p>그러고 보니 희철이 아들도 재작년에 회사에 들어왔다.</p>
   </div>
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Several sheets of old notepaper, densely covered in cramped handwriting without spacing, lying scattered on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
@@ -2526,7 +2484,7 @@ HTML :
 
 [clue_63]
 코드 : N7
-이름 : 1.5층#10
+이름 : 1.5층#9
 clueId : 681146ba-ff11-503d-be13-f975f68755dd
 variantId : 4660a9fb-611f-5062-b790-bb57e04f5f50
 이미지 : (추후 업로드 예정)
@@ -2569,7 +2527,7 @@ HTML :
 
 [clue_64]
 코드 : N8
-이름 : 1.5층#11
+이름 : 1.5층#10
 clueId : 126cd444-8442-5ff9-a9b6-8c8630c37c94
 variantId : 0f65e374-a0aa-546f-90a2-a8ab19ef9733
 이미지 : (추후 업로드 예정)
@@ -2611,7 +2569,7 @@ HTML :
 
 [clue_65]
 코드 : N10
-이름 : 1.5층#12
+이름 : 1.5층#11
 clueId : cc03573f-b355-5b7a-86ab-c226bd93a52f
 variantId : 330a3298-2c51-5c54-98e6-1202e11508da
 이미지 : (추후 업로드 예정)
