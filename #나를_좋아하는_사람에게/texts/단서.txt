@@ -645,7 +645,7 @@ groupId : abe3c9d5-a336-4634-a06c-58bc3eba0008
 관련 : 하도훈
 의도 : 퇴근한 사람이 돌아왔다는 것과 시각. 17:50 퇴근 인사, G6와 맞물린다. 이 ID는 게시판 R25, F171 댓글과 맞춰 보게 한다(유정석의 겉보기 동기). 그 글을 썼다는 말은 쓰지 않는다.
 내용 :
-하도훈의 PC 화면이다. 오늘의 접속 기록이 남아 있다. 로그인 18:37. 마지막 입력 20:03. 사내 포털의 익명 라운지에 익명7315로 로그인되어 있다. 사내 메신저에 정준희와의 대화창이 열려 있다. 입력창에 보내지 않은 글이 남아 있다. "2008년 인사 자료는 왜 찾아요? 팀장님은 아세요?"
+하도훈의 PC 화면이다. 오늘의 접속 기록이 남아 있다. 로그인 18:37. 마지막 입력 20:03. 사내 포털의 익명 라운지에 익명7315로 로그인되어 있다. 메신저에 정준희와의 대화창이 열려 있다. 입력창에 보내지 않은 글이 남아 있다. "2008년 인사 자료는 왜 찾아요? 팀장님은 아세요?"
 HTML :
 <div class="story-content">
   <div class="script-direction">하도훈의 PC 화면이다.</div>
@@ -655,7 +655,7 @@ HTML :
     <p>로그인 18:37 · 마지막 입력 20:03</p>
   </div>
   <p>사내 포털의 익명 라운지에 익명7315로 로그인되어 있다.</p>
-  <p>사내 메신저에 정준희와의 대화창이 열려 있다. 입력창에 보내지 않은 글이 남아 있다.</p>
+  <p>메신저에 정준희와의 대화창이 열려 있다. 입력창에 보내지 않은 글이 남아 있다.</p>
   <div class="clue-screen">
     <div class="screen-head">입력창 · 보내지 않음</div>
     <p>2008년 인사 자료는 왜 찾아요? 팀장님은 아세요?</p>
@@ -739,15 +739,16 @@ groupId : abe3c9d5-a336-4634-a06c-58bc3eba0008
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 유정석
-의도 : 유정석의 동기를 심는다. 풀어 주는 내용은 넣지 않는다(사용자 지정).
+의도 : 유정석의 동기를 심는다. 풀어 주는 내용은 넣지 않는다(사용자 지정). 2026-12-17 사용자 지정: 하도훈은 정준희 말고는 누구도 캐고 다니지 않는다. 인사 발령 출력본을 빼고 R25와 같은 말투의 뒷담화 메모로 바꿨다. "다음 글"이 라운지 글이라는 것은 A3, R25와 맞춰야 드러난다.
 내용 :
-하도훈의 업무 수첩 한 쪽에 메모가 적혀 있고 인사 발령 출력본이 끼워져 있다. "여 팀장님 안 나오시고 두 달 만에 새 팀장. 본사 대리가 바로 팀장. 누가 밀어줬나?"
+하도훈의 업무 수첩 한 쪽에 메모가 적혀 있다. "팀장 어록. "이건 오너십 문제죠." "일단 싱크부터 맞추고 가죠." 오늘 회의 한 번에 영어만 열한 번." "본사 대리가 여 팀장님 자리에 두 달 만에 팀장으로 앉았다. 누가 밀어줬는지 아무도 말을 안 한다. 다음 글은 이걸로."
 HTML :
 <div class="story-content">
-  <div class="script-direction">하도훈의 업무 수첩 한 쪽에 적힌 메모다. 인사 발령 출력본이 끼워져 있다.</div>
+  <div class="script-direction">하도훈의 업무 수첩 한 쪽에 적힌 메모다.</div>
   <div class="divider-gold"></div>
   <div class="clue-hand hand-pen">
-    <p>여 팀장님 안 나오시고 두 달 만에 새 팀장. 본사 대리가 바로 팀장. 누가 밀어줬나?</p>
+    <p>팀장 어록. "이건 오너십 문제죠." "일단 싱크부터 맞추고 가죠." 오늘 회의 한 번에 영어만 열한 번.</p>
+    <p>본사 대리가 여 팀장님 자리에 두 달 만에 팀장으로 앉았다. 누가 밀어줬는지 아무도 말을 안 한다. 다음 글은 이걸로.</p>
   </div>
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small worn brown leather work notebook lying open on an office desk at night. One page is covered with short handwritten notes in blue pen, and a folded printed office document is tucked between the pages, sticking out at the top edge. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
@@ -755,7 +756,7 @@ HTML :
 이미지 주의: 수첩 세 장(A7, A8, A9)은 같은 수첩이다. 장마다 구도를 달리한다. 이 장은 끼워 둔 출력물이 보이게.
 
 단서 그룹 : 하도훈에 대하여
-파일명 : A7_수첩_인사발령
+파일명 : A7_수첩_팀장_어록
 
 
 [clue_21]
@@ -778,21 +779,22 @@ groupId : abe3c9d5-a336-4634-a06c-58bc3eba0008
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 노형철
-의도 : 노형철의 동기를 심는다. W4, G4와 맞물린다.
+의도 : 노형철의 동기를 심는다. W4, G4와 맞물린다. 2026-12-17 사용자 지정: 서랍을 살핀 이유는 고백글 때문에 정준희가 곤란해진 데 있다(노형철 역할지의 경비실 앞 다툼과 같다). 하도훈은 정준희 말고는 누구도 캐고 다니지 않는다.
 내용 :
-하도훈의 업무 수첩 한 쪽에 메모가 적혀 있다. "형철이 책상 서랍은 왜 늘 잠겨 있나." "단체방 그 글, 어디서 본 것 같다. 여 팀장님 서랍? 형철이한테 한번 물어봐야겠다."
+하도훈의 업무 수첩 한 쪽에 메모가 적혀 있다. "게시판 그 글, 어디서 본 것 같다. 여 팀장님 서랍에서 본 건가?" "그 서랍은 형철이가 정리했다. 형철이 서랍은 그 뒤로 늘 잠겨 있다." "그 글 때문에 준희 씨만 곤란해졌다. 형철이한테 내리라고 해야지."
 HTML :
 <div class="story-content">
   <div class="script-direction">하도훈의 업무 수첩 한 쪽에 적힌 메모다.</div>
   <div class="divider-gold"></div>
   <div class="clue-hand hand-pen">
-    <p>형철이 책상 서랍은 왜 늘 잠겨 있나.</p>
-    <p>단체방 그 글, 어디서 본 것 같다. 여 팀장님 서랍? 형철이한테 한번 물어봐야겠다.</p>
+    <p>게시판 그 글, 어디서 본 것 같다. 여 팀장님 서랍에서 본 건가?</p>
+    <p>그 서랍은 형철이가 정리했다. 형철이 서랍은 그 뒤로 늘 잠겨 있다.</p>
+    <p>그 글 때문에 준희 씨만 곤란해졌다. 형철이한테 내리라고 해야지.</p>
   </div>
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up at a low angle of the same small worn brown leather work notebook lying open on an office desk next to a keyboard, one page showing two short handwritten notes in blue pen with a question mark scribbled at the end. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L4_사료관리팀_사무실, L1_회의실
-이미지 주의: 잠긴 서랍이나 단체방 화면은 그리지 않는다.
+이미지 주의: 잠긴 서랍이나 게시판 화면은 그리지 않는다.
 
 단서 그룹 : 하도훈에 대하여
 파일명 : A9_수첩_한_쪽
@@ -876,7 +878,7 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(길성중의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 11장(길성중의 증언#1~#11)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
 단서 그룹 : 길성중의 증언
 파일명 : G_경비실
@@ -916,7 +918,7 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(길성중의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 11장(길성중의 증언#1~#11)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
 단서 그룹 : 길성중의 증언
 파일명 : G_경비실
@@ -955,7 +957,7 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(길성중의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 11장(길성중의 증언#1~#11)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
 단서 그룹 : 길성중의 증언
 파일명 : G_경비실
@@ -999,7 +1001,7 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(길성중의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 11장(길성중의 증언#1~#11)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
 단서 그룹 : 길성중의 증언
 파일명 : G_경비실
@@ -1039,7 +1041,7 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(길성중의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 11장(길성중의 증언#1~#11)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
 단서 그룹 : 길성중의 증언
 파일명 : G_경비실
@@ -1078,7 +1080,7 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(길성중의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 11장(길성중의 증언#1~#11)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
 단서 그룹 : 길성중의 증언
 파일명 : G_경비실
@@ -1117,7 +1119,7 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(길성중의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 11장(길성중의 증언#1~#11)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
 단서 그룹 : 길성중의 증언
 파일명 : G_경비실
@@ -1156,7 +1158,7 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(길성중의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 11장(길성중의 증언#1~#11)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
 단서 그룹 : 길성중의 증언
 파일명 : G_경비실
@@ -1195,7 +1197,7 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(길성중의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 11장(길성중의 증언#1~#11)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
 단서 그룹 : 길성중의 증언
 파일명 : G_경비실
@@ -1235,10 +1237,50 @@ HTML :
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A small security guardhouse at the entrance gate of a suburban company compound at night, seen from outside. Its window glows with warm light: inside are an empty chair, a guard's cap on the desk, a steel thermos, a small desk lamp and a logbook. A lowered barrier arm and a dark driveway in front. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L3_외관, L1_회의실
-이미지 주의: 증언 10장(길성중의 증언#1~#10)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
+이미지 주의: 증언 11장(길성중의 증언#1~#11)이 이 그림 한 장(경비실)을 같이 쓴다. 증언 속 장면(차, 흡연구역, 화단 등)을 그리면 증언이 말하지 않은 것까지 보이므로 경비실만 그린다. 사람은 넣지 않는다.
 
 단서 그룹 : 길성중의 증언
 파일명 : G_경비실
+
+[clue_66]
+코드 : G11
+이름 : 길성중의 증언#11
+clueId : 8f3f5c5f-9a90-4b63-806a-c02969017861
+variantId : e889b2e9-e44b-488f-8978-fc3fecfcfeb2
+이미지 : (추후 업로드 예정)
+groupId : 8f5bc49f-5593-5033-9828-8e7e26aab887
+유형 : 증언
+단계 : [조사 2단계]
+소모AP : 1
+정렬순서 : 710
+중요도 : 보통
+핵심 단서 여부 : N
+교환 가능 여부 : Y
+획득 가능 여부 : Y
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 여문혁
+의도 : 조사 4단계 USB(M9)의 복선(2026-12-17 사용자 지정). 여문혁이 무언가를 USB에 옮겨 건물 안에 들였다는 것까지만 알려 준다. 무엇이 들었는지는 쓰지 않는다(CD 겉면 글씨는 사용자 지정으로 뺐다). 워크숍은 G9와 같은 일이고, 조사 4단계 탁상 달력(N7)의 2월 26일 "누가 2층 문서고 뒤짐", 2월 27일 "봉투 받음"과 순서가 맞는다. 노형철이 팀장 자리를 정리할 때 USB가 없었으므로 건물 어딘가에 숨겼으리라는 짐작으로 이어진다.
+내용 :
+"사료관리팀이 워크숍을 다녀오고 며칠 뒤 저녁에, 여 팀장님이 경비실 컴퓨터를 잠깐 쓰자고 하셨습니다. 낡은 CD에 든 걸 USB에 옮기시더라고요." "2층 사무실에도 컴퓨터가 있는데 왜 여기서 하시는지 여쭸더니, 회사 것은 꽂기만 해도 기록이 남는다고 하셨어요. 다 옮기시고는 CD를 그 자리에서 부러뜨려 쓰레기통에 버리셨습니다. USB는 주머니에 넣고 건물로 들어가셨고요."
+HTML :
+<div class="story-content">
+  <div class="script-direction">경비원 길성중에게 들은 이야기다.</div>
+  <div class="divider-gold"></div>
+  <div class="clue-speech">
+    <p>사료관리팀이 워크숍을 다녀오고 며칠 뒤 저녁에, 여 팀장님이 경비실 컴퓨터를 잠깐 쓰자고 하셨습니다. 낡은 CD에 든 걸 USB에 옮기시더라고요.</p>
+    <p>2층 사무실에도 컴퓨터가 있는데 왜 여기서 하시는지 여쭸더니, 회사 것은 꽂기만 해도 기록이 남는다고 하셨어요. 다 옮기시고는 CD를 그 자리에서 부러뜨려 쓰레기통에 버리셨습니다. USB는 주머니에 넣고 건물로 들어가셨고요.</p>
+  </div>
+</div>
+이미지생성용 프롬프트: (경비실 그림 G_경비실을 같이 쓴다)
+레퍼런스: L3_외관, L1_회의실
+이미지 주의: 증언 11장(길성중의 증언#1~#11)이 이 그림 한 장(경비실)을 같이 쓴다.
+
+단서 그룹 : 길성중의 증언
+파일명 : G_경비실
+
 
 [clue_33]
 코드 : D4
@@ -1342,14 +1384,14 @@ groupId : 38a82340-925e-5477-94bb-cfaf473aed7a
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 박혜수
-의도 : 18:20 통화(A5)와 옛 결재 서류를 보여 준다. 소방수라는 말은 쓰지 않으며 조사 4단계의 M1, M3, N6과 합쳐야 이 지출의 정체가 드러난다. 내일 상담은 장면 4의 명함으로 옮겼다(박혜수 쏠림 완화). 번호 추리: 실마리의 "영업본부"에서 게시판 R4(2008년 영업본부 인사, 02028 박혜수)로 이어진다. 사원증 사진 실마리는 답이 바로 보여 바꿨다(2026-11-11 사용자 지정, 박혜수 쏠림 완화).
+의도 : 18:20 통화(A5)와 옛 결재 서류를 보여 준다. 사진에는 업체 이름 대신 거래처 코드 C-0412만 보인다. M3 원본의 같은 코드와 맞춰야 한결안전관리로 이어진다(2026-12-17 사용자 승인, 박혜수는 업체 이름을 모른다). 소방수라는 말은 쓰지 않으며 조사 4단계의 M1, M3, N6과 합쳐야 이 지출의 정체가 드러난다. 내일 상담은 장면 4의 명함으로 옮겼다(박혜수 쏠림 완화). 번호 추리: 실마리의 "영업본부"에서 게시판 R4(2008년 영업본부 인사, 02028 박혜수)로 이어진다. 사원증 사진 실마리는 답이 바로 보여 바꿨다(2026-11-11 사용자 지정, 박혜수 쏠림 완화).
 질문 HTML :
 <div class="story-content">
   <p>박혜수의 휴대폰이 잠겨 있다. 숫자 5자리를 넣어야 한다.</p>
   <p>잠금 화면 배경은 단체 사진이다. 사진 속 현수막에 "2003 영업본부 워크숍"이라고 적혀 있다.</p>
 </div>
 내용 :
-박혜수의 휴대폰이다. 오늘 통화 기록에 18:20 발신 1건이 있다. 상대는 010-XXXX-2916이다. 저장되지 않은 번호다. 사진첩에 옛 결재 서류를 찍은 사진이 있다. 날짜는 2012년 9월과 2024년 3월이다. 지출 명목은 둘 다 "소방 안전 특별 점검비", 지급처는 "한결안전관리"다.
+박혜수의 휴대폰이다. 오늘 통화 기록에 18:20 발신 1건이 있다. 상대는 010-XXXX-2916이다. 저장되지 않은 번호다. 사진첩에 옛 결재 서류를 찍은 사진이 있다. 날짜는 2012년 9월과 2024년 3월이다. 지출 명목은 둘 다 "소방 안전 특별 점검비"다. 지급처 칸에는 거래처 코드 C-0412만 적혀 있다.
 HTML :
 <div class="story-content">
   <div class="script-direction">박혜수의 휴대폰을 열어 보았다.</div>
@@ -1364,14 +1406,14 @@ HTML :
     <table class="doc-table">
       <tr><th>일자</th><td>2012년 9월</td></tr>
       <tr><th>지출 명목</th><td>소방 안전 특별 점검비</td></tr>
-      <tr><th>지급처</th><td>한결안전관리</td></tr>
+      <tr><th>거래처 코드</th><td>C-0412</td></tr>
     </table>
   </div>
   <div class="clue-paper doc-form doc-photo">
     <table class="doc-table">
       <tr><th>일자</th><td>2024년 3월</td></tr>
       <tr><th>지출 명목</th><td>소방 안전 특별 점검비</td></tr>
-      <tr><th>지급처</th><td>한결안전관리</td></tr>
+      <tr><th>거래처 코드</th><td>C-0412</td></tr>
     </table>
   </div>
 </div>
@@ -1806,12 +1848,12 @@ groupId : 8c4b4def-82c6-5d12-8136-29d77c09a115
   <p>자물쇠에 "팀장님 것"이라고 적힌 견출지가 붙어 있다.</p>
 </div>
 내용 :
-노형철의 책상 서랍에 낡은 수첩이 들어 있다. 띄어쓰기 없이 빽빽한 글이 몇 편 있고, 그중 한 편은 단체방의 고백글과 똑같다. 보낸 사람 이름이 없는 봉투에 든 인쇄물: "자료를 넘기지 않으면 배임으로 처리한다. 정태호와 같은 최후를 맞고 싶지 않다면 생각을 고쳐라." 같은 봉투에 여문혁의 이름이 적힌 감사보고서 초안도 들어 있다. 서랍 구석에 낡은 만년필이 케이스에 담겨 있다. 몸통에 "DH상사 근속 20주년 기념 2000"이라고 새겨져 있다.
+노형철의 책상 서랍에 낡은 수첩이 들어 있다. 띄어쓰기 없이 빽빽한 글이 몇 편 있고, 그중 한 편은 게시판에 올라온 고백글과 똑같다. 보낸 사람 이름이 없는 봉투에 든 인쇄물: "자료를 넘기지 않으면 배임으로 처리한다. 정태호와 같은 최후를 맞고 싶지 않다면 생각을 고쳐라." 같은 봉투에 여문혁의 이름이 적힌 감사보고서 초안도 들어 있다. 서랍 구석에 낡은 만년필이 케이스에 담겨 있다. 몸통에 "DH상사 근속 20주년 기념 2000"이라고 새겨져 있다.
 HTML :
 <div class="story-content">
   <div class="script-direction">노형철의 책상 서랍을 열어 보았다.</div>
   <div class="divider-gold"></div>
-  <p>낡은 수첩이 들어 있다. 띄어쓰기 없이 빽빽한 글이 몇 편 있고, 그중 한 편은 단체방의 고백글과 똑같다.</p>
+  <p>낡은 수첩이 들어 있다. 띄어쓰기 없이 빽빽한 글이 몇 편 있고, 그중 한 편은 게시판에 올라온 고백글과 똑같다.</p>
   <p>보낸 사람 이름이 없는 봉투가 있다. 안에 인쇄물 한 장이 들어 있다.</p>
   <div class="clue-paper doc-print doc-mono">
     <p>자료를 넘기지 않으면 배임으로 처리한다. 정태호와 같은 최후를 맞고 싶지 않다면 생각을 고쳐라.</p>
@@ -2156,7 +2198,7 @@ HTML :
 <div class="story-content">
   <p>문 옆에 접이식 사다리가 있다. 낡았지만 쓸 수 있다. 문밖으로 내리면 땅에 닿는다.</p>
 </div>
-이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A folded aluminum step ladder, old and scuffed but sturdy, leaning against the wall right next to a small closed door in a hidden low-ceilinged storage room. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A folded aluminum step ladder, old and scuffed but sturdy, leaning against the wall right next to a small closed door in a hidden low-ceilinged storage room. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the cold white beam of a smartphone flashlight from just outside the frame, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L8_1.5층, L1_회의실
 
 단서 그룹 : 1.5층
@@ -2183,7 +2225,7 @@ groupId : 6948dc3a-944d-5749-aae1-a2576704ec0a
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 김영철
-의도 : 1번 줄기(김두환이 숨기려 한 것). 누구의 회사인지는 함께 끼운 등기 사본에 있고(옛 N1을 합침, 2026-12-03), 왜 문제가 됐는지는 N2, N3과 맞춰야 나온다. W4의 감사보고서 초안과 수법을 대조할 수 있다. 엔딩을 가르는 USB는 단서가 아니라 최종 추리 대본에서 나오고 투표로 정한다.
+의도 : 1번 줄기(김두환이 숨기려 한 것). 누구의 회사인지는 함께 끼운 등기 사본에 있고(옛 N1을 합침, 2026-12-03), 왜 문제가 됐는지는 N2, N3과 맞춰야 나온다. W4의 감사보고서 초안과 수법을 대조할 수 있다. 엔딩을 가르는 USB는 같은 방의 M9다(2026-12-17).
 내용 :
 장부 사본과 계약서 묶음이다. 장부를 보면 2005년부터 2008년까지 DH상사의 물류는 모두 두영물류가 맡았다. 계약서에 적힌 운임은 함께 묶인 같은 해 다른 업체 견적서의 세 배가 넘는다. 맨 뒤에는 두영물류의 법인 등기 사본이 끼워져 있다. 2005년 설립. 대표이사이자 단독 주주는 김영철이다.
 HTML :
@@ -2203,7 +2245,7 @@ HTML :
     <span class="doc-seal">관인</span>
   </div>
 </div>
-이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A thick bundle of photocopied ledgers and contracts bound with a black binder clip on an old wooden desk in a hidden low-ceilinged storage room, a corporate registration copy tucked into the middle, its edge showing. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A thick bundle of photocopied ledgers and contracts bound with a black binder clip on an old wooden desk in a hidden low-ceilinged storage room, a corporate registration copy tucked into the middle, its edge showing. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the cold white beam of a smartphone flashlight from just outside the frame, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L8_1.5층, L1_회의실
 
 단서 그룹 : 1.5층
@@ -2248,7 +2290,7 @@ HTML :
     </table>
   </div>
 </div>
-이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. An old original board meeting minutes document with a typed agenda and signature lines, an archive number stamped in one corner, lying on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. An old original board meeting minutes document with a typed agenda and signature lines, an archive number stamped in one corner, lying on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the cold white beam of a smartphone flashlight from just outside the frame, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L8_1.5층, L1_회의실
 
 단서 그룹 : 1.5층
@@ -2292,7 +2334,7 @@ HTML :
     </table>
   </div>
 </div>
-이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. An old original personnel order document with a typed table of names and positions, an archive number stamped in one corner, lying on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. An old original personnel order document with a typed table of names and positions, an archive number stamped in one corner, lying on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the cold white beam of a smartphone flashlight from just outside the frame, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L8_1.5층, L1_회의실
 
 단서 그룹 : 1.5층
@@ -2342,7 +2384,7 @@ HTML :
     <p>태호는 그 뒤로 연락이 없다. 내가 거래하던 여행사에 알아보니 이 표는 쓰이지 않았다고 한다.</p>
   </div>
 </div>
-이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. An old postal envelope with a postmark, a short handwritten letter, and a printed flight reservation confirmation with a handwritten note in its margin, laid out together on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. An old postal envelope with a postmark, a short handwritten letter, and a printed flight reservation confirmation with a handwritten note in its margin, laid out together on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the cold white beam of a smartphone flashlight from just outside the frame, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L8_1.5층, L1_회의실
 
 단서 그룹 : 1.5층
@@ -2369,9 +2411,9 @@ groupId : 6948dc3a-944d-5749-aae1-a2576704ec0a
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 김두환
-의도 : 회사 서류의 이름만 나온다. 소방수라는 말은 쓰지 않는다(사용자 지정). M1과 N6을 합쳐야 이 지출의 정체가 드러난다. 날짜가 N4, N5와 맞물리고, W1의 사진과 같은 명목이다. 사료관리팀이 옛 서류를 맡고 있어 여문혁이 구할 수 있었다.
+의도 : 회사 서류의 이름만 나온다. 소방수라는 말은 쓰지 않는다(사용자 지정). M1과 N6을 합쳐야 이 지출의 정체가 드러난다. 날짜가 N4, N5와 맞물리고, W1의 사진과 명목도 거래처 코드(C-0412)도 같다. 사료관리팀이 옛 서류를 맡고 있어 여문혁이 구할 수 있었다.
 내용 :
-2012년 9월 4일 지출 결의서 원본이다. 모서리에 문서고 관리 번호 B-12-247이 찍혀 있다. 지출 명목: 소방 안전 특별 점검비. 지급처: 한결안전관리. 결재자: 김두환.
+2012년 9월 4일 지출 결의서 원본이다. 모서리에 문서고 관리 번호 B-12-247이 찍혀 있다. 지출 명목: 소방 안전 특별 점검비. 지급처: 한결안전관리. 거래처 코드: C-0412. 결재자: 김두환.
 HTML :
 <div class="story-content">
   <div class="script-direction">지출 결의서 원본이다. 모서리에 문서고 관리 번호 B-12-247이 찍혀 있다.</div>
@@ -2385,10 +2427,11 @@ HTML :
       <tr><th>일자</th><td>2012년 9월 4일</td></tr>
       <tr><th>지출 명목</th><td>소방 안전 특별 점검비</td></tr>
       <tr><th>지급처</th><td>한결안전관리</td></tr>
+      <tr><th>거래처 코드</th><td>C-0412</td></tr>
     </table>
   </div>
 </div>
-이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. An old printed expense approval form lying on top of a stack of files on an old wooden desk in a hidden low-ceilinged storage room, a small archive number stamped in one corner and signature boxes at the bottom. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. An old printed expense approval form lying on top of a stack of files on an old wooden desk in a hidden low-ceilinged storage room, a small archive number stamped in one corner and signature boxes at the bottom. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the cold white beam of a smartphone flashlight from just outside the frame, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L8_1.5층, L1_회의실
 
 단서 그룹 : 1.5층
@@ -2435,7 +2478,7 @@ HTML :
     <p>찾아가 보니 간판도 없는 사무실이다. 문신한 사내들이 모여 화투를 치고 있었다.</p>
   </div>
 </div>
-이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A photocopy of a business registration certificate with a short handwritten note scribbled in its margin, lying on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A photocopy of a business registration certificate with a short handwritten note scribbled in its margin, lying on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the cold white beam of a smartphone flashlight from just outside the frame, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L8_1.5층, L1_회의실
 
 단서 그룹 : 1.5층
@@ -2475,7 +2518,7 @@ HTML :
     <p>그러니 그 돈이 어디로 나가는지 캐는 사람이 다음 차례다. 지금 내가 그 돈을 캐고 있다.</p>
   </div>
 </div>
-이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Several sheets of old notepaper, densely covered in cramped handwriting without spacing, lying scattered on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Several sheets of old notepaper, densely covered in cramped handwriting without spacing, lying scattered on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the cold white beam of a smartphone flashlight from just outside the frame, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L8_1.5층, L1_회의실
 
 단서 그룹 : 1.5층
@@ -2517,7 +2560,7 @@ HTML :
     <p>3월 4일 · 희철과 약속</p>
   </div>
 </div>
-이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. An old flip desk calendar standing open on an old wooden desk in a hidden low-ceilinged storage room. The month grid is mostly empty; only five of the date boxes have a few handwritten words in them. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. An old flip desk calendar standing open on an old wooden desk in a hidden low-ceilinged storage room. The month grid is mostly empty; only five of the date boxes have a few handwritten words in them. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the cold white beam of a smartphone flashlight from just outside the frame, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L8_1.5층, L1_회의실
 이미지 주의: 다섯 칸에만 글씨. 날짜 숫자는 읽히지 않게.
 
@@ -2560,7 +2603,7 @@ HTML :
     <p>동물원에서. 혜수와.</p>
   </div>
 </div>
-이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A single sheet of yellowed paper with a few handwritten lines, a round brown coffee cup ring stained into one corner, and a small faded color photograph half tucked under it showing a thin middle-aged man and a much younger woman standing side by side in front of a zoo elephant enclosure, their faces small and indistinct, lying on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A single sheet of yellowed paper with a few handwritten lines, a round brown coffee cup ring stained into one corner, and a small faded color photograph half tucked under it showing a thin middle-aged man and a much younger woman standing side by side in front of a zoo elephant enclosure, their faces small and indistinct, lying on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the cold white beam of a smartphone flashlight from just outside the frame, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L8_1.5층, L1_회의실
 
 단서 그룹 : 1.5층
@@ -2587,9 +2630,9 @@ groupId : 6948dc3a-944d-5749-aae1-a2576704ec0a
 시작 표시 상태 : 뒷면
 단계 시작시 자동 획득 : N
 관련 : 하도훈, 노형철
-의도 : 하도훈이 여문혁의 서랍을 뒤졌다는 사실까지만 쓴다. 무엇을 찾았는지, 노형철과 어떤 관계인지는 쓰지 않는다. W4(수첩이 지금 노형철의 잠긴 서랍에 있음), A9("형철이 책상 서랍은 왜 늘 잠겨 있나"), G4(언쟁)와 합치면 하도훈이 수첩에 다가가고 있었다는 의심, 곧 노형철의 겉보기 동기가 된다. 범행 방법(투석구)으로는 노형철이 빠진다(2026-11-17 사용자 지정, 밸런스 조정).
+의도 : 하도훈이 여문혁의 서랍을 뒤졌다는 사실까지만 쓴다. 무엇을 찾았는지, 노형철과 어떤 관계인지는 쓰지 않는다. W4(수첩이 지금 노형철의 잠긴 서랍에 있음), A9("형철이 서랍은 그 뒤로 늘 잠겨 있다"), G4(언쟁)와 합치면 하도훈이 수첩에 다가가고 있었다는 의심, 곧 노형철의 겉보기 동기가 된다. 범행 방법(투석구)으로는 노형철이 빠진다(2026-11-17 사용자 지정, 밸런스 조정).
 내용 :
-낡은 일지에서 뜯어낸 한 장이다. "2024년 1월 9일." "형철이와 점심을 먹으러 나갔다가 휴대폰을 두고 온 게 생각나 혼자 돌아왔다. 사무실에는 도훈이만 남아 있었다." "녀석은 내 책상 서랍을 열고 뭔가를 찾고 있었다. 내가 들어서자 깜짝 놀라 서랍을 닫더니, 옛날 자료가 궁금해서 그랬다고 했다." "궁금한 게 있으면 나한테 물어보면 될 일인데, 왜 몰래 서랍을 열었는지 모르겠다." "아무래도 마음이 놓이지 않아 수첩을 서랍 더 깊숙이 넣어 두었다."
+낡은 일지에서 뜯어낸 한 장이다. "2024년 1월 9일." "형철이와 점심을 먹으러 나갔다가 휴대폰을 두고 온 게 생각나 혼자 돌아왔다. 사무실에는 도훈이만 남아 있었다." "녀석은 내 책상 서랍을 열고 뭔가를 찾고 있었다. 내가 들어서자 깜짝 놀라 서랍을 닫더니, 인사 평가를 어떻게 매겼는지 궁금해서 그랬다고 했다." "형철이와 같은 날 들어왔으니 누가 점수를 더 받았는지 신경이 쓰였던 모양이다. 그래도 남의 서랍을 몰래 열 일은 아니다." "아무래도 마음이 놓이지 않아 수첩을 서랍 더 깊숙이 넣어 두었다."
 HTML :
 <div class="story-content">
   <div class="script-direction">낡은 일지에서 뜯어낸 한 장이다.</div>
@@ -2597,13 +2640,100 @@ HTML :
   <div class="clue-hand hand-old">
     <p>2024년 1월 9일.</p>
     <p>형철이와 점심을 먹으러 나갔다가 휴대폰을 두고 온 게 생각나 혼자 돌아왔다. 사무실에는 도훈이만 남아 있었다.</p>
-    <p>녀석은 내 책상 서랍을 열고 뭔가를 찾고 있었다. 내가 들어서자 깜짝 놀라 서랍을 닫더니, 옛날 자료가 궁금해서 그랬다고 했다.</p>
-    <p>궁금한 게 있으면 나한테 물어보면 될 일인데, 왜 몰래 서랍을 열었는지 모르겠다.</p>
+    <p>녀석은 내 책상 서랍을 열고 뭔가를 찾고 있었다. 내가 들어서자 깜짝 놀라 서랍을 닫더니, 인사 평가를 어떻게 매겼는지 궁금해서 그랬다고 했다.</p>
+    <p>형철이와 같은 날 들어왔으니 누가 점수를 더 받았는지 신경이 쓰였던 모양이다. 그래도 남의 서랍을 몰래 열 일은 아니다.</p>
     <p>아무래도 마음이 놓이지 않아 수첩을 서랍 더 깊숙이 넣어 두었다.</p>
   </div>
 </div>
-이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A single page torn out of an old bound journal, its torn edge ragged, a few lines of handwriting on it, lying on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the dim flickering light of a single old exposed fluorescent tube, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A single page torn out of an old bound journal, its torn edge ragged, a few lines of handwriting on it, lying on an old wooden desk in a hidden low-ceilinged storage room. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the cold white beam of a smartphone flashlight from just outside the frame, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L8_1.5층, L1_회의실
 
 단서 그룹 : 1.5층
 파일명 : N10_뜯어낸_일지
+
+[clue_67]
+코드 : M9
+이름 : 1.5층#12
+clueId : 3be39fea-2426-45dc-bc74-56d7169e27cb
+variantId : 23e92a33-e8e2-418d-905e-87727851a85e
+이미지 : (추후 업로드 예정)
+groupId : 6948dc3a-944d-5749-aae1-a2576704ec0a
+유형 : 물증
+단계 : [조사 4단계]
+소모AP : 0
+정렬순서 : 260
+중요도 : 높음
+핵심 단서 여부 : Y
+교환 가능 여부 : Y
+소유 숨김 여부 : Y
+보드 공개 가능 여부 : N
+획득 가능 여부 : Y
+획득 조건 존재 여부 : Y
+획득 조건 내용 : 누구나 조사 가능. 비밀코드 0422 입력. 번호는 두환상사 창립기념일(2026-12-17 사용자 지정).
+비밀코드 목록 : 0422
+시작 표시 상태 : 뒷면
+단계 시작시 자동 획득 : N
+관련 : 김영철
+의도 : 엔딩을 가르는 USB(2026-12-17 사용자 지정, 전체 토론 대본과 USB 투표에서 옮김). 소유 숨김이라 가진 사람이 드러나지 않고, 건넬 수 있다. 최종 선택 단계에서 이 단서를 가진 역할로 USB 결말이 갈린다(엔딩 규칙 "단서 가진 역할"). 아무도 없으면 철거 결말. 보드에 공개하면 아무도 가지지 않은 것이 되므로 보드 공개는 막는다. 번호 추리: 쪽지 "형님과 문을 연 날"은 게시판 R1의 "두환상사는 1980년 네 사람의 손으로 문을 열었습니다"와 맞물려 창업한 날을 가리킨다. 날짜는 일상글 F038(2019-04-22 "오늘" 창립 39주년 떡)과 F029(2007-04-23 "어제" 창립 27주년 기념식)에서 나온다. 복선은 조사 2단계 G11.
+질문 HTML :
+<div class="story-content">
+  <p>책상 맨 아래 서랍이 번호 자물쇠로 잠겨 있다. 숫자 4자리를 맞춰야 한다.</p>
+  <p>자물쇠에 손글씨 쪽지가 감겨 있다.</p>
+  <div class="clue-hand hand-old">
+    <p>형님과 문을 연 날</p>
+  </div>
+</div>
+내용 :
+책상 맨 아래 서랍을 열어 보았다. 낡은 전표 뭉치 밑에 USB 하나가 있다. 라벨에 손글씨가 있다. "두영물류 장부 원본 2005~2008"
+HTML :
+<div class="story-content">
+  <div class="script-direction">책상 맨 아래 서랍을 열어 보았다.</div>
+  <div class="divider-gold"></div>
+  <p>낡은 전표 뭉치 밑에 USB 하나가 있다. 라벨에 손글씨가 있다.</p>
+  <div class="clue-hand hand-old">
+    <p>두영물류 장부 원본 2005~2008</p>
+  </div>
+</div>
+이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. The open bottom drawer of an old wooden desk in a hidden low-ceilinged storage room, a small brass combination padlock hanging open from its handle. Inside, under a bundle of yellowed paper slips, lies a small plain USB stick with a paper label. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, late night, the cold white beam of a smartphone flashlight from just outside the frame, deep shadows, heavy tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L8_1.5층, L1_회의실
+
+단서 그룹 : 1.5층
+파일명 : M9_USB
+
+[clue_68]
+코드 : S1
+이름 : 사내 게시판
+clueId : 49cf470f-d931-496d-ab23-4330bd6bf0d9
+variantId : 4df6441c-dcb2-47b8-82a0-7168c8888fd1
+이미지 : (추후 업로드 예정, 그룹 이미지와 같은 그림)
+groupId : aa0e2ac0-ed31-4260-823b-4112b606f76d
+유형 : 장치
+단계 : [조사 1단계]
+소모AP : 0
+정렬순서 : 100
+중요도 : 높음
+핵심 단서 여부 : N
+교환 가능 여부 : N
+보드 공개 가능 여부 : N
+획득 가능 여부 : N
+획득 조건 존재 여부 : N
+획득 조건 내용 : 없음
+시작 표시 상태 : 앞면
+단계 시작시 자동 획득 : N
+관련 : 없음
+의도 : 게시판을 단계 설명 대신 단서에서 열게 한다. 조사 1단계가 시작되기 전에는 게시판을 볼 수 없다(2026-12-17 사용자 지정, 피드백 4-4). 앞면 공개 단서라 누구나 AP 없이 읽고, 조사 1단계부터 끝까지 보드에 남는다. 단계 설명의 게시판 안내는 모두 뺐다.
+내용 :
+DH그룹 사내 포털의 게시판이다. 공지사항부터 경조사 소식, 익명 라운지까지 전 직원이 쓴 글이 쌓여 있다. "사내 게시판 열기" 버튼이 있다.
+HTML :
+<div class="story-content">
+  <div class="script-direction">DH그룹 사내 포털의 게시판이다.</div>
+  <div class="divider-gold"></div>
+  <p>공지사항부터 경조사 소식, 익명 라운지까지 전 직원이 쓴 글이 쌓여 있다.</p>
+  <p><a href="/tools/site/dh-intranet" target="_blank" rel="noopener" style="display: inline-block; padding: 8px 18px; background: #d4af37; color: #0a0705; font-weight: bold; border-radius: 6px; text-decoration: none;">사내 게시판 열기</a></p>
+  <p>새 탭에서 열립니다. 게시판을 보는 데에는 AP가 들지 않습니다. 글이 많으니 찾을 말을 정해 검색해 보세요.</p>
+</div>
+이미지생성용 프롬프트: Use the reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A smartphone lying on a worn wooden conference table, its screen showing a corporate intranet bulletin board list in a clean blue-and-white layout. Every piece of writing on the screen is blurred and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+레퍼런스: L1_회의실
+
+단서 그룹 : 사내 게시판
+파일명 : S1_사내_게시판

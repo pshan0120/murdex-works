@@ -11,7 +11,7 @@ RoleID : (미정)
 4
 
 4. 역할 요약
-"그냥 장난이었어요." 문제의 고백글을 전사 단체방에 올린 사료관리팀 대리.
+"그냥 장난이었어요." 문제의 고백글을 사내 게시판에 올린 사료관리팀 대리.
 
 5. 이미지생성용 프롬프트
 Use the first reference image as the exact room: keep its layout, materials, windows and furniture. Square aspect ratio, 1:1. Seated upper-body portrait (chest-to-waist up) in the middle dark office chair on the north (window) side of the conference table, with the middle sage-green window behind him flanked by the left and right windows and the wooden conference table at the bottom. IMPORTANT HEIGHT & POSE DIFFERENCE (must NOT share the same head coordinates, seated height, or head angle as Yoo Jungseok): Noh Hyeongcheol is very tall (185cm, a full head taller than the 175cm team leader), so his seated height is noticeably taller — his head sits higher up in front of the upper pane of the middle window, and the top of the dark office chair backrest only reaches his mid-back/lower shoulder blades (well below his shoulders and neck). His upper body is angled slightly toward the right side of the frame (opposite torso angle from Yoo Jungseok), leaning forward over the table with his left elbow propped on the tabletop and his left hand raised near his chin/jaw in a thoughtful, guarded posture while his right hand holds his smartphone on the table. His head is tilted slightly downward, looking sideways toward the right side of the frame (toward the east wall monitor) from under his brows. A tall, lean YOUNG Korean man in his late 20s (28 years old) with smooth young late-20s skin, a faint evening shave shadow along his jaw, straight eyebrows, monolid eyes, and short black hair, with NO smile at all. Dressed for a chilly late-autumn October evening: a long-sleeved white dress shirt with buttoned cuffs under a muted teal-green knit vest, no tie. Early evening dusk in late autumn, warm yellowish ceiling lights, the last deep-blue daylight outside the windows, quiet tension. The teal-green knit vest is the strongest color in the frame. Semi-realistic digital painting, painterly brushwork, natural muted palette, subtle film grain. No text, no letters, no words.
@@ -47,7 +47,7 @@ https://res.cloudinary.com/dkzctfx9z/image/upload/v1796377024/murdex/images/7f71
     <div class="section-title">공통 정보</div>
     <div class="intro-narrative">
       <p>
-        며칠 전, 사내 메신저 전사 단체방에 낯 뜨거운 장문의 고백글이 올라왔다. 올린 사람은
+        며칠 전, 사내 게시판에 낯 뜨거운 장문의 고백글이 올라왔다. 올린 사람은
         사료관리팀 <span class="character-nohyeongcheol">노형철</span> 대리였다. 누가 봐도 같은 팀 동료에게 쓴 글이었다.
         그런데 그 팀에 여자는 한 명뿐이었다. 글에 이름은 한 글자도 없었지만, 얼마 지나지 않아
         "그 글, <span class="character-jeongjunhee">정준희</span> 얘기 아니야?"라는 소문이 돌았다.
@@ -74,10 +74,6 @@ https://res.cloudinary.com/dkzctfx9z/image/upload/v1796377024/murdex/images/7f71
         <strong>DH그룹</strong>: 1980년 섬유·직물 무역회사 두환상사로 출발해, 수십 년 사이
         지금의 대기업으로 성장했다. 창업주 <span class="character-kimduhwan">김두환</span>의 뒤를 이어 지금은 외아들 <span class="character-kimyeongcheol">김영철</span>이 회장을
         맡고 있다.
-      </li>
-      <li>
-        <strong>사내 메신저</strong>: 전 직원이 쓰는 메신저. 전사 단체방과 부서별, 팀별 단체방이 있다.
-        메시지마다 올린 사람의 이름이 표시된다.
       </li>
       <li>
         <strong>사내 게시판</strong>: 사내 포털에 있는 전 직원 게시판. 익명 라운지에서는 작성자 이름 대신
@@ -124,16 +120,22 @@ https://res.cloudinary.com/dkzctfx9z/image/upload/v1796377024/murdex/images/7f71
       나는 지방 소도시에서 할머니 손에 컸다. 부모님은 서울에서 맞벌이를 하느라 방학이 되어야 얼굴을 볼 수 있었다. 할머니는 무슨 얘기를 하든 옛날이야기로 끝나는 분이었다. 같은 얘기를 열 번째 들어도 처음 듣는 것처럼 맞장구를 쳐 드렸고, 그러다 보니 남의 말을 끝까지 듣는 버릇이 들었다.
     </p>
     <p>
-      중학교 때부터 키가 훌쩍 자라 어디서든 눈에 띄었다. 덩치에 비해 숫기가 없어서, 어색한 자리에서는 농담부터 던지고 봤다. 대학에서는 사학을 전공했다. 옛 기록을 들여다보는 건 재미있었지만, 그걸로 먹고살 길은 마땅치 않았다. 테니스는 대학 동아리에서 배웠다. 지금도 주말이면 동네 코트에 나간다.
+      중학교 때부터 키가 훌쩍 자라 어디서든 눈에 띄었다. 덩치에 비해 숫기가 없어서, 어색한 자리에서는 농담부터 던지고 봤다. 대학에서는 사학을 전공했다. 옛 기록을 들여다보는 건 재미있었지만, 그걸로 먹고살 길은 마땅치 않았다. 공부보다 열심히 한 건 동아리 테니스였다. 지금도 주말이면 동네 코트에 나간다.
     </p>
     <p>
-      2023년, 스물여섯에 입사해 받은 첫 발령지는 교외의 낡은 역사관이었다. 동기 <span class="character-hadohoon">하도훈</span>과 나란히 첫 출근을 하던 날, 우리는 건물을 올려다보며 말없이 웃었다. 회사 사람 누구도 신경 쓰지 않는 팀, 사료관리팀이었다.
+      2023년, 스물여섯에 입사해 받은 첫 발령지는 교외의 낡은 역사관이었다. 동기 <span class="character-hadohoon">하도훈</span>과 나란히 첫 출근을 하던 날, 우리는 건물을 올려다보며 말없이 웃었다. 회사 사람 누구도 신경 쓰지 않는 팀, 사료관리팀이었다. 버스가 거의 다니지 않는 곳이라, 첫해에는 우리 집 근처 지하철역에서 녀석을 태워 같이 출퇴근했다.
     </p>
     <p>
-      팀장은 일흔이 넘은 노인이었다. <span class="character-yeomoonhyeok">여문혁</span>. 직함은 팀장이었지만 그에게 결재를 받으러 오는 사람도, 그를 찾는 전화도 없었다. 다들 그를 있는 듯 없는 듯 대했다. 할머니 생각이 나서 나는 그게 마음에 걸렸다. 점심을 같이 먹고, 낡은 사료를 정리하며 그가 늘어놓는 두환상사 시절 이야기를 들어줬다. 회사가 아직 작았던 시절의 이야기를 할 때면 노인의 눈빛이 잠깐씩 살아났다.
+      팀장은 일흔이 넘은 노인이었다. <span class="character-yeomoonhyeok">여문혁</span>. 직함은 팀장이었지만 그에게 결재를 받으러 오는 사람도, 그를 찾는 전화도 없었다. 다들 그를 있는 듯 없는 듯 대했다. 할머니 생각이 나서 나는 그게 마음에 걸렸다. 점심을 같이 먹고, 낡은 사료를 정리하며 그가 늘어놓는 옛날 회사 이야기를 들어줬다. 회사가 아직 작았던 시절의 이야기를 할 때면 노인의 눈빛이 잠깐씩 살아났다.
     </p>
     <p>
-      그런 그도 지금의 회사 얘기만 나오면 입을 다물었다. 무언가를 혼자 짊어진 사람처럼 굴었다. 마지막 몇 달은 특히 그랬다. 자리에 앉아서도 자꾸 창밖을 내다봤고, 걸려 오는 전화에 흠칫 놀라곤 했다. 무슨 일이 있으시냐고 물으면, 그는 웃으면서 "자네는 몰라도 되는 일"이라고만 했다.
+      그해 가을 어느 날, 팀장님이 점심에 나를 데리고 나가 반주를 하셨다. 그날도 옛날 이야기가 길어지면서 한 잔이 몇 잔이 됐다. 퇴근길에는 도훈이가 대신 운전대를 잡았다. 늘 내리던 역에 차를 세운 녀석이 집까지 어떻게 갈 거냐고 물었다. 나는 알아서 하겠다고 했다. 집까지는 500m 남짓이었다. 아파트 앞 사거리에서 음주 단속에 걸렸다.
+    </p>
+    <p>
+      면허가 취소됐다. 도훈이에게는 이제 카풀을 못 하게 됐다고만 했다. 녀석이 이유가 뭐냐고 자꾸 캐물어서 마지못해 털어놓았다. 그 뒤 1년 동안 나는 버스를 두 번 갈아타고 정류장에서 20분을 걸어 출근했다. 시험을 다시 볼 수 있게 되자마자 면허를 땄다.
+    </p>
+    <p>
+      그렇게 옛날 얘기를 즐겨 하던 팀장님도 지금의 회사 얘기만 나오면 입을 다물었다. 무언가를 혼자 짊어진 사람처럼 굴었다. 마지막 몇 달은 특히 그랬다. 자리에 앉아서도 자꾸 창밖을 내다봤고, 걸려 오는 전화에 흠칫 놀라곤 했다. 무슨 일이 있으시냐고 물으면, 그는 웃으면서 "자네는 몰라도 되는 일"이라고만 했다.
     </p>
     <p>
       2024년 2월에는 본사 지시로 팀 전체가 갑자기 1박 2일 워크숍에 불려 갔다. 철거 얘기도 없던 때라 다들 의아해했다. 돌아온 뒤로 팀장님은 며칠 동안 말이 없었다.
@@ -151,7 +153,7 @@ https://res.cloudinary.com/dkzctfx9z/image/upload/v1796377024/murdex/images/7f71
       올해 역사관 철거가 확정됐다. 나는 그 소식을 듣고 오래 잠을 설쳤다. 건물이 헐리고 나면 전임 팀장이 남긴 흔적도 함께 사라질 것 같았다. 이대로 묻어둘 수는 없었다. 하지만 혼자서는 수첩의 글 한 줄도 풀 수 없었다. 이 글을 알아볼 사람이 회사 안 어딘가에 있다면, 그 사람이 먼저 나서게 만드는 수밖에 없었다.
     </p>
     <p>
-      며칠 전, 나는 수첩의 글 가운데 하나를 골라 한 글자도 고치지 않고 사내 메신저 전사 단체방에 올렸다. 이름 하나 나오지 않는, 그나마 가장 덜 위험해 보이는 글이었다. 사람들이 웃음거리로 삼으리라는 건 알고 있었다. 오히려 그래야 더 멀리 퍼질 테니까. 누가 물으면 장난이었다고 할 생각이었다.
+      며칠 전, 나는 수첩의 글 가운데 하나를 골라 한 글자도 고치지 않고 경조사 게시판에 올렸다. 부고와 결혼 소식이 올라오는 곳이라 전 직원이 가장 자주 여는 게시판이었다. 고른 글은 이름 하나 나오지 않는, 그나마 가장 덜 위험해 보이는 글이었다. 사람들이 웃음거리로 삼으리라는 건 알고 있었다. 오히려 그래야 더 멀리 퍼질 테니까. 누가 물으면 장난이었다고 할 생각이었다.
     </p>
     <p>
       예상하지 못한 건 그 뒤였다. 글을 올릴 때만 해도 팀에 누가 올지 정해지지 않았다. 며칠 뒤 첫 여자 신입이 들어오자 소문은 엉뚱하게도 그녀에게 옮겨붙었다. 아무 상관 없는 사람을 소문 한가운데로 밀어 넣었다는 생각에 마음이 무거웠다.
@@ -263,7 +265,7 @@ https://res.cloudinary.com/dkzctfx9z/image/upload/v1796377024/murdex/images/7f71
       <span class="character-jeongjunhee">정준희에 대해</span>
     </div>
     <p>
-      얼마 전 들어온 신입. 내가 올린 글 때문에 영문도 모를 소문에 휘말렸다. 글을 올릴 때만 해도 그녀가 온다는 얘기는 없었다. 미안한 마음이 크다. 사과하려고 마카롱 한 상자를 사서 쇼핑백째 책상 아래에 넣어 두었지만, 아직 건네지 못했다.
+      얼마 전 들어온 신입. 내가 올린 글 때문에 영문도 모를 소문에 휘말렸다. 미안한 마음이 크다. 사과하려고 마카롱 한 상자를 사서 쇼핑백째 책상 아래에 넣어 두었지만, 아직 건네지 못했다.
     </p>
     <p>
       <strong>말투</strong>: 예의 바른 존댓말. 미안해하면서도 가벼운 농담으로 분위기를 풀어 주려 한다.
@@ -273,7 +275,7 @@ https://res.cloudinary.com/dkzctfx9z/image/upload/v1796377024/murdex/images/7f71
       <span class="character-hadohoon">하도훈에 대해</span>
     </div>
     <p>
-      입사 동기. 같은 날 이 낡은 건물로 첫 출근을 했다. 내가 먼저 대리를 단 뒤로 말끝마다 가시가 있었지만, 그래도 여기서 오래 같이 버틴 사이다. 이틀 전 경비실 앞에서는 녀석이 내 멱살까지 잡았다. 오늘 17:50에는 내 쪽은 보지도 않고 퇴근했다.
+      입사 동기. 같은 날 이 낡은 건물로 첫 출근을 해 여기서 오래 같이 버틴 사이다. 이틀 전 경비실 앞에서 다툰 뒤로는 서로 말을 하지 않았다. 오늘 17:50에는 내 쪽은 보지도 않고 퇴근했다.
     </p>
 
     <div class="subsection-title">
@@ -296,6 +298,7 @@ https://res.cloudinary.com/dkzctfx9z/image/upload/v1796377024/murdex/images/7f71
   <li><strong>그 글의 출처</strong>: 고백글은 전임 팀장 <span class="character-yeomoonhyeok">여문혁</span>의 수첩에 있던 글을 그대로 옮긴 것이다. 장난이었다는 말은 거짓이다. 그 글을 알아본 누군가가 나서기를 기다리고 있다.</li>
   <li><strong>경비실 앞 멱살잡이</strong>: 이틀 전 부지 입구 경비실 앞에서 <span class="character-hadohoon">하도훈</span>이 처음으로 당신에게 언성을 높였다. 그 글 때문에 신입이 곤란해졌으니 글을 내리고 사과하라는 것이었다. 그때 그는 "그 글 어디서 났는지 나도 짐작 간다"고 했다. 장난이었다고 둘러대자 그가 달려들어 당신의 멱살을 잡았다. 경비원이 와서 말렸다.</li>
   <li><strong>잠긴 서랍</strong>: 2층 책상 서랍에는 전임 팀장의 수첩, 그가 받은 협박 문서, 감사보고서 초안이 들어 있다. 사라지기 몇 달 전 그가 "자네가 쓰게"라며 건넨 만년필도 함께 있다. 근속 20주년 기념으로 받은 것이라고 했다. 서랍 번호는 그의 사번이다.</li>
+  <li><strong>음주운전</strong>: 2023년 가을, 술을 마시고 운전하다 단속에 걸려 면허가 취소됐다. 이 일을 아는 사람은 <span class="character-hadohoon">하도훈</span>뿐이다.</li>
 </ul>
 
 9. 단계별 역할 지침
@@ -327,7 +330,7 @@ https://res.cloudinary.com/dkzctfx9z/image/upload/v1796377024/murdex/images/7f71
     <p class="hint-note">먼저 직접 풀어 보고, 그래도 풀리지 않을 때 펼쳐 보세요. 다섯 사람의 힌트가 각각 다릅니다. 모두 모으면 답을 찾을 수 있습니다.</p>
     <details class="hint-box">
       <summary>다음 단계로 진행하려면</summary>
-      <p><strong>1층 전시실의 층별 안내 화면을 풀어야 합니다.</strong></p>
+      <p><strong>1층 전시실의 층별 안내 화면 잠금을 풀어야 합니다.</strong></p>
       <p>안내 화면에 넣을 답은 고백글 속에 숨어 있습니다.</p>
       <p>어른들의 농담은 낱말 하나를 두 가지 뜻으로 쓰는 말장난일 때가 많습니다.</p>
     </details>
@@ -370,16 +373,13 @@ https://res.cloudinary.com/dkzctfx9z/image/upload/v1796377024/murdex/images/7f71
   </section>
 </div>
 
-[최종 추리]
+[전체 토론]
 <div class="story-content">
   <section class="content-section">
     <div class="section-title">목표 - <span class="character-nohyeongcheol">노형철</span></div>
     <ul class="goal-list">
       <li>
         <strong>범인 지목</strong>: <span class="character-hadohoon">하도훈</span>을 누가, 어떻게, 왜 죽였는지 정리한다. 경찰이 오면 누구를 말할지 정한다.
-      </li>
-      <li>
-        <strong>USB 맡기기</strong>: <span class="character-yeomoonhyeok">여문혁</span> 팀장 일을 세상에 알릴 수 있게 USB를 맡길 사람을 고른다. 당신이 맡아도 된다.
       </li>
       <li>
         <strong>무사히 내려가기</strong>: 맨 먼저 내려간 사람은 밑에서 혼자 사다리를 붙잡는다. 믿고 맡길 사람을 고른다.

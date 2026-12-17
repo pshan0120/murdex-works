@@ -23,11 +23,12 @@ GroupID : (DB 등록 시)
 - 1.5층#9 (N7)
 - 1.5층#10 (N8)
 - 1.5층#11 (N10)
+- 1.5층#12 (M9)
 설명: 
 <div class="story-content">
   <p>1.5층 단서</p>
 </div>
-- 그룹 이미지: https://res.cloudinary.com/dkzctfx9z/image/upload/v1796377971/murdex/images/7f71ed57-6b1d-4e54-9921-a11be7f511b6/clue_group/c6047a2e-222c-4f0e-b031-f639619888c0/file_nsqw6m.jpg (images/groups/01_1.5층.png, 장소 레퍼런스 references/L8_1.5층.png를 그대로 쓴다. 2026-12-04 사용자 지정)
+- 그룹 이미지: https://res.cloudinary.com/dkzctfx9z/image/upload/v1797502922/murdex/images/7f71ed57-6b1d-4e54-9921-a11be7f511b6/clue_group/c6047a2e-222c-4f0e-b031-f639619888c0/file_mlmedg.jpg (images/groups/01_1.5층.png, 장소 레퍼런스 references/L8_1.5층.png를 그대로 쓴다. 2026-12-04 사용자 지정)
 
 2. 옥상
 GroupID : (DB 등록 시)
@@ -175,3 +176,16 @@ GroupID : (DB 등록 시)
   <p>정준희 관련 단서</p>
 </div>
 - 그룹 이미지: https://res.cloudinary.com/dkzctfx9z/image/upload/v1796284382/murdex/images/7f71ed57-6b1d-4e54-9921-a11be7f511b6/role/c6047a2e-222c-4f0e-b031-f639619888c0/file_leezxj.jpg (images/groups/11_정준희에_대하여.png, 확대 전의 처음 역할 이미지를 그대로 쓴다. 2026-12-04 사용자 지정)
+
+12. 사내 게시판
+GroupID : aa0e2ac0-ed31-4260-823b-4112b606f76d
+단서 목록:
+- 사내 게시판 (S1)
+설명:
+<div class="story-content">
+  <p>사내 포털 게시판</p>
+</div>
+- 그룹 이미지: (사용자가 만들어 올릴 예정, images/groups/12_사내_게시판.png)
+- 이미지생성용 프롬프트(빛 B, 조사 1단계): Use the reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. A smartphone lying on a worn wooden conference table, its screen showing a corporate intranet bulletin board list in a clean blue-and-white layout. Every piece of writing on the screen is blurred and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
+- 참고 이미지: 화풍 참고만
+※ 2026-12-17 추가(피드백 4-4). 게시판을 단계 설명 대신 이 그룹의 공개 단서 S1에서 연다. 조사 1단계 그룹이라 맨 아래에 둔다.
