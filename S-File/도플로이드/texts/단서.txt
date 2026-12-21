@@ -434,7 +434,7 @@ groupId : 29e29d94-d09d-4664-9c8b-70fcbc2d3b9c
 유형 : 관찰
 단계 : C구역
 소모AP : 0
-정렬순서 : 430
+정렬순서 : 400
 중요도 : 보통
 핵심 단서 여부 : N
 교환 가능 여부 : N
@@ -611,7 +611,7 @@ groupId : 0a25430b-25f6-4853-b2b4-3d281fb52284
 유형 : 물증
 단계 : B구역
 소모AP : 1
-정렬순서 : 610
+정렬순서 : 730
 중요도 : 최고
 핵심 단서 여부 : Y
 교환 가능 여부 : Y
@@ -651,7 +651,7 @@ groupId : 0a25430b-25f6-4853-b2b4-3d281fb52284
 유형 : 물증
 단계 : B구역
 소모AP : 1
-정렬순서 : 620
+정렬순서 : 740
 중요도 : 높음
 핵심 단서 여부 : N
 교환 가능 여부 : Y
@@ -679,7 +679,7 @@ HTML :
 
 
 [clue_20]
-이름 : 기록 보관실#1
+이름 : 기록 보관실#2
 clueId : 4e304cda-0c9c-4ff2-add4-f15fa5a6e68c
 variantId : 59fec3cf-8014-462c-884a-ec6960ceff31
 groupId : 0a25430b-25f6-4853-b2b4-3d281fb52284
@@ -711,7 +711,7 @@ HTML :
 
 
 [clue_21]
-이름 : 기록 보관실#2
+이름 : 기록 보관실#3
 clueId : 1934238f-1376-4b27-a907-830a161ba71e
 variantId : 6f59601a-f1db-4ef0-8c69-a997d30a2b22
 이미지 : https://res.cloudinary.com/dkzctfx9z/image/upload/v1784958990/murdex/images/clue_group/c6047a2e-222c-4f0e-b031-f639619888c0/file_kmj6jh.jpg
@@ -744,7 +744,7 @@ HTML :
 
 
 [clue_22]
-이름 : 기록 보관실#3
+이름 : 기록 보관실#1
 clueId : 0ea24b8d-0b61-4a72-ba36-0dc715aee466
 variantId : 9fdec1de-4be5-4cbb-b93d-88c64a1c0e21
 이미지 : https://res.cloudinary.com/dkzctfx9z/image/upload/v1784958990/murdex/images/clue_group/c6047a2e-222c-4f0e-b031-f639619888c0/file_kmj6jh.jpg
@@ -752,7 +752,7 @@ groupId : 0a25430b-25f6-4853-b2b4-3d281fb52284
 유형 : 관찰
 단계 : B구역
 소모AP : 0
-정렬순서 : 730
+정렬순서 : 600
 중요도 : 최고
 핵심 단서 여부 : Y
 교환 가능 여부 : N

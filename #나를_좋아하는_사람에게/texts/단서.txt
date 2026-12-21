@@ -695,7 +695,7 @@ groupId : abe3c9d5-a336-4634-a06c-58bc3eba0008
   </div>
 </div>
 내용 :
-하도훈의 휴대폰이다. 오늘 18:20에 010-XXXX-4125에서 걸려 온 통화가 1건 있다. 저장되지 않은 번호다. 문자는 없다.
+하도훈의 휴대폰이다. 오늘 18:20에 010-XXXX-4125에서 걸려 온 통화가 1건 있다.
 HTML :
 <div class="story-content">
   <div class="script-direction">하도훈의 휴대폰을 열어 보았다.</div>
@@ -704,7 +704,6 @@ HTML :
     <div class="screen-head">통화 기록 · 오늘</div>
     <p>18:20 수신 · 010-XXXX-4125</p>
   </div>
-  <p>저장되지 않은 번호다. 문자는 없다.</p>
 </div>
 이미지생성용 프롬프트: Use the first reference image only for the room's materials, colors and lighting. Use the second reference image only for the painting style. Widescreen aspect ratio, 16:9. The main subject is large and centered in the frame, so it still reads when the image is cropped to a narrow 3:4 card. Close-up of a young man's smartphone lying face up on beige office floor tiles. The lock screen is dark with only a blurred keypad glow. The phone sits in a worn black flip case, opened, and a small folded scrap of memo paper is tucked into the inner pocket of the case, only its folded edge visible. Every piece of writing, print and stamp in the image is blurred, faded and completely illegible. Semi-realistic digital painting, painterly brushwork, natural muted palette of aged cream plaster walls, worn varnished wood and faded sage-green window paint, night, cold white fluorescent light, pitch-black windows, hushed tension, subtle film grain. No people, no faces. No text, no letters, no words, no readable numbers.
 레퍼런스: L4_사료관리팀_사무실, L1_회의실
@@ -1386,7 +1385,7 @@ groupId : 38a82340-925e-5477-94bb-cfaf473aed7a
   <p>잠금 화면 배경은 단체 사진이다. 사진 속 현수막에 "2003 영업본부 워크숍"이라고 적혀 있다.</p>
 </div>
 내용 :
-박혜수의 휴대폰이다. 오늘 통화 기록에 18:20 발신 1건이 있다. 상대는 010-XXXX-2916이다. 저장되지 않은 번호다. 사진첩에 옛 결재 서류를 찍은 사진이 있다. 날짜는 2012년 9월과 2024년 3월이다. 지출 명목은 둘 다 "소방 안전 특별 점검비"다. 지급처 칸에는 거래처 코드 C-0412만 적혀 있다.
+박혜수의 휴대폰이다. 오늘 통화 기록에 18:20 발신 1건이 있다. 상대는 010-XXXX-2916이다. 사진첩에 옛 결재 서류를 찍은 사진이 있다. 날짜는 2012년 9월과 2024년 3월이다. 지출 명목은 둘 다 "소방 안전 특별 점검비"다. 지급처 칸에는 거래처 코드 C-0412만 적혀 있다.
 HTML :
 <div class="story-content">
   <div class="script-direction">박혜수의 휴대폰을 열어 보았다.</div>
@@ -1395,7 +1394,6 @@ HTML :
     <div class="screen-head">통화 기록 · 오늘</div>
     <p>18:20 발신 · 010-XXXX-2916</p>
   </div>
-  <p>저장되지 않은 번호다.</p>
   <p>사진첩에 옛 결재 서류를 찍은 사진이 있다.</p>
   <div class="clue-paper doc-form doc-photo">
     <table class="doc-table">

@@ -795,111 +795,128 @@ EndingID : b61954ab-369f-46c7-b9cb-7c5b4d5cde17
 
 [10] 화자 타입: DIRECTIVE
     담당 플레이어: 마커스
-    대사: <span class="character-marcus">마커스</span>는 그 말이 어딘가 이상하다고 느꼈지만, 캐물을 겨를이 없었다. 소장은 몸부림치는 <span class="character-veyla">베일라</span>를 향해 잠시 시선을 돌렸다. 뭐라 말하고 싶은 듯 입술이 달싹였지만, 끝내 아무 말도 나오지 않았다. 그는 짧게 고개 숙여 인사한 뒤, 몸을 돌려 비상구 쪽으로 사라졌다.
+    대사: <span class="character-marcus">마커스</span>가 그 말을 곱씹는 사이, <span class="character-veyla">베일라</span>는 뒤꿈치로 그의 발등을 내리찍었다. 팔이 빠지자 그녀는 곧장 비상구로 달렸다.
 
 [11] 화자 타입: DIRECTIVE
+    담당 플레이어: 베일라
+    대사: 막 문을 나서려던 소장의 손목을 그녀가 두 손으로 붙잡았다.
+
+[12] 화자 타입: PLAYER
+    화자: 베일라
+    화자 표시 HTML: <span class="character-veyla">베일라</span>
+    대사: 못 가. 이대로는 절대 못 보내.
+
+[13] 화자 타입: DIRECTIVE
+    담당 플레이어: 마커스
+    대사: 소장은 한참 그녀를 내려다보았다. 뭐라 말하고 싶은 듯 입술이 달싹였지만, 끝내 아무 말도 나오지 않았다. 그는 제 손목을 감은 손가락을 하나씩 떼어 냈다.
+
+[14] 화자 타입: DIRECTIVE
+    담당 플레이어: 베일라
+    대사: 마지막 손가락이 풀린 순간 <span class="character-marcus">마커스</span>가 뒤에서 그녀의 허리를 붙잡았다. 소장은 짧게 고개를 숙였다. 그의 등 뒤로 비상구 문이 닫혔다.
+
+[15] 화자 타입: DIRECTIVE
     담당 플레이어: 마커스
     대사: <span class="character-veyla">베일라</span>는 그의 팔 안에서 몸부림치며 그의 이름을 목 놓아 불렀지만, 이미 늦은 뒤였다.
 
-[12] 화자 타입: DIRECTIVE
+[16] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
     대사: 본부로 복귀한 <span class="character-marcus">마커스</span>는 압수 품목을 정리하던 중 <span class="character-clay">클레이</span>의 숨겨진 연구 일지를 발견했다. 복제 인간이 원본을 마주치면 살의가 폭주한다는 치명적인 부작용, 그리고 <span class="emphasis">기록 보관실</span> 시체의 손톱 밑에서 나온 조직이 자신이 놓아준 소장의 것과 일치한다는 감식 기록. 그제야 <span class="character-marcus">마커스</span>는 깨달았다. 자신이 자비를 베풀어 살려 보낸 그 사람이야말로, 누나를 죽음으로 몰고 진짜 <span class="character-clay">클레이</span> 소장을 목 졸라 죽인 통제 불능의 살인마였다는 것을.
 
-[13] 화자 타입: DIRECTIVE
+[17] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
     대사: 누나의 은인이라 믿었던 확신은 완벽한 착각이었다. 그 착각을 지키기 위해 그는 그녀의 팔을 꺾었고, 진실을 말하려던 입까지 힘으로 막았다. 서류를 쥔 <span class="character-marcus">마커스</span>의 손끝이 걷잡을 수 없이 떨렸다. 유전병 때문인지, 뒤늦은 자괴감 때문인지는 그 자신도 알 수 없었다.
 
-[14] 화자 타입: DIRECTIVE
+[18] 화자 타입: DIRECTIVE
     담당 플레이어: 마커스
-    대사: <span class="character-veyla">베일라</span>는 그날 이후 다시는 <span class="character-marcus">마커스</span>를 마주하지 않을 줄 알았다. 그녀가 붙잡으려 했던 목소리, 전하려 했던 진실은 그의 완력 앞에서 아무 소용이 없었다. 사랑하는 이가 무사한지조차 확인할 길 없이, 그녀는 그저 그가 살아 어딘가에 있기를 바라며 하루하루를 버텼다. 확신에 찬 선의가 때로는 가장 잔인한 폭력이 될 수 있다는 사실을, 두 사람 모두 너무 늦게 깨달았다.
+    대사: <span class="character-veyla">베일라</span>는 그날 이후 다시는 <span class="character-marcus">마커스</span>를 마주하지 않을 줄 알았다. 그날 그녀는 떠나는 사람의 손목을 한 번 붙잡기까지 했다. 손가락이 하나씩 풀려 나가던 감촉을 잊을 수 없었다. 사랑하는 이가 무사한지조차 확인할 길 없이, 그녀는 그저 그가 살아 어딘가에 있기를 바라며 하루하루를 버텼다. 확신에 찬 선의가 때로는 가장 잔인한 폭력이 될 수 있다는 사실을, 두 사람 모두 너무 늦게 깨달았다.
 
-[15] 화자 타입: DIRECTIVE
+[19] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
     대사: 사건으로부터 한 달이 지난 어느 오후, <span class="character-veyla">베일라</span>의 휴대폰에 낯선 번호로 문자 한 통이 도착했다. "클레이 연구소 사건 최종 보고서, 당사자 확인 서명 요청." 정부 기록보관소에서 보내온, 지극히 사무적인 한 줄이었다.
 
-[16] 화자 타입: DIRECTIVE
+[20] 화자 타입: DIRECTIVE
     담당 플레이어: 마커스
     대사: 약속된 시각, 낡은 관공서 회의실 문을 열었을 때 그녀를 기다리고 있던 건 서류 뭉치와 함께 창가에 서 있는 <span class="character-marcus">마커스</span>였다. 두 사람은 잠시 말없이 서로를 바라보았다. 그날 이후 처음 마주하는 얼굴이었다.
 
-[17] 화자 타입: PLAYER
+[21] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
     대사: 와 계실 줄은 몰랐네요.
 
-[18] 화자 타입: DIRECTIVE
+[22] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
     대사: <span class="character-marcus">마커스</span>는 옅게 고개를 끄덕이며 맞은편 의자를 가리켰다.
-
-[19] 화자 타입: PLAYER
-    화자: 마커스
-    화자 표시 HTML: <span class="character-marcus">마커스</span>
-    대사: 뭐라고 적어야 할지 모르겠더군요. 복제 인간이라고 쓰자니 너무 건조하고, 실험체라고 쓰자니... 그건 아닌 것 같아서.
-
-[20] 화자 타입: PLAYER
-    화자: 베일라
-    화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: 저도 그 칸 앞에서 한참 망설였어요.
-
-[21] 화자 타입: PLAYER
-    화자: 마커스
-    화자 표시 HTML: <span class="character-marcus">마커스</span>
-    대사: 사실 이 손끝 떨림, 유전병입니다. 누나가 그걸 고치려고 모든 걸 걸었죠.
-
-[22] 화자 타입: PLAYER
-    화자: 베일라
-    화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: 지금은... 좀 어때요?
 
 [23] 화자 타입: PLAYER
     화자: 마커스
     화자 표시 HTML: <span class="character-marcus">마커스</span>
-    대사: 많이 나아졌습니다. 시설을 정리하던 정부 집행팀이, 클레이가 죽기 직전까지 매달렸던 연구 기록에서 결국 완성해낸 치료제를 찾아냈다더군요. 그 덕에 지금은 치료받고 있습니다.
+    대사: 뭐라고 적어야 할지 모르겠더군요. 복제 인간이라고 쓰자니 너무 건조하고, 실험체라고 쓰자니... 그건 아닌 것 같아서.
 
 [24] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: 다행이에요. 저도 하나 말할게요. 그 사람과 보낸 시간은, 그 사람이 누구였든 저한테는 진짜였어요.
+    대사: 저도 그 칸 앞에서 한참 망설였어요.
 
-[25] 화자 타입: DIRECTIVE
-    담당 플레이어: 마커스
-    대사: 두 사람 사이에 있었던 일은 서로 굳이 캐묻지 않았다. 다만 그날 각자가 무엇을 지키려 했는지는, 이제 어렴풋이 알 것 같았다.
+[25] 화자 타입: PLAYER
+    화자: 마커스
+    화자 표시 HTML: <span class="character-marcus">마커스</span>
+    대사: 사실 이 손끝 떨림, 유전병입니다. 누나가 그걸 고치려고 모든 걸 걸었죠.
 
 [26] 화자 타입: PLAYER
-    화자: 마커스
-    화자 표시 HTML: <span class="character-marcus">마커스</span>
-    대사: 그래서, 이 칸에는 뭐라고 적을까요.
+    화자: 베일라
+    화자 표시 HTML: <span class="character-veyla">베일라</span>
+    대사: 지금은... 좀 어때요?
 
 [27] 화자 타입: PLAYER
-    화자: 베일라
-    화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: 사실... 그 사람 정체를 알아내겠다고 온갖 자료를 뒤지던 시절이 있었어요. 그러다 어느 옛날 책에서 이런 단어를 봤죠. 자기와 똑같이 생긴 존재를 마주치면 불길한 일이 생긴다는, 그런 미신에서 나온 말이더라고요. '도플갱어'라고. 그때는 그냥 흥미로운 이야기 정도로만 여겼는데.
-
-[28] 화자 타입: PLAYER
     화자: 마커스
     화자 표시 HTML: <span class="character-marcus">마커스</span>
-    대사: 그리고 이쪽은... 만들어진 존재죠. 안드로이드처럼.
+    대사: 많이 나아졌습니다. 시설을 정리하던 정부 집행팀이, 클레이가 죽기 직전까지 매달렸던 연구 기록에서 결국 완성해낸 치료제를 찾아냈다더군요. 그 덕에 지금은 치료받고 있습니다.
 
-[29] 화자 타입: PLAYER
+[28] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: 맞아요. 도플갱어랑, 안드로이드... 그 중간 어디쯤 아닐까요.
+    대사: 다행이에요. 저도 하나 말할게요. 그 사람과 보낸 시간은, 그 사람이 누구였든 저한테는 진짜였어요.
+
+[29] 화자 타입: DIRECTIVE
+    담당 플레이어: 마커스
+    대사: 두 사람 사이에 있었던 일은 서로 굳이 캐묻지 않았다. 다만 그날 각자가 무엇을 지키려 했는지는, 이제 어렴풋이 알 것 같았다.
 
 [30] 화자 타입: PLAYER
     화자: 마커스
     화자 표시 HTML: <span class="character-marcus">마커스</span>
-    대사: 도플...
+    대사: 그래서, 이 칸에는 뭐라고 적을까요.
 
 [31] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: ...로이드!
+    대사: 사실... 그 사람 정체를 알아내겠다고 온갖 자료를 뒤지던 시절이 있었어요. 그러다 어느 옛날 책에서 이런 단어를 봤죠. 자기와 똑같이 생긴 존재를 마주치면 불길한 일이 생긴다는, 그런 미신에서 나온 말이더라고요. '도플갱어'라고. 그때는 그냥 흥미로운 이야기 정도로만 여겼는데.
 
 [32] 화자 타입: PLAYER
     화자: 마커스
     화자 표시 HTML: <span class="character-marcus">마커스</span>
+    대사: 그리고 이쪽은... 만들어진 존재죠. 안드로이드처럼.
+
+[33] 화자 타입: PLAYER
+    화자: 베일라
+    화자 표시 HTML: <span class="character-veyla">베일라</span>
+    대사: 맞아요. 도플갱어랑, 안드로이드... 그 중간 어디쯤 아닐까요.
+
+[34] 화자 타입: PLAYER
+    화자: 마커스
+    화자 표시 HTML: <span class="character-marcus">마커스</span>
+    대사: 도플...
+
+[35] 화자 타입: PLAYER
+    화자: 베일라
+    화자 표시 HTML: <span class="character-veyla">베일라</span>
+    대사: ...로이드!
+
+[36] 화자 타입: PLAYER
+    화자: 마커스
+    화자 표시 HTML: <span class="character-marcus">마커스</span>
     대사: 도플로이드. ...이제 이 칸을 채울 수 있겠군요.
 
-[33] 화자 타입: DIRECTIVE
+[37] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
     대사: 두 사람은 그렇게, 세상에 없던 이름 하나를 함께 완성했다. 서류 위에 적힌 그 단어는, 그날 이전에는 어디에도 존재하지 않았던 이름이었다.
 
@@ -940,7 +957,7 @@ EndingID : 2036746f-dd30-41fc-abfc-488d15929917
 
 [5] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
-    대사: 그는 대답 대신 그녀를 붙든 손에 힘을 더할 뿐이었다. 그녀는 몸부림쳤지만 <span class="character-marcus">마커스</span>의 완력을 벗어날 수 없었다. 그는 자신에게 붙들린 채 절규하는 그녀를 뒤로하고, 뒷걸음질 치는 소장에게 다가섰다. <span class="character-marcus">마커스</span>에게 저 얼굴은 더 이상 은인의 얼굴이 아니었다. 과거 살의의 폭주로 누나를 죽게 만든 자였다. 이제는 진짜 <span class="character-clay">클레이</span> 소장마저 살해한 채 소장 행세를 하는 괴물일 뿐이었다.
+    대사: 그는 대답 대신 그녀를 붙든 손에 힘을 더할 뿐이었다. 그녀는 몸부림쳤지만 <span class="character-marcus">마커스</span>의 완력을 좀처럼 벗어나지 못했다. 그는 절규하는 그녀를 한 팔로 붙든 채 뒷걸음질 치는 소장에게 다가섰다. <span class="character-marcus">마커스</span>에게 저 얼굴은 더 이상 은인의 얼굴이 아니었다. 과거 살의의 폭주로 누나를 죽게 만든 자였다. 이제는 진짜 <span class="character-clay">클레이</span> 소장마저 살해한 채 소장 행세를 하는 괴물일 뿐이었다.
 
 [6] 화자 타입: DIRECTIVE
     담당 플레이어: 마커스
@@ -962,108 +979,134 @@ EndingID : 2036746f-dd30-41fc-abfc-488d15929917
     대사: 그 말, 이해는 합니다. 하지만 저는 이미 그런 사고로 누나를 잃었습니다. 다음엔 또 누구를 잃게 될지, 더는 기다려줄 수 없습니다.
 
 [10] 화자 타입: DIRECTIVE
-    담당 플레이어: 마커스
-    대사: 좁은 배양실에 마지막 총성이 울려 퍼졌다.
+    담당 플레이어: 베일라
+    대사: <span class="character-marcus">마커스</span>가 총을 들어 올리는 순간, <span class="character-veyla">베일라</span>는 뒤통수로 그의 턱을 들이받았다. 팔이 풀리자마자 그의 손목을 비틀어 총을 빼앗았다.
 
 [11] 화자 타입: DIRECTIVE
-    담당 플레이어: 베일라
-    대사: 사건 발생 일주일 후, 정부의 특수 조사반이 현장 감식 결과를 통보했다. <span class="character-marcus">마커스</span>가 쏘아 죽인 자의 시체에서는 뇌 기저부에 심어진 제어 칩이 발견되었다. <span class="emphasis">기록 보관실</span> 시체는 진짜 <span class="character-clay">클레이</span> 소장으로 최종 확인되었다. 그가 쏘아 죽인 대상은 결국 통제 불능의 복제 인간이었다. 하지만 그 사실이 그에게 안식을 주지는 않았다.
-
-[12] 화자 타입: DIRECTIVE
-    담당 플레이어: 베일라
-    대사: 압수된 연구 자료는 국가 기밀로 봉인되었다. 하지만 그보다 더 무겁게 그를 짓누른 것은, 그날 이후 단 한 번도 자신을 쳐다보지 않는 <span class="character-veyla">베일라</span>의 눈빛이었다.
-
-[13] 화자 타입: DIRECTIVE
     담당 플레이어: 마커스
-    대사: <span class="character-veyla">베일라</span>는 정부 조사반의 보고서를 읽고 뒤늦게 진실을 확인했다. 자신이 지키려 했던 그 소장은 정말로 자신의 연인, <span class="character-clay">클레이</span>의 유전자로 만들어진 복제 인간 <span class="character-alex">알렉스</span>가 맞았다. 그가 쏜 총탄이 멈춰 세운 대상이 위험한 괴물이었을지언정, 그것은 동시에 그녀에게서 연인을 영원히 앗아간 방아쇠이기도 했다. 그녀는 자신의 팔을 짓누르던 그 완력의 감촉을 오래도록 잊지 못했다. 그 선택은 옳았지만, 방식은 용서할 수 없었다. 두 가지는 결코 하나로 합쳐지지 않았다.
+    대사: <span class="character-veyla">베일라</span>는 소장 앞에 서서 <span class="character-marcus">마커스</span>를 겨누었다. 이번에 두 손을 든 사람은 <span class="character-marcus">마커스</span>였다.
+
+[12] 화자 타입: PLAYER
+    화자: 베일라
+    화자 표시 HTML: <span class="character-veyla">베일라</span>
+    대사: 한 발짝도 오지 마요. 이 사람은 내가 데리고 나가요.
+
+[13] 화자 타입: PLAYER
+    화자: 마커스
+    화자 표시 HTML: <span class="character-marcus">마커스</span>
+    대사: 쏘십시오. 저는 멈추지 않습니다.
 
 [14] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
-    대사: 사건으로부터 한 달이 지난 어느 오후, <span class="character-veyla">베일라</span>의 휴대폰에 낯선 번호로 문자 한 통이 도착했다. "클레이 연구소 사건 최종 보고서, 당사자 확인 서명 요청." 정부 기록보관소에서 보내온, 지극히 사무적인 한 줄이었다.
+    대사: <span class="character-marcus">마커스</span>는 총구를 향해 한 걸음씩 다가왔다. 방아쇠를 당기면 사람이 죽는다. 그 생각에 <span class="character-veyla">베일라</span>의 손가락이 굳어 버렸다.
 
 [15] 화자 타입: DIRECTIVE
     담당 플레이어: 마커스
+    대사: <span class="character-marcus">마커스</span>가 총신을 움켜쥐고 비틀었다. <span class="character-veyla">베일라</span>는 바닥에 나뒹굴었다.
+
+[16] 화자 타입: DIRECTIVE
+    담당 플레이어: 마커스
+    대사: 좁은 배양실에 마지막 총성이 울려 퍼졌다.
+
+[17] 화자 타입: DIRECTIVE
+    담당 플레이어: 베일라
+    대사: 사건 발생 일주일 후, 정부의 특수 조사반이 현장 감식 결과를 통보했다. <span class="character-marcus">마커스</span>가 쏘아 죽인 자의 시체에서는 뇌 기저부에 심어진 제어 칩이 발견되었다. <span class="emphasis">기록 보관실</span> 시체는 진짜 <span class="character-clay">클레이</span> 소장으로 최종 확인되었다. 그가 쏘아 죽인 대상은 결국 통제 불능의 복제 인간이었다. 하지만 그 사실이 그에게 안식을 주지는 않았다.
+
+[18] 화자 타입: DIRECTIVE
+    담당 플레이어: 베일라
+    대사: 압수된 연구 자료는 국가 기밀로 봉인되었다. 하지만 그보다 더 무겁게 그를 짓누른 것은, 그날 이후 단 한 번도 자신을 쳐다보지 않는 <span class="character-veyla">베일라</span>의 눈빛이었다.
+
+[19] 화자 타입: DIRECTIVE
+    담당 플레이어: 마커스
+    대사: <span class="character-veyla">베일라</span>는 정부 조사반의 보고서를 읽고 뒤늦게 진실을 확인했다. 자신이 지키려 했던 그 소장은 정말로 자신의 연인, <span class="character-clay">클레이</span>의 유전자로 만들어진 복제 인간 <span class="character-alex">알렉스</span>가 맞았다. 그가 쏜 총탄이 멈춰 세운 대상이 위험한 괴물이었을지언정, 그것은 동시에 그녀에게서 연인을 영원히 앗아간 방아쇠이기도 했다. 그녀는 자신의 팔을 짓누르던 그 완력의 감촉을 오래도록 잊지 못했다. 총을 쥐고도 방아쇠를 당기지 못한 몇 초도 마찬가지였다. 그의 선택은 옳았지만, 방식은 용서할 수 없었다. 두 가지는 결코 하나로 합쳐지지 않았다.
+
+[20] 화자 타입: DIRECTIVE
+    담당 플레이어: 베일라
+    대사: 사건으로부터 한 달이 지난 어느 오후, <span class="character-veyla">베일라</span>의 휴대폰에 낯선 번호로 문자 한 통이 도착했다. "클레이 연구소 사건 최종 보고서, 당사자 확인 서명 요청." 정부 기록보관소에서 보내온, 지극히 사무적인 한 줄이었다.
+
+[21] 화자 타입: DIRECTIVE
+    담당 플레이어: 마커스
     대사: 약속된 시각, 낡은 관공서 회의실 문을 열었을 때 그녀를 기다리고 있던 건 서류 뭉치와 함께 창가에 서 있는 <span class="character-marcus">마커스</span>였다. 두 사람은 잠시 말없이 서로를 바라보았다. 그날 이후 처음 마주하는 얼굴이었다.
 
-[16] 화자 타입: PLAYER
+[22] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
     대사: 와 계실 줄은 몰랐네요.
 
-[17] 화자 타입: DIRECTIVE
+[23] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
     대사: <span class="character-marcus">마커스</span>는 옅게 고개를 끄덕이며 맞은편 의자를 가리켰다.
 
-[18] 화자 타입: PLAYER
+[24] 화자 타입: PLAYER
     화자: 마커스
     화자 표시 HTML: <span class="character-marcus">마커스</span>
     대사: 뭐라고 적어야 할지 모르겠더군요. 복제 인간이라고 쓰자니 너무 건조하고, 실험체라고 쓰자니... 그건 아닌 것 같아서.
 
-[19] 화자 타입: PLAYER
+[25] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
     대사: 저도 그 칸 앞에서 한참 망설였어요.
 
-[20] 화자 타입: PLAYER
+[26] 화자 타입: PLAYER
     화자: 마커스
     화자 표시 HTML: <span class="character-marcus">마커스</span>
     대사: 사실 이 손끝 떨림, 유전병입니다. 누나가 그걸 고치려고 모든 걸 걸었죠.
 
-[21] 화자 타입: PLAYER
+[27] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
     대사: 지금은... 좀 어때요?
 
-[22] 화자 타입: PLAYER
+[28] 화자 타입: PLAYER
     화자: 마커스
     화자 표시 HTML: <span class="character-marcus">마커스</span>
     대사: 많이 나아졌습니다. 시설을 정리하던 정부 집행팀이, 클레이가 죽기 직전까지 매달렸던 연구 기록에서 결국 완성해낸 치료제를 찾아냈다더군요. 그 덕에 지금은 치료받고 있습니다.
 
-[23] 화자 타입: PLAYER
+[29] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
     대사: 다행이에요. 저도 하나 말할게요. 그 사람과 보낸 시간은, 그 사람이 누구였든 저한테는 진짜였어요.
 
-[24] 화자 타입: DIRECTIVE
+[30] 화자 타입: DIRECTIVE
     담당 플레이어: 마커스
     대사: 두 사람 사이에 있었던 일은 서로 굳이 캐묻지 않았다. 다만 그날 각자가 무엇을 지키려 했는지는, 이제 어렴풋이 알 것 같았다.
-
-[25] 화자 타입: PLAYER
-    화자: 마커스
-    화자 표시 HTML: <span class="character-marcus">마커스</span>
-    대사: 그래서, 이 칸에는 뭐라고 적을까요.
-
-[26] 화자 타입: PLAYER
-    화자: 베일라
-    화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: 사실... 그 사람 정체를 알아내겠다고 온갖 자료를 뒤지던 시절이 있었어요. 그러다 어느 옛날 책에서 이런 단어를 봤죠. 자기와 똑같이 생긴 존재를 마주치면 불길한 일이 생긴다는, 그런 미신에서 나온 말이더라고요. '도플갱어'라고. 그때는 그냥 흥미로운 이야기 정도로만 여겼는데.
-
-[27] 화자 타입: PLAYER
-    화자: 마커스
-    화자 표시 HTML: <span class="character-marcus">마커스</span>
-    대사: 그리고 이쪽은... 만들어진 존재죠. 안드로이드처럼.
-
-[28] 화자 타입: PLAYER
-    화자: 베일라
-    화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: 맞아요. 도플갱어랑, 안드로이드... 그 중간 어디쯤 아닐까요.
-
-[29] 화자 타입: PLAYER
-    화자: 마커스
-    화자 표시 HTML: <span class="character-marcus">마커스</span>
-    대사: 도플...
-
-[30] 화자 타입: PLAYER
-    화자: 베일라
-    화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: ...로이드!
 
 [31] 화자 타입: PLAYER
     화자: 마커스
     화자 표시 HTML: <span class="character-marcus">마커스</span>
+    대사: 그래서, 이 칸에는 뭐라고 적을까요.
+
+[32] 화자 타입: PLAYER
+    화자: 베일라
+    화자 표시 HTML: <span class="character-veyla">베일라</span>
+    대사: 사실... 그 사람 정체를 알아내겠다고 온갖 자료를 뒤지던 시절이 있었어요. 그러다 어느 옛날 책에서 이런 단어를 봤죠. 자기와 똑같이 생긴 존재를 마주치면 불길한 일이 생긴다는, 그런 미신에서 나온 말이더라고요. '도플갱어'라고. 그때는 그냥 흥미로운 이야기 정도로만 여겼는데.
+
+[33] 화자 타입: PLAYER
+    화자: 마커스
+    화자 표시 HTML: <span class="character-marcus">마커스</span>
+    대사: 그리고 이쪽은... 만들어진 존재죠. 안드로이드처럼.
+
+[34] 화자 타입: PLAYER
+    화자: 베일라
+    화자 표시 HTML: <span class="character-veyla">베일라</span>
+    대사: 맞아요. 도플갱어랑, 안드로이드... 그 중간 어디쯤 아닐까요.
+
+[35] 화자 타입: PLAYER
+    화자: 마커스
+    화자 표시 HTML: <span class="character-marcus">마커스</span>
+    대사: 도플...
+
+[36] 화자 타입: PLAYER
+    화자: 베일라
+    화자 표시 HTML: <span class="character-veyla">베일라</span>
+    대사: ...로이드!
+
+[37] 화자 타입: PLAYER
+    화자: 마커스
+    화자 표시 HTML: <span class="character-marcus">마커스</span>
     대사: 도플로이드. ...이제 이 칸을 채울 수 있겠군요.
 
-[32] 화자 타입: DIRECTIVE
+[38] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
     대사: 두 사람은 그렇게, 세상에 없던 이름 하나를 함께 완성했다. 서류 위에 적힌 그 단어는, 그날 이전에는 어디에도 존재하지 않았던 이름이었다.
 
@@ -1132,116 +1175,146 @@ EndingID : 519af200-d104-4707-bffb-7fa6aca46a31
 
 [11] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
-    대사: 좁은 배양실에 날카로운 총성이 울려 퍼졌다.
+    대사: <span class="character-veyla">베일라</span>의 손가락이 방아쇠에 걸리는 순간, <span class="character-marcus">마커스</span>는 허리를 비틀어 그녀를 통째로 뒤집었다. 그녀의 손에서 권총이 튕겨 나갔다.
 
 [12] 화자 타입: DIRECTIVE
-    담당 플레이어: 베일라
-    대사: 사건 발생 일주일 후, 정부의 특수 조사반이 현장 감식 결과를 통보했다. <span class="emphasis">기록 보관실</span> 바닥의 시체는 진짜 <span class="character-clay">클레이</span> 소장으로 밝혀졌다. 그렇다면 <span class="character-veyla">베일라</span>가 제 손으로 쏘아 죽인 생존자는 누구였는가. 감식 결과서를 받아든 그녀의 손이 미친 듯이 떨렸다. 생존자의 심장 근처에는 그녀가 누구보다 잘 알고 있는 선명한 '<span class="character-alex">AIex</span>' 문신이 새겨져 있었다.
-
-[13] 화자 타입: DIRECTIVE
     담당 플레이어: 마커스
-    대사: 그녀가 제 손으로 가슴에 총구멍을 낸 그 사람은, 과거 기억을 잃은 채 자신과 사랑에 빠졌던 진짜 연인이었다. <span class="character-marcus">마커스</span>를 짓누르면서까지 지키려 했던 것은 스스로 만들어낸 착각이었다.
+    대사: <span class="character-marcus">마커스</span>는 바닥의 권총을 먼저 주워 들고 소장 앞을 막아섰다. 이제 총을 쥔 사람은 그였다.
+
+[13] 화자 타입: PLAYER
+    화자: 마커스
+    화자 표시 HTML: <span class="character-marcus">마커스</span>
+    대사: 거기까지 하십시오. 이 사람이 누군지 확인하기 전에는 아무도 못 쏩니다.
 
 [14] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: 아니야... 아니야, 제발...
+    대사: 비켜요! 저 사람이 무슨 짓을 했는지 몰라요?
 
 [15] 화자 타입: DIRECTIVE
     담당 플레이어: 마커스
-    대사: <span class="character-veyla">베일라</span>는 비명을 터뜨리며 무너져 내렸다.
+    대사: <span class="character-marcus">마커스</span>가 뒤를 돌아 소장에게 무언가 물으려던 때였다. 손끝이 떨리기 시작했다. 누나가 고치려 했던 그 병이었다.
 
 [16] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
-    대사: <span class="character-marcus">마커스</span>는 그녀가 왜 그토록 그 소장에게 집착했는지, 그리고 자신을 짓누르면서까지 막으려 했던 것이 무엇이었는지 뒤늦게 이해했다. 하지만 이해한다고 되돌릴 수 있는 것은 아무것도 없었다. 그는 절규하는 그녀 곁에서, 자신이 말릴 수 없었던 비극을 그저 지켜볼 수밖에 없었다.
+    대사: 총구가 흔들리는 것을 본 <span class="character-veyla">베일라</span>가 몸을 날렸다. 두 사람의 손이 권총을 사이에 두고 엉켰다. <span class="character-marcus">마커스</span>의 손가락에는 끝내 힘이 들어가지 않았다.
 
 [17] 화자 타입: DIRECTIVE
     담당 플레이어: 마커스
-    대사: 사건으로부터 한 달이 지난 어느 오후, <span class="character-veyla">베일라</span>의 휴대폰에 낯선 번호로 문자 한 통이 도착했다. "클레이 연구소 사건 최종 보고서, 당사자 확인 서명 요청." 정부 기록보관소에서 보내온, 지극히 사무적인 한 줄이었다.
+    대사: 총을 되찾은 <span class="character-veyla">베일라</span>는 그의 어깨 너머로 소장을 겨누었다.
 
 [18] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
-    대사: 약속된 시각, 낡은 관공서 회의실 문을 열었을 때 그녀를 기다리고 있던 건 서류 뭉치와 함께 창가에 서 있는 <span class="character-marcus">마커스</span>였다. 두 사람은 잠시 말없이 서로를 바라보았다. 그날 이후 처음 마주하는 얼굴이었다.
+    대사: 좁은 배양실에 날카로운 총성이 울려 퍼졌다.
 
-[19] 화자 타입: PLAYER
-    화자: 베일라
-    화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: 와 계실 줄은 몰랐네요.
+[19] 화자 타입: DIRECTIVE
+    담당 플레이어: 베일라
+    대사: 사건 발생 일주일 후, 정부의 특수 조사반이 현장 감식 결과를 통보했다. <span class="emphasis">기록 보관실</span> 바닥의 시체는 진짜 <span class="character-clay">클레이</span> 소장으로 밝혀졌다. 그렇다면 <span class="character-veyla">베일라</span>가 제 손으로 쏘아 죽인 생존자는 누구였는가. 감식 결과서를 받아든 그녀의 손이 미친 듯이 떨렸다. 생존자의 심장 근처에는 그녀가 누구보다 잘 알고 있는 선명한 '<span class="character-alex">AIex</span>' 문신이 새겨져 있었다.
 
 [20] 화자 타입: DIRECTIVE
     담당 플레이어: 마커스
-    대사: <span class="character-marcus">마커스</span>는 옅게 고개를 끄덕이며 맞은편 의자를 가리켰다.
+    대사: 그녀가 제 손으로 가슴에 총구멍을 낸 그 사람은, 과거 기억을 잃은 채 자신과 사랑에 빠졌던 진짜 연인이었다. <span class="character-marcus">마커스</span>를 짓누르면서까지 지키려 했던 것은 스스로 만들어낸 착각이었다.
 
 [21] 화자 타입: PLAYER
-    화자: 마커스
-    화자 표시 HTML: <span class="character-marcus">마커스</span>
-    대사: 뭐라고 적어야 할지 모르겠더군요. 복제 인간이라고 쓰자니 너무 건조하고, 실험체라고 쓰자니... 그건 아닌 것 같아서.
-
-[22] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: 저도 그 칸 앞에서 한참 망설였어요.
+    대사: 아니야... 아니야, 제발...
 
-[23] 화자 타입: PLAYER
-    화자: 마커스
-    화자 표시 HTML: <span class="character-marcus">마커스</span>
-    대사: 사실 이 손끝 떨림, 유전병입니다. 누나가 그걸 고치려고 모든 걸 걸었죠.
+[22] 화자 타입: DIRECTIVE
+    담당 플레이어: 마커스
+    대사: <span class="character-veyla">베일라</span>는 비명을 터뜨리며 무너져 내렸다.
 
-[24] 화자 타입: PLAYER
-    화자: 베일라
-    화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: 지금은... 좀 어때요?
+[23] 화자 타입: DIRECTIVE
+    담당 플레이어: 베일라
+    대사: <span class="character-marcus">마커스</span>는 그녀가 왜 그토록 그 소장에게 집착했는지, 그리고 자신을 짓누르면서까지 막으려 했던 것이 무엇이었는지 뒤늦게 이해했다. 하지만 이해한다고 되돌릴 수 있는 것은 아무것도 없었다. 절규하는 그녀 곁에서 그는 떨림이 가시지 않는 손을 내려다보았다. 총은 분명 한 번 그의 손에 있었다.
 
-[25] 화자 타입: PLAYER
-    화자: 마커스
-    화자 표시 HTML: <span class="character-marcus">마커스</span>
-    대사: 많이 나아졌습니다. 시설을 정리하던 정부 집행팀이, 클레이가 죽기 직전까지 매달렸던 연구 기록에서 결국 완성해낸 치료제를 찾아냈다더군요. 그 덕에 지금은 치료받고 있습니다.
+[24] 화자 타입: DIRECTIVE
+    담당 플레이어: 마커스
+    대사: 사건으로부터 한 달이 지난 어느 오후, <span class="character-veyla">베일라</span>의 휴대폰에 낯선 번호로 문자 한 통이 도착했다. "클레이 연구소 사건 최종 보고서, 당사자 확인 서명 요청." 정부 기록보관소에서 보내온, 지극히 사무적인 한 줄이었다.
+
+[25] 화자 타입: DIRECTIVE
+    담당 플레이어: 베일라
+    대사: 약속된 시각, 낡은 관공서 회의실 문을 열었을 때 그녀를 기다리고 있던 건 서류 뭉치와 함께 창가에 서 있는 <span class="character-marcus">마커스</span>였다. 두 사람은 잠시 말없이 서로를 바라보았다. 그날 이후 처음 마주하는 얼굴이었다.
 
 [26] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: 다행이에요. 저도 하나 말할게요. 그 사람과 보낸 시간은, 그 사람이 누구였든 저한테는 진짜였어요.
+    대사: 와 계실 줄은 몰랐네요.
 
 [27] 화자 타입: DIRECTIVE
     담당 플레이어: 마커스
-    대사: 두 사람 사이에 있었던 일은 서로 굳이 캐묻지 않았다. 다만 그날 각자가 무엇을 지키려 했는지는, 이제 어렴풋이 알 것 같았다.
+    대사: <span class="character-marcus">마커스</span>는 옅게 고개를 끄덕이며 맞은편 의자를 가리켰다.
 
 [28] 화자 타입: PLAYER
     화자: 마커스
     화자 표시 HTML: <span class="character-marcus">마커스</span>
-    대사: 그래서, 이 칸에는 뭐라고 적을까요.
+    대사: 뭐라고 적어야 할지 모르겠더군요. 복제 인간이라고 쓰자니 너무 건조하고, 실험체라고 쓰자니... 그건 아닌 것 같아서.
 
 [29] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: 사실... 그 사람 정체를 알아내겠다고 온갖 자료를 뒤지던 시절이 있었어요. 그러다 어느 옛날 책에서 이런 단어를 봤죠. 자기와 똑같이 생긴 존재를 마주치면 불길한 일이 생긴다는, 그런 미신에서 나온 말이더라고요. '도플갱어'라고. 그때는 그냥 흥미로운 이야기 정도로만 여겼는데.
+    대사: 저도 그 칸 앞에서 한참 망설였어요.
 
 [30] 화자 타입: PLAYER
     화자: 마커스
     화자 표시 HTML: <span class="character-marcus">마커스</span>
-    대사: 그리고 이쪽은... 만들어진 존재죠. 안드로이드처럼.
+    대사: 사실 이 손끝 떨림, 유전병입니다. 누나가 그걸 고치려고 모든 걸 걸었죠.
 
 [31] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: 맞아요. 도플갱어랑, 안드로이드... 그 중간 어디쯤 아닐까요.
+    대사: 지금은... 좀 어때요?
 
 [32] 화자 타입: PLAYER
     화자: 마커스
     화자 표시 HTML: <span class="character-marcus">마커스</span>
-    대사: 도플...
+    대사: 많이 나아졌습니다. 시설을 정리하던 정부 집행팀이, 클레이가 죽기 직전까지 매달렸던 연구 기록에서 결국 완성해낸 치료제를 찾아냈다더군요. 그 덕에 지금은 치료받고 있습니다.
 
 [33] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
+    대사: 다행이에요. 저도 하나 말할게요. 그 사람과 보낸 시간은, 그 사람이 누구였든 저한테는 진짜였어요.
+
+[34] 화자 타입: DIRECTIVE
+    담당 플레이어: 마커스
+    대사: 두 사람 사이에 있었던 일은 서로 굳이 캐묻지 않았다. 다만 그날 각자가 무엇을 지키려 했는지는, 이제 어렴풋이 알 것 같았다.
+
+[35] 화자 타입: PLAYER
+    화자: 마커스
+    화자 표시 HTML: <span class="character-marcus">마커스</span>
+    대사: 그래서, 이 칸에는 뭐라고 적을까요.
+
+[36] 화자 타입: PLAYER
+    화자: 베일라
+    화자 표시 HTML: <span class="character-veyla">베일라</span>
+    대사: 사실... 그 사람 정체를 알아내겠다고 온갖 자료를 뒤지던 시절이 있었어요. 그러다 어느 옛날 책에서 이런 단어를 봤죠. 자기와 똑같이 생긴 존재를 마주치면 불길한 일이 생긴다는, 그런 미신에서 나온 말이더라고요. '도플갱어'라고. 그때는 그냥 흥미로운 이야기 정도로만 여겼는데.
+
+[37] 화자 타입: PLAYER
+    화자: 마커스
+    화자 표시 HTML: <span class="character-marcus">마커스</span>
+    대사: 그리고 이쪽은... 만들어진 존재죠. 안드로이드처럼.
+
+[38] 화자 타입: PLAYER
+    화자: 베일라
+    화자 표시 HTML: <span class="character-veyla">베일라</span>
+    대사: 맞아요. 도플갱어랑, 안드로이드... 그 중간 어디쯤 아닐까요.
+
+[39] 화자 타입: PLAYER
+    화자: 마커스
+    화자 표시 HTML: <span class="character-marcus">마커스</span>
+    대사: 도플...
+
+[40] 화자 타입: PLAYER
+    화자: 베일라
+    화자 표시 HTML: <span class="character-veyla">베일라</span>
     대사: ...로이드!
 
-[34] 화자 타입: PLAYER
+[41] 화자 타입: PLAYER
     화자: 마커스
     화자 표시 HTML: <span class="character-marcus">마커스</span>
     대사: 도플로이드. ...이제 이 칸을 채울 수 있겠군요.
 
-[35] 화자 타입: DIRECTIVE
+[42] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
     대사: 두 사람은 그렇게, 세상에 없던 이름 하나를 함께 완성했다. 서류 위에 적힌 그 단어는, 그날 이전에는 어디에도 존재하지 않았던 이름이었다.
 
@@ -1310,117 +1383,152 @@ EndingID : b5fdd01c-c566-4477-ab31-f394668a5b6a
     대사: 내 걱정은 됐으니까. 지금은 그냥 가. 나 없이.
 
 [11] 화자 타입: DIRECTIVE
-    담당 플레이어: 베일라
-    대사: 소장은 결국 몸을 돌려 비상구 쪽으로 사라졌다. <span class="character-marcus">마커스</span>는 그녀의 팔 아래에서 몸부림치며 절규했지만, 이미 늦은 뒤였다.
+    담당 플레이어: 마커스
+    대사: <span class="character-veyla">베일라</span>의 시선이 소장에게 쏠린 틈을 <span class="character-marcus">마커스</span>는 놓치지 않았다. 그는 몸을 뒤집어 그녀를 밀쳐 내고 총을 뽑았다.
 
 [12] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
-    대사: 본부로 복귀한 <span class="character-marcus">마커스</span>는 압수 품목을 정리하던 중 <span class="character-clay">클레이</span>의 숨겨진 연구 일지를 발견했다. 복제 인간이 원본을 마주치면 살의가 폭주한다는 치명적인 부작용, 그리고 <span class="emphasis">기록 보관실</span> 시체의 신원이 진짜 <span class="character-clay">클레이</span> 소장이라는 감식 기록. 그가 그토록 처단하려 했던 상대는 결국 진범이 맞았다. 하지만 그를 멈춰 세울 기회는, 그녀의 기습 앞에서 영영 사라져버렸다.
+    대사: 비상구로 향하던 소장의 등이 총구 앞에 고스란히 드러났다. 방아쇠만 당기면 끝이었다.
 
-[13] 화자 타입: DIRECTIVE
-    담당 플레이어: 베일라
-    대사: 누나의 진짜 원수를 코앞에서 놓쳤다는 사실은, 완전히 허를 찔렸다는 자괴감과 뒤섞여 <span class="character-marcus">마커스</span>의 밤잠을 오래도록 설치게 했다. 압수된 연구 자료마저 뒤늦게 도착한 정부 집행팀이 통째로 봉인해 갔다.
+[13] 화자 타입: PLAYER
+    화자: 마커스
+    화자 표시 HTML: <span class="character-marcus">마커스</span>
+    대사: 거기 서! 한 발짝이라도 움직이면 쏩니다.
 
 [14] 화자 타입: DIRECTIVE
-    담당 플레이어: 마커스
-    대사: 같은 시각, <span class="character-veyla">베일라</span>는 신원 미상의 인물이 국경을 무사히 통과했다는 조용한 첩보를 전달받았다. 그녀가 몸을 던져 지켜낸 연인은 어딘가에서 무사히 살아가고 있었다. 하지만 그 대가로 짓밟은 <span class="character-marcus">마커스</span>의 신뢰와 그의 정당한 분노를 떠올릴 때마다, 그녀의 안도감에는 옅은 죄책감이 함께 배어들었다.
-
-[15] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
-    대사: 사건으로부터 한 달이 지난 어느 오후, <span class="character-veyla">베일라</span>의 휴대폰에 낯선 번호로 문자 한 통이 도착했다. "클레이 연구소 사건 최종 보고서, 당사자 확인 서명 요청." 정부 기록보관소에서 보내온, 지극히 사무적인 한 줄이었다.
+    대사: 소장이 그 자리에 얼어붙었다.
+
+[15] 화자 타입: PLAYER
+    화자: 베일라
+    화자 표시 HTML: <span class="character-veyla">베일라</span>
+    대사: 쏘려면 나부터 쏴요.
 
 [16] 화자 타입: DIRECTIVE
     담당 플레이어: 마커스
-    대사: 약속된 시각, 낡은 관공서 회의실 문을 열었을 때 그녀를 기다리고 있던 건 서류 뭉치와 함께 창가에 서 있는 <span class="character-marcus">마커스</span>였다. 두 사람은 잠시 말없이 서로를 바라보았다. 그날 이후 처음 마주하는 얼굴이었다.
+    대사: <span class="character-veyla">베일라</span>가 총구 앞으로 몸을 던졌다.
 
 [17] 화자 타입: PLAYER
-    화자: 베일라
-    화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: 와 계실 줄은 몰랐네요.
+    화자: 마커스
+    화자 표시 HTML: <span class="character-marcus">마커스</span>
+    대사: 비켜요! 제발 비켜 달라고요!
 
 [18] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
-    대사: <span class="character-marcus">마커스</span>는 옅게 고개를 끄덕이며 맞은편 의자를 가리켰다.
+    대사: 그녀는 끝까지 비키지 않았다. 총구가 그녀의 가슴을 향한 채로는 방아쇠를 당길 수 없었다.
 
-[19] 화자 타입: PLAYER
-    화자: 마커스
-    화자 표시 HTML: <span class="character-marcus">마커스</span>
-    대사: 뭐라고 적어야 할지 모르겠더군요. 복제 인간이라고 쓰자니 너무 건조하고, 실험체라고 쓰자니... 그건 아닌 것 같아서.
+[19] 화자 타입: DIRECTIVE
+    담당 플레이어: 베일라
+    대사: 소장은 그 틈에 비상구 너머로 사라졌다. <span class="character-marcus">마커스</span>가 목이 터져라 불러 세웠지만 이미 늦은 뒤였다.
 
-[20] 화자 타입: PLAYER
-    화자: 베일라
-    화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: 저도 그 칸 앞에서 한참 망설였어요.
+[20] 화자 타입: DIRECTIVE
+    담당 플레이어: 베일라
+    대사: 본부로 복귀한 <span class="character-marcus">마커스</span>는 압수 품목을 정리하던 중 <span class="character-clay">클레이</span>의 숨겨진 연구 일지를 발견했다. 복제 인간이 원본을 마주치면 살의가 폭주한다는 치명적인 부작용, 그리고 <span class="emphasis">기록 보관실</span> 시체의 신원이 진짜 <span class="character-clay">클레이</span> 소장이라는 감식 기록. 그가 그토록 처단하려 했던 상대는 결국 진범이 맞았다. 하지만 그는 그 등을 겨누고도 끝내 놓치고 말았다.
 
-[21] 화자 타입: PLAYER
-    화자: 마커스
-    화자 표시 HTML: <span class="character-marcus">마커스</span>
-    대사: 사실 이 손끝 떨림, 유전병입니다. 누나가 그걸 고치려고 모든 걸 걸었죠.
+[21] 화자 타입: DIRECTIVE
+    담당 플레이어: 베일라
+    대사: 누나의 진짜 원수를 코앞에서 놓쳤다는 사실은, 완전히 허를 찔렸다는 자괴감과 뒤섞여 <span class="character-marcus">마커스</span>의 밤잠을 오래도록 설치게 했다. 압수된 연구 자료마저 뒤늦게 도착한 정부 집행팀이 통째로 봉인해 갔다.
 
-[22] 화자 타입: PLAYER
-    화자: 베일라
-    화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: 지금은... 좀 어때요?
+[22] 화자 타입: DIRECTIVE
+    담당 플레이어: 마커스
+    대사: 같은 시각, <span class="character-veyla">베일라</span>는 신원 미상의 인물이 국경을 무사히 통과했다는 조용한 첩보를 전달받았다. 그녀가 몸을 던져 지켜낸 연인은 어딘가에서 무사히 살아가고 있었다. 하지만 그 대가로 짓밟은 <span class="character-marcus">마커스</span>의 신뢰와 그의 정당한 분노를 떠올릴 때마다, 그녀의 안도감에는 옅은 죄책감이 함께 배어들었다.
 
-[23] 화자 타입: PLAYER
-    화자: 마커스
-    화자 표시 HTML: <span class="character-marcus">마커스</span>
-    대사: 많이 나아졌습니다. 시설을 정리하던 정부 집행팀이, 클레이가 죽기 직전까지 매달렸던 연구 기록에서 결국 완성해낸 치료제를 찾아냈다더군요. 그 덕에 지금은 치료받고 있습니다.
+[23] 화자 타입: DIRECTIVE
+    담당 플레이어: 베일라
+    대사: 사건으로부터 한 달이 지난 어느 오후, <span class="character-veyla">베일라</span>의 휴대폰에 낯선 번호로 문자 한 통이 도착했다. "클레이 연구소 사건 최종 보고서, 당사자 확인 서명 요청." 정부 기록보관소에서 보내온, 지극히 사무적인 한 줄이었다.
 
-[24] 화자 타입: PLAYER
-    화자: 베일라
-    화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: 다행이에요. 저도 하나 말할게요. 그 사람과 보낸 시간은, 그 사람이 누구였든 저한테는 진짜였어요.
+[24] 화자 타입: DIRECTIVE
+    담당 플레이어: 마커스
+    대사: 약속된 시각, 낡은 관공서 회의실 문을 열었을 때 그녀를 기다리고 있던 건 서류 뭉치와 함께 창가에 서 있는 <span class="character-marcus">마커스</span>였다. 두 사람은 잠시 말없이 서로를 바라보았다. 그날 이후 처음 마주하는 얼굴이었다.
 
 [25] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: 그때는 경황이 없어서 말은 못 했지만... 사실 나도 알고 있었어요. 내가 같이 가면, 그이는 평생 쫓기는 신세를 벗어나지 못했을 거라는 걸.
+    대사: 와 계실 줄은 몰랐네요.
 
 [26] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
-    대사: <span class="character-marcus">마커스</span>는 아무 말 없이 고개를 끄덕였다.
+    대사: <span class="character-marcus">마커스</span>는 옅게 고개를 끄덕이며 맞은편 의자를 가리켰다.
 
-[27] 화자 타입: DIRECTIVE
-    담당 플레이어: 마커스
-    대사: 두 사람 사이에 있었던 일은 서로 굳이 캐묻지 않았다. 다만 그날 각자가 무엇을 지키려 했는지는, 이제 어렴풋이 알 것 같았다.
+[27] 화자 타입: PLAYER
+    화자: 마커스
+    화자 표시 HTML: <span class="character-marcus">마커스</span>
+    대사: 뭐라고 적어야 할지 모르겠더군요. 복제 인간이라고 쓰자니 너무 건조하고, 실험체라고 쓰자니... 그건 아닌 것 같아서.
 
 [28] 화자 타입: PLAYER
-    화자: 마커스
-    화자 표시 HTML: <span class="character-marcus">마커스</span>
-    대사: 그래서, 이 칸에는 뭐라고 적을까요.
+    화자: 베일라
+    화자 표시 HTML: <span class="character-veyla">베일라</span>
+    대사: 저도 그 칸 앞에서 한참 망설였어요.
 
 [29] 화자 타입: PLAYER
-    화자: 베일라
-    화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: 사실... 그 사람 정체를 알아내겠다고 온갖 자료를 뒤지던 시절이 있었어요. 그러다 어느 옛날 책에서 이런 단어를 봤죠. 자기와 똑같이 생긴 존재를 마주치면 불길한 일이 생긴다는, 그런 미신에서 나온 말이더라고요. '도플갱어'라고. 그때는 그냥 흥미로운 이야기 정도로만 여겼는데.
+    화자: 마커스
+    화자 표시 HTML: <span class="character-marcus">마커스</span>
+    대사: 사실 이 손끝 떨림, 유전병입니다. 누나가 그걸 고치려고 모든 걸 걸었죠.
 
 [30] 화자 타입: PLAYER
-    화자: 마커스
-    화자 표시 HTML: <span class="character-marcus">마커스</span>
-    대사: 그리고 이쪽은... 만들어진 존재죠. 안드로이드처럼.
-
-[31] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
-    대사: 맞아요. 도플갱어랑, 안드로이드... 그 중간 어디쯤 아닐까요.
+    대사: 지금은... 좀 어때요?
 
-[32] 화자 타입: PLAYER
+[31] 화자 타입: PLAYER
     화자: 마커스
     화자 표시 HTML: <span class="character-marcus">마커스</span>
-    대사: 도플...
+    대사: 많이 나아졌습니다. 시설을 정리하던 정부 집행팀이, 클레이가 죽기 직전까지 매달렸던 연구 기록에서 결국 완성해낸 치료제를 찾아냈다더군요. 그 덕에 지금은 치료받고 있습니다.
+
+[32] 화자 타입: PLAYER
+    화자: 베일라
+    화자 표시 HTML: <span class="character-veyla">베일라</span>
+    대사: 다행이에요. 저도 하나 말할게요. 그 사람과 보낸 시간은, 그 사람이 누구였든 저한테는 진짜였어요.
 
 [33] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
+    대사: 그때는 경황이 없어서 말은 못 했지만... 사실 나도 알고 있었어요. 내가 같이 가면, 그이는 평생 쫓기는 신세를 벗어나지 못했을 거라는 걸.
+
+[34] 화자 타입: DIRECTIVE
+    담당 플레이어: 베일라
+    대사: <span class="character-marcus">마커스</span>는 아무 말 없이 고개를 끄덕였다.
+
+[35] 화자 타입: DIRECTIVE
+    담당 플레이어: 마커스
+    대사: 두 사람 사이에 있었던 일은 서로 굳이 캐묻지 않았다. 다만 그날 각자가 무엇을 지키려 했는지는, 이제 어렴풋이 알 것 같았다.
+
+[36] 화자 타입: PLAYER
+    화자: 마커스
+    화자 표시 HTML: <span class="character-marcus">마커스</span>
+    대사: 그래서, 이 칸에는 뭐라고 적을까요.
+
+[37] 화자 타입: PLAYER
+    화자: 베일라
+    화자 표시 HTML: <span class="character-veyla">베일라</span>
+    대사: 사실... 그 사람 정체를 알아내겠다고 온갖 자료를 뒤지던 시절이 있었어요. 그러다 어느 옛날 책에서 이런 단어를 봤죠. 자기와 똑같이 생긴 존재를 마주치면 불길한 일이 생긴다는, 그런 미신에서 나온 말이더라고요. '도플갱어'라고. 그때는 그냥 흥미로운 이야기 정도로만 여겼는데.
+
+[38] 화자 타입: PLAYER
+    화자: 마커스
+    화자 표시 HTML: <span class="character-marcus">마커스</span>
+    대사: 그리고 이쪽은... 만들어진 존재죠. 안드로이드처럼.
+
+[39] 화자 타입: PLAYER
+    화자: 베일라
+    화자 표시 HTML: <span class="character-veyla">베일라</span>
+    대사: 맞아요. 도플갱어랑, 안드로이드... 그 중간 어디쯤 아닐까요.
+
+[40] 화자 타입: PLAYER
+    화자: 마커스
+    화자 표시 HTML: <span class="character-marcus">마커스</span>
+    대사: 도플...
+
+[41] 화자 타입: PLAYER
+    화자: 베일라
+    화자 표시 HTML: <span class="character-veyla">베일라</span>
     대사: ...로이드!
 
-[34] 화자 타입: PLAYER
+[42] 화자 타입: PLAYER
     화자: 마커스
     화자 표시 HTML: <span class="character-marcus">마커스</span>
     대사: 도플로이드. ...이제 이 칸을 채울 수 있겠군요.
 
-[35] 화자 타입: DIRECTIVE
+[43] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
     대사: 두 사람은 그렇게, 세상에 없던 이름 하나를 함께 완성했다. 서류 위에 적힌 그 단어는, 그날 이전에는 어디에도 존재하지 않았던 이름이었다.
 
@@ -1461,116 +1569,120 @@ EndingID : a93c24a8-81c0-4211-ad46-97d3081a4b9d
 
 [5] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
-    대사: 그 혼란의 틈을 타, 소장은 조용히 뒷걸음질 쳤다. 문 앞에 이르러 그는 잠시 뒤엉킨 두 사람을 돌아보았다. 하고 싶은 말은 많았다. 자신이 누구인지, 무엇을 두려워했는지, 왜 도망칠 수밖에 없었는지. 하지만 서로에게만 쏟아지는 저 고성 속에서는, 그 무엇도 전해질 곳이 없다는 걸 그도 알고 있었다. 그는 끝내 아무 말도 남기지 못한 채, 비상구 너머로 조용히 사라졌다. 서로에게 정신이 팔린 두 사람은 그가 완전히 사라질 때까지도 알아채지 못했다.
+    대사: 팔을 뿌리치려는 힘은 갈수록 거세졌다. 숨겨 온 이야기를 꺼내려던 말은 고함에 묻혀 끝까지 이어지지 못했다.
 
 [6] 화자 타입: DIRECTIVE
+    담당 플레이어: 베일라
+    대사: 그 혼란의 틈을 타, 소장은 조용히 뒷걸음질 쳤다. 문 앞에 이르러 그는 잠시 뒤엉킨 두 사람을 돌아보았다. 하고 싶은 말은 많았다. 자신이 누구인지, 무엇을 두려워했는지, 왜 도망칠 수밖에 없었는지. 하지만 서로에게만 쏟아지는 저 고성 속에서는, 그 무엇도 전해질 곳이 없다는 걸 그도 알고 있었다. 그는 끝내 아무 말도 남기지 못한 채, 비상구 너머로 조용히 사라졌다. 서로에게 정신이 팔린 두 사람은 그가 완전히 사라질 때까지도 알아채지 못했다.
+
+[7] 화자 타입: DIRECTIVE
     담당 플레이어: 마커스
     대사: 몸싸움 끝에 나가떨어진 두 사람이 정신을 차렸을 때, 배양실에는 이미 아무도 없었다. 진짜 <span class="character-clay">클레이</span> 소장인지, 그의 복제 인간인지 끝내 확인할 기회조차 스스로 걷어차 버린 것이다. 서로에 대한 불신만이 남은 자리에서,
 
-[7] 화자 타입: PLAYER
+[8] 화자 타입: PLAYER
     화자: 마커스
     화자 표시 HTML: <span class="character-marcus">마커스</span>
     대사: 당신도 나를 못 믿었던 거군요.
 
-[8] 화자 타입: DIRECTIVE
+[9] 화자 타입: DIRECTIVE
     담당 플레이어: 마커스
     대사: <span class="character-veyla">베일라</span>는 아무 말도 하지 못했다.
 
-[9] 화자 타입: DIRECTIVE
+[10] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
     대사: 사건 발생 일주일 후, 정부의 특수 조사반은 <span class="emphasis">기록 보관실</span> 시체를 진짜 <span class="character-clay">클레이</span> 소장으로 확인했다는 짧은 통보만을 남겼다. 생존자의 행방은 끝내 밝혀지지 않았다. <span class="character-marcus">마커스</span>는 누나의 진범을 놓쳤다는 확신도, 은인을 지켰다는 위안도 얻지 못한 채 손끝의 떨림만을 안고 돌아갔다.
 
-[10] 화자 타입: DIRECTIVE
+[11] 화자 타입: DIRECTIVE
     담당 플레이어: 마커스
     대사: <span class="character-veyla">베일라</span> 역시 연인이 살았는지 죽었는지, 붙잡혔는지 도망쳤는지조차 알 길이 없었다. 서로를 믿지 못해 서로를 막아섰던 그 짧은 순간이, 두 사람 모두에게서 결말을 알 기회 자체를 영영 빼앗아버렸다.
 
-[11] 화자 타입: DIRECTIVE
+[12] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
     대사: 사건으로부터 한 달이 지난 어느 오후, <span class="character-veyla">베일라</span>의 휴대폰에 낯선 번호로 문자 한 통이 도착했다. "클레이 연구소 사건 최종 보고서, 당사자 확인 서명 요청." 정부 기록보관소에서 보내온, 지극히 사무적인 한 줄이었다.
 
-[12] 화자 타입: DIRECTIVE
+[13] 화자 타입: DIRECTIVE
     담당 플레이어: 마커스
     대사: 약속된 시각, 낡은 관공서 회의실 문을 열었을 때 그녀를 기다리고 있던 건 서류 뭉치와 함께 창가에 서 있는 <span class="character-marcus">마커스</span>였다. 두 사람은 잠시 말없이 서로를 바라보았다. 그날 이후 처음 마주하는 얼굴이었다.
 
-[13] 화자 타입: PLAYER
+[14] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
     대사: 와 계실 줄은 몰랐네요.
 
-[14] 화자 타입: DIRECTIVE
+[15] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
     대사: <span class="character-marcus">마커스</span>는 옅게 고개를 끄덕이며 맞은편 의자를 가리켰다.
 
-[15] 화자 타입: PLAYER
+[16] 화자 타입: PLAYER
     화자: 마커스
     화자 표시 HTML: <span class="character-marcus">마커스</span>
     대사: 뭐라고 적어야 할지 모르겠더군요. 복제 인간이라고 쓰자니 너무 건조하고, 실험체라고 쓰자니... 그건 아닌 것 같아서.
 
-[16] 화자 타입: PLAYER
+[17] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
     대사: 저도 그 칸 앞에서 한참 망설였어요.
 
-[17] 화자 타입: PLAYER
+[18] 화자 타입: PLAYER
     화자: 마커스
     화자 표시 HTML: <span class="character-marcus">마커스</span>
     대사: 사실 이 손끝 떨림, 유전병입니다. 누나가 그걸 고치려고 모든 걸 걸었죠.
 
-[18] 화자 타입: PLAYER
+[19] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
     대사: 지금은... 좀 어때요?
 
-[19] 화자 타입: PLAYER
+[20] 화자 타입: PLAYER
     화자: 마커스
     화자 표시 HTML: <span class="character-marcus">마커스</span>
     대사: 많이 나아졌습니다. 시설을 정리하던 정부 집행팀이, 클레이가 죽기 직전까지 매달렸던 연구 기록에서 결국 완성해낸 치료제를 찾아냈다더군요. 그 덕에 지금은 치료받고 있습니다.
 
-[20] 화자 타입: PLAYER
+[21] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
     대사: 다행이에요. 저도 하나 말할게요. 그 사람과 보낸 시간은, 그 사람이 누구였든 저한테는 진짜였어요.
 
-[21] 화자 타입: DIRECTIVE
+[22] 화자 타입: DIRECTIVE
     담당 플레이어: 마커스
     대사: 두 사람 사이에 있었던 일은 서로 굳이 캐묻지 않았다. 다만 그날 각자가 무엇을 지키려 했는지는, 이제 어렴풋이 알 것 같았다.
 
-[22] 화자 타입: PLAYER
+[23] 화자 타입: PLAYER
     화자: 마커스
     화자 표시 HTML: <span class="character-marcus">마커스</span>
     대사: 그래서, 이 칸에는 뭐라고 적을까요.
 
-[23] 화자 타입: PLAYER
+[24] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
     대사: 사실... 그 사람 정체를 알아내겠다고 온갖 자료를 뒤지던 시절이 있었어요. 그러다 어느 옛날 책에서 이런 단어를 봤죠. 자기와 똑같이 생긴 존재를 마주치면 불길한 일이 생긴다는, 그런 미신에서 나온 말이더라고요. '도플갱어'라고. 그때는 그냥 흥미로운 이야기 정도로만 여겼는데.
 
-[24] 화자 타입: PLAYER
+[25] 화자 타입: PLAYER
     화자: 마커스
     화자 표시 HTML: <span class="character-marcus">마커스</span>
     대사: 그리고 이쪽은... 만들어진 존재죠. 안드로이드처럼.
 
-[25] 화자 타입: PLAYER
+[26] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
     대사: 맞아요. 도플갱어랑, 안드로이드... 그 중간 어디쯤 아닐까요.
 
-[26] 화자 타입: PLAYER
+[27] 화자 타입: PLAYER
     화자: 마커스
     화자 표시 HTML: <span class="character-marcus">마커스</span>
     대사: 도플...
 
-[27] 화자 타입: PLAYER
+[28] 화자 타입: PLAYER
     화자: 베일라
     화자 표시 HTML: <span class="character-veyla">베일라</span>
     대사: ...로이드!
 
-[28] 화자 타입: PLAYER
+[29] 화자 타입: PLAYER
     화자: 마커스
     화자 표시 HTML: <span class="character-marcus">마커스</span>
     대사: 도플로이드. ...이제 이 칸을 채울 수 있겠군요.
 
-[29] 화자 타입: DIRECTIVE
+[30] 화자 타입: DIRECTIVE
     담당 플레이어: 베일라
     대사: 두 사람은 그렇게, 세상에 없던 이름 하나를 함께 완성했다. 서류 위에 적힌 그 단어는, 그날 이전에는 어디에도 존재하지 않았던 이름이었다.
 
