@@ -1,5 +1,5 @@
 @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
-@import url("https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Song+Myung&family=Nanum+Myeongjo:wght@400;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&display=swap");
 
 /* 
  * 조별과제 - 커스텀 테마 CSS
@@ -27,8 +27,9 @@
 
 /* 제목 스타일 */
 .story-content .section-title {
-    font-family: "Nanum Myeongjo", serif;
-    /* 한글 명조체 강조 */
+    /* 본문(Pretendard)을 그대로 물려받는다. 전에는 명조체를 썼는데 본문·선택지와 서체가 갈려
+       어색하다는 지적이 있어 맞췄다(2026-12-22). 종이 문서 소품(.document-page)과 작품 소개는
+       연출이라 명조를 그대로 둔다. */
     font-size: 1.15em;
     font-weight: 800;
     color: #ffd700;
@@ -42,7 +43,6 @@
 
 /* 소제목 스타일 */
 .story-content .subsection-title {
-    font-family: "Nanum Myeongjo", serif;
     font-size: 1.05em;
     font-weight: 700;
     color: #efefef;
@@ -229,7 +229,6 @@
 
 .story-content details.role-reveal .role-reveal-label {
     display: block;
-    font-family: "Nanum Myeongjo", serif;
     font-size: 0.85em;
     color: #d0d0d0;
     margin-bottom: 0.3em;
@@ -305,7 +304,6 @@
 }
 
 .story-content .role-notice .role-label {
-    font-family: "Nanum Myeongjo", serif;
     font-size: 0.85em;
     color: #ff6b6b;
     margin-bottom: 0.5rem;
