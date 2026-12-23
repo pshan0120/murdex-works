@@ -10,7 +10,7 @@ RoleID : c9189b82-8c13-4801-8ded-27b6677dab21
     <li>정보통계학과 4학년 19학번</li>
     <li>운동으로 다져진 체격과 단정한 외모, 어딘지 모를 귀티와 여유가 흐름</li>
     <li>몸에 밴 매너와 구김살 없는 친절한 성격</li>
-    <li>성적이 좋아 팀원들이 믿고 따름</li>
+    
   </ul>
 </div>
 
@@ -49,7 +49,7 @@ RoleID : c9189b82-8c13-4801-8ded-27b6677dab21
   <section class="content-section">
     <div class="section-title">캐릭터 배경</div>
     <div class="theme-song-section">
-      <p class="theme-song-tip">아래 테마곡을 재생한 상태로 아래 내용을 읽어보세요. 몰입감이 더욱 높아집니다!</p>
+      <p class="theme-song-tip">아래 테마곡을 재생하면서 읽어보세요. 몰입감이 더욱 높아집니다!</p>
       <p class="theme-song-warning"><strong>주의:</strong> 음악이 밖으로 새어나가면 정체를 들킬 수 있습니다! 반드시 주변에 아무도 없을 때나 이어폰을 착용하고 재생하세요.</p>
       <iframe width="100%" height="250" src="https://www.youtube.com/embed/QKRTEpvIjWo?si=z8dkttxLETJCd1dK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
@@ -89,7 +89,7 @@ RoleID : c9189b82-8c13-4801-8ded-27b6677dab21
     <p>그 판단에는 분노가 섞여 있었습니다. 상처가 깊을수록 확신도 굳어졌습니다.</p>
     <p>그해 가을, 컴공과 전공필수 과목 '창의적 설계'. 당신은 일부러 그 수업을 신청했습니다. <span class="emphasis">타 학과 소속으로, 굳이 필요하지도 않은 과목이었습니다.</span></p>
     <p>조별과제로 바뀌었을 때, 당신은 강의실을 한 번 훑어본 뒤 자연스럽게 자리를 옮겼습니다. 눈에 띄지 않게, 하지만 분명히. <span class="character-han">한세린</span>의 근처로.</p>
-    <p>조장을 정해야 하는 순간이 왔습니다. 당신은 잠시 침묵을 지킨 뒤, 필요하다면 자신이 맡겠다고 나섰습니다. 역할 정리와 일정 관리 이야기를 차분히 꺼냈습니다. 다른 학생들은 그 제안에 고개를 끄덕였습니다.</p>
+    <p>조장을 정해야 하는 순간이 왔습니다. 당신은 잠시 침묵을 지킨 뒤, 필요하다면 직접 맡겠다고 나섰습니다. 역할 정리와 일정 관리 이야기를 차분히 꺼냈습니다. 다른 학생들은 그 제안에 고개를 끄덕였습니다.</p>
     <p>그렇게 당신은 조장이 되었습니다. 크게 튀지 않았지만, 신뢰를 얻기에는 충분한 태도였습니다.</p>
     <p>하지만 당신의 진짜 이유는 달랐습니다.</p>
     <p>조장이 되면 팀을 짜고 역할을 맡길 수 있다. 누가 사람들 앞에 서게 될지도 그 자리에서 정해진다.</p>
@@ -142,10 +142,6 @@ RoleID : c9189b82-8c13-4801-8ded-27b6677dab21
 
   <section class="content-section">
     <div class="section-title">인물 간 관계 및 말투</div>
-    <div class="subsection-title">추천 말투</div>
-    <p class="guide-text" style="margin-bottom: 0.3em">꼭 따르지 않아도 됩니다. 하지만 이렇게 말해 보면 롤플레잉이 더 재미있을 거예요.</p>
-    <p style="margin-top: 0">'~습니다', '~습니까'로 끝맺는 <span class="emphasis">다나까 말투</span>. 동갑인 <span class="character-han">한세린</span>에게만은 편하게 반말을 씁니다. 예) '알겠습니다. 제가 정리해 보겠습니다.'</p>
-
     <div class="subsection-title">
       <span class="character-han">한세린에 대해</span>
     </div>
@@ -155,13 +151,33 @@ RoleID : c9189b82-8c13-4801-8ded-27b6677dab21
     <div class="subsection-title">
       <span class="character-choi">최도윤에 대해</span>
     </div>
-    <p>컴공과 후배. 특별히 나쁜 감정은 없고, 그냥 조용하고 무해한 사람으로 봅니다. 조별과제를 진행하는 데 필요한 한 명일 뿐입니다. 이번 일에 대해서는 모르는 것 같아 보이지만, 혹시 모르니 주의 깊게 관찰해야 합니다.</p>
+    <p>컴공과 후배. 특별히 나쁜 감정은 없고, 그냥 조용하고 무해한 사람으로 봅니다. 조별과제를 진행하는 데 필요한 한 명일 뿐입니다. 이번 일은 모르는 것 같지만, 혹시 모르니 주의 깊게 관찰해야 합니다.</p>
     <p><strong>말투</strong>: 후배 존대, 친절함. 책임감 있는 선배로서 자연스럽게 대합니다.</p>
 
     <div class="subsection-title">
       <span class="character-hwang">황기순에 대해</span>
     </div>
-    <p>수학과 선배. 조용하고 말수가 적은 편입니다. PPT나 문서 정리에는 능숙해 보이지만, 앞에 나서는 것을 좋아하지 않는 타입. 이번 일에 대해서는 모르는 것 같아 보이지만, 모든 가능성을 열어두고 있어야 합니다.</p>
+    <p>수학과 선배. 조용하고 말수가 적은 편입니다. PPT나 문서 정리에는 능숙해 보이지만, 앞에 나서는 것을 좋아하지 않는 타입. 이번 일은 모르는 것 같지만, 모든 가능성을 열어두고 있어야 합니다.</p>
     <p><strong>말투</strong>: 선배 존대, 사무적임. 필요한 만큼만 대화하고 불필요한 대화는 피합니다.</p>
+  </section>
+  <section class="content-section">
+    <details>
+      <summary>
+        초심자를 위한 플레잉 팁
+        <span class="toggle-wrapper">
+          <span class="toggle-text"></span>
+          <span class="toggle-icon">▼</span>
+        </span>
+      </summary>
+      <div class="collapsible-content">
+        <ul class="goal-list">
+          <li>당신에게 가장 위험한 시간은 <span class="emphasis">17시 40분부터 18시 20분까지</span>입니다. 사다리를 타고 강의실에 들어가 발표자 노트를 지우고 다시 내려와 사다리를 치울 때까지, 그 40분을 증명해 줄 사람은 아무도 없습니다. 조사가 시작되면 이 시간에 어디에 있었는지 반드시 질문을 받게 됩니다.</li>
+          <li>게임이 시작되기 전에 이 40분을 무엇으로 채울지 미리 정해 두십시오. 추궁당하는 자리에서 급히 지어내면 말이 흔들립니다. 한 번 어긋난 진술은 끝까지 따라다닙니다.</li>
+          <li>혼자 있었던 일로 꾸미는 편이 안전합니다. 편의점에 들렀다거나 정류장에서 버스를 기다렸다는 식이면 충분합니다. 다른 조원이나 이름이 오르내리는 사람을 끌어들이면 그 자리에서 사실이 아님이 드러날 수 있습니다.</li>
+          <li>운동화에 묻은 진흙처럼 몸에 남은 흔적까지 설명할 수 있는 이야기라면 더 좋습니다. 질문이 들어왔을 때 덧붙이지 말고 처음 한 말을 그대로 반복하십시오.</li>
+          <li>18시 20분 이후의 행적은 사실대로 말해도 괜찮습니다. <span class="character-han">한세린</span>을 만난 일이나 화장실에 들른 일은 다른 사람도 알고 있을 수 있습니다. 거짓은 앞의 40분에만 두고 나머지를 사실로 채우면 훨씬 덜 들킵니다.</li>
+        </ul>
+      </div>
+    </details>
   </section>
 </div>

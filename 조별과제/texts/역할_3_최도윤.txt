@@ -9,7 +9,7 @@ RoleID : 5e4c365f-84cc-4350-9468-a47712f960c9
   <ul>
     <li>컴퓨터공학과 3학년 20학번</li>
     <li>최근 모든 수업에서 만점을 받은 것으로 알려짐</li>
-    <li>조용하고 침착한 성격</li>
+    
     <li>친구 없이 혼자 다니는 편</li>
   </ul>
 </div>
@@ -49,7 +49,7 @@ RoleID : 5e4c365f-84cc-4350-9468-a47712f960c9
   <section class="content-section">
     <div class="section-title">캐릭터 배경</div>
     <div class="theme-song-section">
-      <p class="theme-song-tip">아래 테마곡을 재생한 상태로 아래 내용을 읽어보세요. 몰입감이 더욱 높아집니다!</p>
+      <p class="theme-song-tip">아래 테마곡을 재생하면서 읽어보세요. 몰입감이 더욱 높아집니다!</p>
       <p class="theme-song-warning"><strong>주의:</strong> 음악이 밖으로 새어나가면 정체를 들킬 수 있습니다! 반드시 주변에 아무도 없을 때나 이어폰을 착용하고 재생하세요.</p>
       <iframe width="100%" height="250" src="https://www.youtube.com/embed/D3-KqKaoI1E?si=9gpN2DRRU8ndT-NU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
@@ -65,7 +65,7 @@ RoleID : 5e4c365f-84cc-4350-9468-a47712f960c9
     </details>
 
     <p>당신은 언제나 <span class="emphasis">눈에 띄지 않는 학생</span>이었습니다. 강의실 맨 앞도, 맨 뒤도 아닌 애매한 자리에 앉아 조용히 노트를 폈습니다. 질문을 던지기보다 답을 정리하는 쪽을 택했습니다. 친구들과 어울려 웃고 떠드는 일보다는 혼자 있는 시간이 훨씬 편했습니다.</p>
-    <p>입학 초기의 성적은 평범했습니다. 평균학점 3점대 초반. 세상에는 자신보다 훨씬 쉽게 잘해내는 사람들이 있다는 사실을 일찍 깨달은 학생이었습니다. 그런 사람들 중 하나가 바로 <span class="character-han">한세린</span>이었습니다. OT에서 처음 본 그녀는 화려했고, 자신감이 넘쳤습니다. 당신은 단번에 알았습니다. 자신은 저런 사람에게 쉽게 다가갈 수 없겠구나. 하지만 이상하게도 <span class="character-han">한세린</span>이 강의실에 들어오면 당신의 시선은 늘 그쪽으로 향했습니다. 타 과 여학생을 자퇴하게 만들었다는 소문이 돌 때도, 당신은 그저 질투하는 사람들이 퍼뜨린 헛소리일 것이라 여겼습니다. 다가가기 어렵다고 생각하면서도, 그녀를 향한 동경과 남몰래 품은 호감은 쉽게 사그라들지 않았습니다.</p>
+    <p>입학 초기의 성적은 평범했습니다. 평균학점 3점대 초반. 세상에는 당신보다 훨씬 쉽게 잘해내는 사람들이 있다는 것을 일찍 깨달았습니다. 그런 사람 가운데 하나가 바로 <span class="character-han">한세린</span>이었습니다. OT에서 처음 본 그녀는 화려했고, 자신감이 넘쳤습니다. 당신은 단번에 알았습니다. 나는 저런 사람에게 쉽게 다가갈 수 없겠구나. 하지만 이상하게도 <span class="character-han">한세린</span>이 강의실에 들어오면 당신의 시선은 늘 그쪽으로 향했습니다. 타 과 여학생을 자퇴하게 만들었다는 소문이 돌 때도, 당신은 그저 질투하는 사람들이 퍼뜨린 헛소리일 것이라 여겼습니다. 다가가기 어렵다고 생각하면서도, 그녀를 향한 동경과 남몰래 품은 호감은 쉽게 사그라들지 않았습니다.</p>
     <p>
       <span class="quote-box compact"> "잘난 사람이 좋아." </span>
     </p>
@@ -110,10 +110,6 @@ RoleID : 5e4c365f-84cc-4350-9468-a47712f960c9
 
   <section class="content-section">
     <div class="section-title">인물 간 관계 및 말투</div>
-    <div class="subsection-title">추천 말투</div>
-    <p class="guide-text" style="margin-bottom: 0.3em">꼭 따르지 않아도 됩니다. 하지만 이렇게 말해 보면 롤플레잉이 더 재미있을 거예요.</p>
-    <p style="margin-top: 0"><span class="emphasis">영어 단어를 섞어 쓰는 말투</span>. 문장 전체보다 단어 몇 개만 슬쩍 섞는 편이 더 그럴듯합니다. 예) '저는 세린 선배 very 신뢰해요.'</p>
-
     <div class="subsection-title">
       <span class="character-lee">이준서에 대해</span>
     </div>
@@ -131,19 +127,5 @@ RoleID : 5e4c365f-84cc-4350-9468-a47712f960c9
     </div>
     <p>수학과 선배. 조용하고 말수가 적은 편입니다. PPT나 문서 정리에는 능숙해 보이지만, 앞에 나서는 것을 좋아하지 않는 타입. 특별히 나쁜 감정은 없고, 그냥 조용한 선배로 봅니다. 이번 일과는 관련이 없어 보이지만, 모든 가능성을 열어두고 있어야 합니다.</p>
     <p><strong>말투</strong>: 예의상 존대. 특별한 감정 없이 선배로서 예의를 지킵니다.</p>
-  </section>
-</div>
-
-10. 단계별 역할 지침
-[자료조사] (단계_4)
-<div class="story-content">
-  <section class="content-section">
-    <div class="section-title">추가 정보 - 사라진 USB</div>
-    <p class="guide-text">
-      조금 전까지 오간 이야기를 되짚다가, 학생휴게실에서 USB를 잃어버렸다는 것을 깨닫습니다.
-    </p>
-    <ul class="goal-list">
-      <li><strong>USB 발각 대비</strong>: 백업이 있느냐는 말이 오갈 때 주머니를 더듬어 보고 알았습니다. 늘 들어 있던 USB가 없습니다. 마지막으로 만진 것은 학생휴게실 소파에 앉았을 때입니다. 겉면에 아무 표시도 없지만 PC에 꽂아 보면 '세린선배' 폴더와 당신이 대신 만들어 준 과제 파일들이 그대로 보입니다. 누군가 그 USB를 들고 와 캐묻기 시작하면 어떻게 둘러댈지 미리 정해 두어야 합니다.</li>
-    </ul>
   </section>
 </div>

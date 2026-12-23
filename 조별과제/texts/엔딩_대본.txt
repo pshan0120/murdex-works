@@ -1,4 +1,4 @@
-﻿※ 엔딩 대본화 작업 모음. works/조별과제/texts/엔딩.txt 의 서술형 엔딩을 대본 형식으로 옮겨 순서대로 모아둡니다.
+※ 엔딩 대본화 작업 모음. works/조별과제/texts/엔딩.txt 의 서술형 엔딩을 대본 형식으로 옮겨 순서대로 모아둡니다.
 ※ 원문(서술형)은 엔딩.txt 와 story_ending.ending_story 에 그대로 남아 있습니다. story_ending.display_type 을 SCRIPT 로 두면 이 대본이, NARRATIVE 로 되돌리면 원래 글이 표시됩니다.
 ※ 변환 규칙
    - 큰따옴표 대사는 PLAYER 줄로 올리고 감싼 따옴표만 제거합니다. 본문은 그대로 둡니다.
@@ -41,7 +41,7 @@ EndingID : 19743242-b5c6-4910-8ea9-d9c7ec833310
 
 [3] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: 죄송합니다. 사실... 제가 다 지웠어요.
 
 [4] 화자 타입: DIRECTIVE
@@ -50,7 +50,7 @@ EndingID : 19743242-b5c6-4910-8ea9-d9c7ec833310
 
 [5] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: <span class="highlight">지혜</span>가 떠난 게 <span class="character-han">세린</span>이 너 때문이라고 생각했어. 그래서 너를 망가뜨리는 게 내 유일한 복수라고 믿었어. 아까 다시 만들자고 했던 건... 그렇게라도 해서 내 죄책감을 씻고 싶었던 이기심이었어요. 하지만 여러분의 필사적인 얼굴을 보면서 깨달았어요. 복수로는 아무것도 채워지지 않는다는 걸. 제 비겁한 증오 때문에 여러분의 노력을 짓밟아서 정말 죄송합니다.
 
 [6] 화자 타입: DIRECTIVE
@@ -59,12 +59,12 @@ EndingID : 19743242-b5c6-4910-8ea9-d9c7ec833310
 
 [7] 화자 타입: PLAYER
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 아니, <span class="character-lee">준서</span>야. 네 말이 맞아. 나도 알고 있었어.
 
 [8] 화자 타입: PLAYER
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: <span class="highlight">지혜</span>에 대한 추악한 소문을 내가 은근히 퍼뜨리고 즐겼다는 거. 내가 세상의 주인공이 되고 싶어서, 네가 상처받는 걸 알면서도 방관했어. 그리고... <span class="highlight">지혜</span>가 떠난 뒤에도 나랑은 상관없는 일이라며 철저히 외면했어. 범인은 너일지 몰라도, 너를 그렇게 만든 건 나였어. 내가 미안해, 정말로.
 
 [9] 화자 타입: DIRECTIVE
@@ -73,12 +73,12 @@ EndingID : 19743242-b5c6-4910-8ea9-d9c7ec833310
 
 [10] 화자 타입: PLAYER
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: ...아니, 진짜 시작은 나였어.
 
 [11] 화자 타입: PLAYER
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: 군대 있을 때, 사람들의 관심을 한 몸에 받고 싶어서 인트라넷에 <span class="highlight">지혜</span> 씨에 대한 글을 썼던 사람... 바로 나야. 자극적으로 살을 붙이고 소설처럼 꾸며냈지. 그게 어떻게 한 사람의 인생을 망쳐버릴지 생각도 안 하고. 그 더러운 소문을 처음 만든 게 나였어. <span class="character-lee">준서</span>야, 그리고 <span class="character-han">세린</span>아... 나를 죽도록 미워해도 좋아.
 
 [12] 화자 타입: DIRECTIVE
@@ -87,17 +87,17 @@ EndingID : 19743242-b5c6-4910-8ea9-d9c7ec833310
 
 [13] 화자 타입: PLAYER
     화자: 최도윤
-    화자 표시 HTML: <span class="character-choi">최도윤</span>
+    화자 표시 HTML: <span class="character-choi">모범생 최도윤</span>
     대사: 저도... 모두를 속였습니다.
 
 [14] 화자 타입: PLAYER
     화자: 최도윤
-    화자 표시 HTML: <span class="character-choi">최도윤</span>
+    화자 표시 HTML: <span class="character-choi">모범생 최도윤</span>
     대사: 제가 조사한 자료들, 사실 AI로 만든 가짜였습니다. 저는 실력도 없으면서 선배님들에게 인정만 받고 싶어 한 겁쟁이였습니다. 그리고... 사실 저는 이번 과제뿐만 아니라 지난 학기부터 계속 AI를 사용해왔어요. 이대로 발표가 성공했더라도 저는 평생 가짜로 남았을 겁니다. 저의 이 잘못도 고백하고 싶습니다.
 
 [15] 화자 타입: PLAYER  [신규]
     화자: 최도윤
-    화자 표시 HTML: <span class="character-choi">최도윤</span>
+    화자 표시 HTML: <span class="character-choi">모범생 최도윤</span>
     대사: 그리고 하나 더 있습니다. 지난 두 학기 동안 <span class="character-han">세린</span> 선배 과제를 제가 대신 했어요. 그것도 전부 AI로 만든 거였습니다.
 
 [16] 화자 타입: DIRECTIVE  [신규]
@@ -106,12 +106,12 @@ EndingID : 19743242-b5c6-4910-8ea9-d9c7ec833310
 
 [17] 화자 타입: PLAYER  [신규]
     화자: 최도윤
-    화자 표시 HTML: <span class="character-choi">최도윤</span>
+    화자 표시 HTML: <span class="character-choi">모범생 최도윤</span>
     대사: 부탁받으신 적 없다고 하실 거죠. 맞습니다. 제가 하겠다고 한 거예요. 그러니까 그건 선배 잘못이 아닙니다. 다만 제가 왜 그랬는지는, 선배도 알고 계셨잖아요.
 
 [18] 화자 타입: PLAYER  [신규]
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: ...알고 있었어. 알면서 그냥 뒀어. 그게 편했으니까. 미안해, <span class="character-choi">도윤</span>아.
 
 [19] 화자 타입: DIRECTIVE
@@ -124,22 +124,22 @@ EndingID : 19743242-b5c6-4910-8ea9-d9c7ec833310
 
 [21] 화자 타입: PLAYER
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: 나 사실 백업본 있어. 처음엔 이걸 미끼로 <span class="character-han">세린</span>이 환심이나 사보려 했지만... 이제 그런 비겁한 짓은 안 할래. 근데 <span class="character-choi">도윤</span>아, 네 말대로 이거 그냥 쓰지 말자. 우리 진짜 실력으로 고쳐보자. 나도 밤새는 건 자신 있거든.
 
 [22] 화자 타입: PLAYER  [신규]
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: (USB를 노트북에 꽂으며) 복원은 됐어. 근데 이거 그대로 내지는 말자.
 
 [23] 화자 타입: PLAYER  [신규]
     화자: 최도윤
-    화자 표시 HTML: <span class="character-choi">최도윤</span>
+    화자 표시 HTML: <span class="character-choi">모범생 최도윤</span>
     대사: 네. 어차피 제가 쓴 것처럼 보이는 문장이 하나도 없더라고요. 처음부터 제 말로 다시 쓰겠습니다.
 
 [24] 화자 타입: PLAYER  [신규]
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 발표자 노트도 내가 다시 쓸게. 이번엔 내 목소리로.
 
 [25] 화자 타입: DIRECTIVE
@@ -203,12 +203,12 @@ EndingID : 601269bd-7994-41a4-9ad7-a2a3607bc5bf
 
 [3] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: 죄송합니다. 사실... 제가 다 지웠어요.
 
 [4] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: <span class="highlight">지혜</span>가 떠난 게 <span class="character-han">세린</span>이 너 때문이라고 생각했어. 그래서 너를 망가뜨리는 게 내 유일한 복수라고 믿었어. 모두에게 정말 죄송합니다.
 
 [5] 화자 타입: DIRECTIVE
@@ -217,7 +217,7 @@ EndingID : 601269bd-7994-41a4-9ad7-a2a3607bc5bf
 
 [6] 화자 타입: PLAYER
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 아니야, <span class="character-lee">준서</span>야. 나도 알고 있었어. <span class="highlight">지혜</span>에 대한 추악한 소문을 내가 은근히 퍼뜨리고 즐겼다는 거. 그리고... <span class="highlight">지혜</span>가 떠난 뒤에도 나랑은 상관없는 일이라며 철저히 외면했어. 내가 미안해, 정말로.
 
 [7] 화자 타입: DIRECTIVE
@@ -226,7 +226,7 @@ EndingID : 601269bd-7994-41a4-9ad7-a2a3607bc5bf
 
 [8] 화자 타입: PLAYER
     화자: 최도윤
-    화자 표시 HTML: <span class="character-choi">최도윤</span>
+    화자 표시 HTML: <span class="character-choi">모범생 최도윤</span>
     대사: 저도... 모두를 속였습니다. 제가 조사한 자료들, 사실 AI로 만든 가짜였습니다. 그리고... 사실 저는 이번 과제뿐만 아니라 지난 학기부터 계속 AI를 사용해왔어요. 저는 실력도 없으면서 선배님들에게 인정만 받고 싶어 한 겁쟁이였습니다. 저의 이 잘못도 고백하고 싶습니다.
 
 [9] 화자 타입: DIRECTIVE
@@ -239,12 +239,12 @@ EndingID : 601269bd-7994-41a4-9ad7-a2a3607bc5bf
 
 [11] 화자 타입: PLAYER
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: 다들 참 감동적이네. 눈물 없인 못 보겠어.
 
 [12] 화자 타입: PLAYER
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: 그런데 말이야, 다들 잊은 게 있는 것 같네. 나한테 백업본이 있거든. 너희들의 그 고귀한 속죄가 학점까지 구해주지는 않잖아? 안 그래?
 
 [13] 화자 타입: DIRECTIVE
@@ -253,7 +253,7 @@ EndingID : 601269bd-7994-41a4-9ad7-a2a3607bc5bf
 
 [14] 화자 타입: PLAYER
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: 내가 이 자료 내놓으면 나랑 정식으로 데이트 한 번 해줄 거야? 아니면 이번 과제 기여도에서 내 이름을 맨 앞으로 해주든가. 난 '거래'가 아니면 안 움직이는 사람이거든. 자, 선택해.
 
 [15] 화자 타입: DIRECTIVE
@@ -262,7 +262,7 @@ EndingID : 601269bd-7994-41a4-9ad7-a2a3607bc5bf
 
 [16] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: 필요 없어, 그 자료. 그런 비열한 조건으로 얻은 백업본으로 구걸하는 학점 따위, 우리 중 누구도 바라지 않아. 그런 더러운 결과물로 졸업하고 싶지도 않고.
 
 [17] 화자 타입: DIRECTIVE
@@ -271,17 +271,17 @@ EndingID : 601269bd-7994-41a4-9ad7-a2a3607bc5bf
 
 [18] 화자 타입: PLAYER
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: 뭐? 지금 제정신이야? 발표가 내일 아침인데! 이 자료 없으면 너희 다 F야! 학사경고라고!
 
 [19] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: 다시 만들면 돼.
 
 [20] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: <span class="character-choi">도윤</span> 씨, 지금부터라도 진짜 실력으로 다시 짜봐요. 부족해도 괜찮아요. <span class="character-han">세린</span>아, 너도 발표자 노트 정직하게 다시 쓰자. 내가 옆에서 밤새도록 도울게. 우리 셋이서 해보자.
 
 [21] 화자 타입: DIRECTIVE
@@ -348,12 +348,12 @@ EndingID : a6566dcf-e781-477b-a42b-4344c9d5278e
 
 [3] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: 죄송합니다. 사실... 제가 다 지웠어요.
 
 [4] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: <span class="highlight">지혜</span>가 떠난 게 <span class="character-han">세린</span>이 너 때문이라고 생각했어. 그래서 너를 망가뜨리는 게 내 유일한 복수라고 믿었어. 모두에게 정말 죄송합니다.
 
 [5] 화자 타입: DIRECTIVE
@@ -362,12 +362,12 @@ EndingID : a6566dcf-e781-477b-a42b-4344c9d5278e
 
 [6] 화자 타입: PLAYER
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 나도 알고 있었어. <span class="highlight">지혜</span>에 대한 추악한 소문을 내가 은근히 퍼뜨리고 즐겼다는 거. 그리고... <span class="highlight">지혜</span>가 떠난 뒤에도 나랑은 상관없는 일이라며 철저히 외면했어. 내가 미안해, 정말로.
 
 [7] 화자 타입: PLAYER
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: <span class="character-lee">준서</span>야, <span class="character-han">세린</span>아... 다들 그렇게 솔직하게 말해줘서 정말 고마워.
 
 [8] 화자 타입: DIRECTIVE
@@ -376,7 +376,7 @@ EndingID : a6566dcf-e781-477b-a42b-4344c9d5278e
 
 [9] 화자 타입: PLAYER
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: 사실 나 백업본 있었어. 처음엔 <span class="character-han">세린</span>이 너랑 데이트라도 해보려고 추잡하게 굴었는데... 다들 이렇게 밑바닥까지 보여주니까 내 자신이 너무 초라해지네. 여기, 아무 조건 없이 줄게. 이걸로 당장 내일 발표 잘 마무리해 보자.
 
 [10] 화자 타입: DIRECTIVE
@@ -385,12 +385,12 @@ EndingID : a6566dcf-e781-477b-a42b-4344c9d5278e
 
 [11] 화자 타입: PLAYER  [신규]
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 살았다... 진짜 살았어.
 
 [12] 화자 타입: PLAYER  [신규]
     화자: 최도윤
-    화자 표시 HTML: <span class="character-choi">최도윤</span>
+    화자 표시 HTML: <span class="character-choi">모범생 최도윤</span>
     대사: 선배님들 먼저 들어가세요. 저는 정리 좀 하고 가겠습니다.
 
 [13] 화자 타입: DIRECTIVE
@@ -420,7 +420,7 @@ EndingID : a6566dcf-e781-477b-a42b-4344c9d5278e
 
 [19] 화자 타입: PLAYER
     화자: 최도윤
-    화자 표시 HTML: <span class="character-choi">최도윤</span>
+    화자 표시 HTML: <span class="character-choi">모범생 최도윤</span>
     대사: 어떻게 이런 일이... 제가 분명 다 확인했는데...
 
 [20] 화자 타입: DIRECTIVE
@@ -475,12 +475,12 @@ EndingID : 999c3163-70ab-48ce-9aae-00841a807a27
 
 [2] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: 죄송합니다. 사실... 제가 다 지웠어요.
 
 [3] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: <span class="highlight">지혜</span>가 떠난 게 <span class="character-han">세린</span>이 너 때문이라고 생각했어. 그래서 너를 망가뜨리는 게 내 유일한 복수라고 믿었어. 모두에게 정말 죄송합니다.
 
 [4] 화자 타입: DIRECTIVE
@@ -489,7 +489,7 @@ EndingID : 999c3163-70ab-48ce-9aae-00841a807a27
 
 [5] 화자 타입: PLAYER
     화자: 최도윤
-    화자 표시 HTML: <span class="character-choi">최도윤</span>
+    화자 표시 HTML: <span class="character-choi">모범생 최도윤</span>
     대사: 저도... 모두를 속였습니다. 제가 조사한 자료들, 사실 AI로 만든 가짜였습니다. 그리고... 사실 저는 이번 과제뿐만 아니라 지난 학기부터 계속 AI를 사용해왔어요. 저는 실력도 없으면서 선배님들에게 인정만 받고 싶어 한 겁쟁이였습니다. 저의 이 잘못도 고백하고 싶습니다.
 
 [6] 화자 타입: DIRECTIVE
@@ -506,7 +506,7 @@ EndingID : 999c3163-70ab-48ce-9aae-00841a807a27
 
 [9] 화자 타입: PLAYER
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: <span class="character-lee">준서</span>야... 네 마음 이제 다 알 것 같아. <span class="highlight">지혜</span> 때문에 그렇게 힘들었구나.
 
 [10] 화자 타입: DIRECTIVE
@@ -515,7 +515,7 @@ EndingID : 999c3163-70ab-48ce-9aae-00841a807a27
 
 [11] 화자 타입: PLAYER  [신규]
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: <span class="character-lee">준서</span>야, 이번 학기는 그냥 놓아주자. 무리해서 뭐 해. 다음 학기에 재수강하면 되잖아. 내가 옆에 있어 줄게.
 
 [12] 화자 타입: DIRECTIVE  [신규]
@@ -528,12 +528,12 @@ EndingID : 999c3163-70ab-48ce-9aae-00841a807a27
 
 [14] 화자 타입: PLAYER
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: 가짜 천재였어? 실망이네, <span class="character-choi">도윤</span>아. 내가 네 그 매끈한 문장들 보면서 얼마나 자괴감을 느꼈는데, 그게 다 기계가 쓴 거였다니.
 
 [15] 화자 타입: PLAYER  [신규]
     화자: 최도윤
-    화자 표시 HTML: <span class="character-choi">최도윤</span>
+    화자 표시 HTML: <span class="character-choi">모범생 최도윤</span>
     대사: ...맞습니다. 변명하지 않겠습니다.
 
 [16] 화자 타입: DIRECTIVE
@@ -597,12 +597,12 @@ EndingID : c34c5a5f-5324-4ef2-b052-30eade2e348f
 
 [2] 화자 타입: PLAYER
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 미안해, 얘들아.
 
 [3] 화자 타입: PLAYER
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: <span class="highlight">지혜</span>에 대한 추악한 소문을 내가 은근히 퍼뜨리고 즐겼다는 거. 그리고... <span class="highlight">지혜</span>가 떠난 뒤에도 나랑은 상관없는 일이라며 철저히 외면했어. 내가 너무 못됐었어.
 
 [4] 화자 타입: DIRECTIVE
@@ -611,7 +611,7 @@ EndingID : c34c5a5f-5324-4ef2-b052-30eade2e348f
 
 [5] 화자 타입: PLAYER
     화자: 최도윤
-    화자 표시 HTML: <span class="character-choi">최도윤</span>
+    화자 표시 HTML: <span class="character-choi">모범생 최도윤</span>
     대사: 저도... 모두를 속였습니다. 제가 조사한 자료들, 사실 AI로 만든 가짜였습니다. 그리고... 사실 저는 이번 과제뿐만 아니라 지난 학기부터 계속 AI를 사용해왔어요. 저는 실력도 없으면서 선배님들에게 인정만 받고 싶어 한 겁쟁이였습니다. 저의 이 잘못도 고백하고 싶습니다.
 
 [6] 화자 타입: DIRECTIVE
@@ -620,12 +620,12 @@ EndingID : c34c5a5f-5324-4ef2-b052-30eade2e348f
 
 [7] 화자 타입: PLAYER
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: 사실 나 백업본 있었어. 처음엔 이걸 미끼로 <span class="character-han">세린</span>이 환심이나 사보려 했지만... 이제 그런 비겁한 짓은 안 할래. 그리고... 나도 고백할 게 있어. 군대 있을 때, 사람들의 관심을 한 몸에 받고 싶어서 인트라넷에 <span class="highlight">지혜</span> 씨에 대한 글을 썼던 사람... 바로 나야. 그게 어떻게 한 사람의 인생을 망쳐버릴지 생각도 안 하고.
 
 [8] 화자 타입: PLAYER
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: 우리, 이제라도 정말 제대로 해보자. 학점보다 우리가 정직해졌다는 게 더 중요하잖아.
 
 [9] 화자 타입: DIRECTIVE
@@ -638,7 +638,7 @@ EndingID : c34c5a5f-5324-4ef2-b052-30eade2e348f
 
 [11] 화자 타입: PLAYER
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 네가 우리를 믿어줘서 여기까지 올 수 있었어.
 
 [12] 화자 타입: DIRECTIVE
@@ -647,7 +647,7 @@ EndingID : c34c5a5f-5324-4ef2-b052-30eade2e348f
 
 [13] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: 고마워요, 다들. 여러분의 용기가 오히려 저를 부끄럽게 만드네요. 자, <span class="character-hwang">기순</span> 선배님이 준 보물 같은 자료로 완벽하게 마무리해 봐요. 제가 끝까지 여러분을 책임질게요.
 
 [14] 화자 타입: DIRECTIVE
@@ -709,12 +709,12 @@ EndingID : 2cb1f654-0d3a-455b-a7a3-e1788e883c82
 
 [3] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: 죄송합니다. 사실... 제가 다 지웠어요.
 
 [4] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: <span class="highlight">지혜</span>가 떠난 게 <span class="character-han">세린</span>이 너 때문이라고 생각했어. 그래서 너를 망가뜨리는 게 내 유일한 복수라고 믿었어. 모두에게 정말 죄송합니다.
 
 [5] 화자 타입: DIRECTIVE
@@ -723,7 +723,7 @@ EndingID : 2cb1f654-0d3a-455b-a7a3-e1788e883c82
 
 [6] 화자 타입: PLAYER
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 나도 알고 있었어. <span class="highlight">지혜</span>에 대한 추악한 소문을 내가 은근히 퍼뜨리고 즐겼다는 거. 그리고... <span class="highlight">지혜</span>가 떠난 뒤에도 나랑은 상관없는 일이라며 철저히 외면했어. 내가 미안해, 정말로.
 
 [7] 화자 타입: DIRECTIVE
@@ -732,12 +732,12 @@ EndingID : 2cb1f654-0d3a-455b-a7a3-e1788e883c82
 
 [8] 화자 타입: PLAYER  [신규]
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: 지금부터라도 다시 만들자. 남은 시간만큼은 정직하게 가자.
 
 [9] 화자 타입: PLAYER  [신규]
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 그래. 발표자 노트는 내가 처음부터 다시 쓸게.
 
 [10] 화자 타입: DIRECTIVE
@@ -774,7 +774,7 @@ EndingID : 2cb1f654-0d3a-455b-a7a3-e1788e883c82
 
 [18] 화자 타입: PLAYER  [신규]
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 없어... 또 없어졌어. 우리 밤새 뭐 한 거야?
 
 [19] 화자 타입: DIRECTIVE
@@ -837,12 +837,12 @@ EndingID : a4c223d1-4c8c-45a5-9e6f-6aa874232ed7
 
 [2] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: 죄송합니다. 사실... 제가 다 지웠어요.
 
 [3] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: <span class="highlight">지혜</span>가 떠난 게 <span class="character-han">세린</span>이 너 때문이라고 생각했어. 그래서 너를 망가뜨리는 게 내 유일한 복수라고 믿었어. 모두에게 정말 죄송합니다.
 
 [4] 화자 타입: DIRECTIVE
@@ -851,7 +851,7 @@ EndingID : a4c223d1-4c8c-45a5-9e6f-6aa874232ed7
 
 [5] 화자 타입: PLAYER
     화자: 최도윤
-    화자 표시 HTML: <span class="character-choi">최도윤</span>
+    화자 표시 HTML: <span class="character-choi">모범생 최도윤</span>
     대사: 저도... 모두를 속였습니다. 제가 조사한 자료들, 사실 AI로 만든 가짜였습니다. 그리고... 사실 저는 이번 과제뿐만 아니라 지난 학기부터 계속 AI를 사용해왔어요. 저는 실력도 없으면서 선배님들에게 인정만 받고 싶어 한 겁쟁이였습니다. 저의 이 잘못도 고백하고 싶습니다.
 
 [6] 화자 타입: DIRECTIVE
@@ -860,12 +860,12 @@ EndingID : a4c223d1-4c8c-45a5-9e6f-6aa874232ed7
 
 [7] 화자 타입: PLAYER
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: 사실 나 백업본 있었어. 그리고... 나도 고백할 게 있어. 군대 있을 때, 사람들의 관심을 한 몸에 받고 싶어서 인트라넷에 <span class="highlight">지혜</span> 씨에 대한 글을 썼던 사람... 바로 나야. 그게 어떻게 한 사람의 인생을 망쳐버릴지 생각도 안 하고. 여기 백업본이야. 우리 같이 졸업하자.
 
 [8] 화자 타입: PLAYER  [신규]
     화자: 최도윤
-    화자 표시 HTML: <span class="character-choi">최도윤</span>
+    화자 표시 HTML: <span class="character-choi">모범생 최도윤</span>
     대사: 선배님들. 저 이번엔 진짜 제 힘으로 해보겠습니다.
 
 [9] 화자 타입: DIRECTIVE
@@ -894,7 +894,7 @@ EndingID : a4c223d1-4c8c-45a5-9e6f-6aa874232ed7
 
 [15] 화자 타입: PLAYER
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 어차피 중요한 건 이게 아니잖아요.
 
 [16] 화자 타입: DIRECTIVE
@@ -907,7 +907,7 @@ EndingID : a4c223d1-4c8c-45a5-9e6f-6aa874232ed7
 
 [18] 화자 타입: PLAYER  [신규]
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: 잠시 이 교정을 떠나, <span class="highlight">지혜</span>를 충분히 그리고 정직하게 기억할 시간을 갖고 싶습니다.
 
 [19] 화자 타입: DIRECTIVE  [신규]
@@ -966,12 +966,12 @@ EndingID : 6d359788-e160-4acf-bb2a-ecacde380c7f
 
 [2] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: 죄송합니다. 사실... 제가 다 지웠어요.
 
 [3] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: <span class="highlight">지혜</span>가 떠난 게 <span class="character-han">세린</span>이 너 때문이라고 생각했어. 그래서 너를 망가뜨리는 게 내 유일한 복수라고 믿었어. 모두에게 정말 죄송합니다.
 
 [4] 화자 타입: DIRECTIVE
@@ -980,7 +980,7 @@ EndingID : 6d359788-e160-4acf-bb2a-ecacde380c7f
 
 [5] 화자 타입: PLAYER
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: <span class="character-lee">준서</span>야... 그동안 얼마나 혼자 힘들었니.
 
 [6] 화자 타입: DIRECTIVE
@@ -993,7 +993,7 @@ EndingID : 6d359788-e160-4acf-bb2a-ecacde380c7f
 
 [8] 화자 타입: PLAYER
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: <span class="character-lee">준서</span>야, 네 마음... 이제야 알겠어. <span class="highlight">지혜</span> 씨 얘기도. 여기 백업본이야. 내용 다 살아있으니까 우리 기운 내보자. 그리고... 나도 고백할 게 있어. 군대 있을 때, 사람들의 관심을 한 몸에 받고 싶어서 인트라넷에 <span class="highlight">지혜</span> 씨에 대한 글을 썼던 사람... 바로 나야. 그게 어떻게 한 사람의 인생을 망쳐버릴지 생각도 안 하고.
 
 [9] 화자 타입: DIRECTIVE
@@ -1002,7 +1002,7 @@ EndingID : 6d359788-e160-4acf-bb2a-ecacde380c7f
 
 [10] 화자 타입: PLAYER  [신규]
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: 선배님, 고맙습니다. 다들 눈 좀 붙이고 아침에 봐요.
 
 [11] 화자 타입: DIRECTIVE
@@ -1027,7 +1027,7 @@ EndingID : 6d359788-e160-4acf-bb2a-ecacde380c7f
 
 [16] 화자 타입: PLAYER  [신규]
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 말도 안 돼. 어제 분명히 다 있었잖아요!
 
 [17] 화자 타입: DIRECTIVE
@@ -1090,7 +1090,7 @@ EndingID : e286f503-c935-4316-8a54-092f600aebbd
 
 [2] 화자 타입: PLAYER
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 미안해, 다들. <span class="highlight">지혜</span>에 대한 추악한 소문을 내가 은근히 퍼뜨리고 즐겼다는 거. 그리고... <span class="highlight">지혜</span>가 떠났을 때도 철저하게 방관했어. 내 이미지에 흠집 하나 나는 게 싫어서 남의 일인 양 치부해버렸거든. 내가 너무 못됐었어. 이제라도 제대로 사과하고, 우리 정말 마지막으로 온 힘을 다해 다시 시작해 보면 안 될까? <span class="character-lee">준서</span>야, 너에게 당당해지고 싶어.
 
 [3] 화자 타입: DIRECTIVE
@@ -1099,7 +1099,7 @@ EndingID : e286f503-c935-4316-8a54-092f600aebbd
 
 [4] 화자 타입: PLAYER
     화자: 최도윤
-    화자 표시 HTML: <span class="character-choi">최도윤</span>
+    화자 표시 HTML: <span class="character-choi">모범생 최도윤</span>
     대사: 저도... 모두를 속였습니다. 제가 조사한 자료들, 사실 AI로 만든 가짜였습니다. 그리고... 사실 저는 이번 과제뿐만 아니라 지난 학기부터 계속 AI를 사용해왔어요. 저는 실력도 없으면서 선배님들에게 인정만 받고 싶어 한 겁쟁이였습니다. 저의 이 잘못도 고백하고 싶습니다.
 
 [5] 화자 타입: DIRECTIVE
@@ -1112,7 +1112,7 @@ EndingID : e286f503-c935-4316-8a54-092f600aebbd
 
 [7] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: 용기 내줘서 고마워요, 다들. 지나간 실수에 얽매이지 말아요. 우리 지금부터라도 힘을 합쳐서 대본을 새로 쓰는 거예요. 아직 우리에겐 아침까지 시간이 있어요!
 
 [8] 화자 타입: DIRECTIVE
@@ -1133,17 +1133,17 @@ EndingID : e286f503-c935-4316-8a54-092f600aebbd
 
 [12] 화자 타입: PLAYER  [신규]
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: 이 부분은... 아니다, 아까 게 나았나. 잠깐만요, 다시 볼게요.
 
 [13] 화자 타입: PLAYER  [신규]
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: ...아무거나 해. 어차피 안 될 텐데.
 
 [14] 화자 타입: PLAYER  [신규]
     화자: 최도윤
-    화자 표시 HTML: <span class="character-choi">최도윤</span>
+    화자 표시 HTML: <span class="character-choi">모범생 최도윤</span>
     대사: 선배, 그래도 뭐라도 해야죠.
 
 [15] 화자 타입: DIRECTIVE
@@ -1152,7 +1152,7 @@ EndingID : e286f503-c935-4316-8a54-092f600aebbd
 
 [16] 화자 타입: PLAYER  [신규]
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 정직하면 뭐가 달라질 줄 알았는데. ...아니었네.
 
 [17] 화자 타입: DIRECTIVE
@@ -1207,7 +1207,7 @@ EndingID : aeb30be8-f1a4-4e8b-9dc7-fa33c76271e4
 
 [2] 화자 타입: PLAYER
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 미안해, 얘들아. <span class="highlight">지혜</span>에 대한 추악한 소문을 내가 은근히 퍼뜨리고 즐겼다는 거. 그리고... <span class="highlight">지혜</span>가 떠난 뒤에도 나랑은 상관없는 일이라며 철저히 외면했어. 내가 너무 못됐었어. 이제라도 제대로 사과하고, 우리 정말 마지막으로 온 힘을 다해 다시 시작해 보면 안 될까?
 
 [3] 화자 타입: DIRECTIVE
@@ -1216,12 +1216,12 @@ EndingID : aeb30be8-f1a4-4e8b-9dc7-fa33c76271e4
 
 [4] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: <span class="character-han">세린</span>아, 용기 내줘서 고마워. 여러분, 우리 낙담하지 말아요. 지금부터라도 제가 앞장서서 발표자 노트를 다시 만들게요. 밤을 새워서라도 우리 팀의 노력을 증명해 보여요.
 
 [5] 화자 타입: PLAYER  [신규]
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 고마워, <span class="character-lee">준서</span>야. 나도 밤새울게. 뭐든 시켜만 줘.
 
 [6] 화자 타입: DIRECTIVE
@@ -1230,7 +1230,7 @@ EndingID : aeb30be8-f1a4-4e8b-9dc7-fa33c76271e4
 
 [7] 화자 타입: PLAYER
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: 다들 그렇게까지 정직하게 나오는데, 내가 더 이상 비겁해질 순 없지. 자, 백업본 여기 있어. 우리 이걸로 완벽하게 마무리하자.
 
 [8] 화자 타입: DIRECTIVE
@@ -1259,7 +1259,7 @@ EndingID : aeb30be8-f1a4-4e8b-9dc7-fa33c76271e4
 
 [14] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: 정말 운명의 장난 같네... 그래도 우리 사이의 신뢰는 지킨 거니까 그걸로 만족하자.
 
 [15] 화자 타입: DIRECTIVE
@@ -1314,7 +1314,7 @@ EndingID : 11fe6537-b7fb-4d63-a3dc-e7da9bcc2e74
 
 [2] 화자 타입: PLAYER
     화자: 최도윤
-    화자 표시 HTML: <span class="character-choi">최도윤</span>
+    화자 표시 HTML: <span class="character-choi">모범생 최도윤</span>
     대사: 선배님들, 죄송합니다. 저... 사실 AI로 자료 만들었습니다. 그리고... 사실 저는 이번 과제뿐만 아니라 지난 학기부터 계속 AI를 사용해왔어요. 이대로 제출하면 교수님의 채점 서비스에 반드시 걸릴 겁니다. 제가 비겁했습니다.
 
 [3] 화자 타입: DIRECTIVE
@@ -1323,7 +1323,7 @@ EndingID : 11fe6537-b7fb-4d63-a3dc-e7da9bcc2e74
 
 [4] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: <span class="character-choi">도윤</span> 씨! 지금 그게 무슨 소리예요? 내일이 발표인데, 이제 와서 자료가 가짜라니요? <span class="character-choi">도윤</span> 씨의 무책임함 때문에 우리 팀 전체가 망하게 생겼잖아요!
 
 [5] 화자 타입: DIRECTIVE
@@ -1332,7 +1332,7 @@ EndingID : 11fe6537-b7fb-4d63-a3dc-e7da9bcc2e74
 
 [6] 화자 타입: PLAYER
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 정말 어이없네. <span class="character-choi">도윤</span>아, 네가 천재인 줄 알고 믿었더니 결국 사기꾼이었어? 이제와서 우리더러 어떡하라는 거야!
 
 [7] 화자 타입: DIRECTIVE
@@ -1341,7 +1341,7 @@ EndingID : 11fe6537-b7fb-4d63-a3dc-e7da9bcc2e74
 
 [8] 화자 타입: PLAYER
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: 자, 여기 백업본이야. 이걸로 다시 발표할 수 있어. 그리고... 나도 고백할 게 있어. 군대 있을 때, 사람들의 관심을 한 몸에 받고 싶어서 인트라넷에 <span class="highlight">지혜</span> 씨에 대한 글을 썼던 사람... 바로 나야. 그게 어떻게 한 사람의 인생을 망쳐버릴지 생각도 안 하고. 미안해. 더는 비겁해지기 싫어서 말하는 거야.
 
 [9] 화자 타입: DIRECTIVE
@@ -1350,12 +1350,12 @@ EndingID : 11fe6537-b7fb-4d63-a3dc-e7da9bcc2e74
 
 [10] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: 선배... 당신이었어? <span class="highlight">지혜</span>를 그렇게 만든 게?
 
 [11] 화자 타입: PLAYER
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 세상에, 너무 소름 끼쳐. 스토커에 유언비어라니. 그런 더러운 손으로 만든 자료를 우리가 써야 한다니 정말 끔찍해.
 
 [12] 화자 타입: DIRECTIVE
@@ -1368,12 +1368,12 @@ EndingID : 11fe6537-b7fb-4d63-a3dc-e7da9bcc2e74
 
 [14] 화자 타입: PLAYER  [신규]
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 그 장표 다시 해. 그건 못 봐주겠어.
 
 [15] 화자 타입: PLAYER  [신규]
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: 아침까지 끝내요. 이번엔 두 분 손으로.
 
 [16] 화자 타입: DIRECTIVE
@@ -1432,7 +1432,7 @@ EndingID : 26aa2ab2-ffbb-4084-b429-d5253c9aa955
 
 [2] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: 제가 다 지웠어요. 다 제 탓입니다. <span class="highlight">지혜</span>에게, 그리고 여러분에게 정말 씻을 수 없는 죄를 지었어요.
 
 [3] 화자 타입: DIRECTIVE
@@ -1445,7 +1445,7 @@ EndingID : 26aa2ab2-ffbb-4084-b429-d5253c9aa955
 
 [5] 화자 타입: PLAYER
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: <span class="character-lee">준서</span>야, 실망이다. 어떻게 그런 짓을 하고도 우리 얼굴을 봤니? 이건 네 개인의 문제지, 우리 팀의 실패로 가져오지 마.
 
 [6] 화자 타입: DIRECTIVE
@@ -1470,7 +1470,7 @@ EndingID : 26aa2ab2-ffbb-4084-b429-d5253c9aa955
 
 [11] 화자 타입: PLAYER
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: 결국 다들 이 모양이구만. <span class="character-lee">준서</span>야, 네가 정직해진다고 세상이 널 안아줄 것 같아? 다들 저렇게 자기 살길만 찾는데.
 
 [12] 화자 타입: DIRECTIVE
@@ -1529,7 +1529,7 @@ EndingID : b84b407a-df43-4e66-ad3c-5532799ad43b
 
 [2] 화자 타입: PLAYER
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 미안해, 얘들아. <span class="highlight">지혜</span>에 대한 추악한 소문을 내가 은근히 퍼뜨리고 즐겼다는 거. 그리고... <span class="highlight">지혜</span>가 떠난 뒤에도 나랑은 상관없는 일이라며 철저히 외면했어. 내가 너무 못됐었어. 이제라도 제대로 사과하고, 우리 정말 마지막으로 온 힘을 다해 다시 시작해 보면 안 될까?
 
 [3] 화자 타입: DIRECTIVE
@@ -1546,7 +1546,7 @@ EndingID : b84b407a-df43-4e66-ad3c-5532799ad43b
 
 [6] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: <span class="character-han">세린</span>아, 네가 그런 줄은 정말 몰랐어. 네가 <span class="highlight">지혜</span>에게 그런 소문을 냈기 때문에 이 팀에 이런 저주 같은 일이 생겼던 거구나.
 
 [7] 화자 타입: DIRECTIVE
@@ -1567,7 +1567,7 @@ EndingID : b84b407a-df43-4e66-ad3c-5532799ad43b
 
 [11] 화자 타입: PLAYER
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: 이제 와서 착한 척 코스프레 하면 뭐가 달라져? 네 평판 세탁에 우리를 이용하지 마.
 
 [12] 화자 타입: DIRECTIVE
@@ -1580,7 +1580,7 @@ EndingID : b84b407a-df43-4e66-ad3c-5532799ad43b
 
 [14] 화자 타입: PLAYER  [신규]
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: ...나 때문이야? 내가 그 얘기를 꺼내서?
 
 [15] 화자 타입: DIRECTIVE
@@ -1635,12 +1635,12 @@ EndingID : 06417be6-2f68-4f84-8e82-00b8ec503841
 
 [2] 화자 타입: PLAYER
     화자: 최도윤
-    화자 표시 HTML: <span class="character-choi">최도윤</span>
+    화자 표시 HTML: <span class="character-choi">모범생 최도윤</span>
     대사: 선배님들, 죄송합니다. 저... 사실 AI로 자료 만들었습니다. 그리고... 사실 저는 이번 과제뿐만 아니라 지난 학기부터 계속 AI를 사용해왔어요. 제 진짜 실력도 아닙니다.
 
 [3] 화자 타입: PLAYER  [신규]
     화자: 최도윤
-    화자 표시 HTML: <span class="character-choi">최도윤</span>
+    화자 표시 HTML: <span class="character-choi">모범생 최도윤</span>
     대사: 더 이상 '가짜 천재' 소리 들으면서 살고 싶지 않습니다. 조 전체가 F를 받더라도, 지금 이 순간만큼은 정직하고 싶었습니다.
 
 [4] 화자 타입: DIRECTIVE
@@ -1653,7 +1653,7 @@ EndingID : 06417be6-2f68-4f84-8e82-00b8ec503841
 
 [6] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: <span class="character-choi">도윤</span> 씨, 정말 실망이 크네요. 우리 팀원 모두가 이 발표를 위해 몇 달을 고생했는데, <span class="character-choi">도윤</span> 씨가 그런 식으로 우리를 기만했단 말인가요? <span class="character-choi">도윤</span> 씨의 부정행위 때문에 우리 조의 노력이 전부 물거품이 되었어요.
 
 [7] 화자 타입: DIRECTIVE
@@ -1662,7 +1662,7 @@ EndingID : 06417be6-2f68-4f84-8e82-00b8ec503841
 
 [8] 화자 타입: PLAYER
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 어머, <span class="character-choi">도윤</span>아... 어떻게 그럴 수 있어? 나는 정말 네 실력을 믿고 발표에만 신경 썼었는데. 너 때문에 내 학점이랑 평판에 오점이 생겼잖아.
 
 [9] 화자 타입: DIRECTIVE
@@ -1675,7 +1675,7 @@ EndingID : 06417be6-2f68-4f84-8e82-00b8ec503841
 
 [11] 화자 타입: PLAYER
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: 부정하게 만들어진 자료의 백업본이 무슨 의미가 있겠어? 난 이런 정직하지 못한 조원과는 더 이상 함께할 수 없다.
 
 [12] 화자 타입: DIRECTIVE
@@ -1734,7 +1734,7 @@ EndingID : 15648514-da2b-40d7-ae60-6b323a7cc426
 
 [2] 화자 타입: PLAYER
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: 자, 여기 백업본이야. 아무 대가 없이 줄게. 그리고... 나도 고백할 게 있어. 군대 있을 때, 사람들의 관심을 한 몸에 받고 싶어서 인트라넷에 <span class="highlight">지혜</span> 씨에 대한 글을 썼던 사람... 바로 나야. 그게 어떻게 한 사람의 인생을 망쳐버릴지 생각도 안 하고. 우리끼리 더 이상 의심하고 싸우지 말고, 그냥 기한 내에 무사히 제출이라도 하자.
 
 [3] 화자 타입: DIRECTIVE
@@ -1743,7 +1743,7 @@ EndingID : 15648514-da2b-40d7-ae60-6b323a7cc426
 
 [4] 화자 타입: PLAYER
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: 내가... 발표용 PC에 폴더 만들어서 다시 넣어둘게. 너희는 먼저 가. 내 손으로 끝까지 책임지고 옮겨둘게.
 
 [5] 화자 타입: DIRECTIVE
@@ -1752,12 +1752,12 @@ EndingID : 15648514-da2b-40d7-ae60-6b323a7cc426
 
 [6] 화자 타입: PLAYER  [신규]
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: ...알겠습니다, 선배. 부탁드릴게요.
 
 [7] 화자 타입: PLAYER
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 그래요, 선배가 그렇게까지 말하면...
 
 [8] 화자 타입: DIRECTIVE
@@ -1782,7 +1782,7 @@ EndingID : 15648514-da2b-40d7-ae60-6b323a7cc426
 
 [13] 화자 타입: PLAYER
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 선배, 또요? 어제 분명 옮겨두신다더니... 결국 또 사고 치신 거 아니에요?
 
 [14] 화자 타입: DIRECTIVE
@@ -1791,7 +1791,7 @@ EndingID : 15648514-da2b-40d7-ae60-6b323a7cc426
 
 [15] 화자 타입: PLAYER  [신규]
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: 선배, 솔직히 말해봐요. 처음부터 쇼였던 거 아니에요?
 
 [16] 화자 타입: DIRECTIVE
@@ -1865,17 +1865,17 @@ EndingID : f4b6ab93-cbbe-4ec8-b988-c9e916408842
 
 [7] 화자 타입: PLAYER
     화자: 한세린
-    화자 표시 HTML: <span class="character-han">한세린</span>
+    화자 표시 HTML: <span class="character-han">퀸카 한세린</span>
     대사: 네가 범인이지?
 
 [8] 화자 타입: PLAYER
     화자: 이준서
-    화자 표시 HTML: <span class="character-lee">이준서</span>
+    화자 표시 HTML: <span class="character-lee">조장 이준서</span>
     대사: 그쪽이야말로 아까부터 계속 수상했어!
 
 [9] 화자 타입: PLAYER
     화자: 황기순
-    화자 표시 HTML: <span class="character-hwang">황기순</span>
+    화자 표시 HTML: <span class="character-hwang">복학생 황기순</span>
     대사: 학점이 장난이야? 다 같이 죽자는 거야?
 
 [10] 화자 타입: DIRECTIVE
@@ -1914,12 +1914,15 @@ EndingID : f4b6ab93-cbbe-4ec8-b988-c9e916408842
 EndingID : bd98beb6-eaa1-452e-b142-4080ffb46400
 엔딩타입: NORMAL_ENDING
 조건: 이준서가 결정에서 침묵(A)을 고른 상태에서 범인 투표 결과가 조장으로 나왔을 때
-순서: 17
+순서: 0 (지목 장면이므로 다른 엔딩보다 먼저 재생된다)
+비고: 이 엔딩은 단독으로 나오지 않는다. 네 사람의 결정이 만든 공동 엔딩 하나가 바로 뒤에
+      이어지므로, 여기서는 지목 직후의 장면만 다루고 후일담은 쓰지 않는다.
 
 화자 역할:
     - 이준서 (조장): PLAYER
     - 한세린 (퀸카): PLAYER
     - 최도윤 (모범생): PLAYER
+    - 황기순 (복학생): PLAYER
 
 대본
 
@@ -1953,36 +1956,32 @@ EndingID : bd98beb6-eaa1-452e-b142-4080ffb46400
 
 [8] 화자 타입: DIRECTIVE
     담당 플레이어: 이준서
-    대사: 그는 대답하지 않았다. 형광등이 한 번 깜빡였다. 그 사이에도 <span class="character-lee">준서</span>는 고개를 들지 않았다.
+    대사: 그는 대답하지 않았다. 형광등이 한 번 깜빡였다.
 
-[9] 화자 타입: DIRECTIVE
+[9] 화자 타입: PLAYER
     담당 플레이어: 황기순
-    대사: 발표까지 열 시간도 남지 않았다. 그 자리에서 다음 이야기를 꺼내는 사람은 없었다.
+    대사: ...<span class="character-lee">준서</span>야. 네 입으로 한마디만 해.
 
 [10] 화자 타입: DIRECTIVE
     담당 플레이어: 한세린
-    대사: 한 사람씩 가방을 들고 강의실을 나갔다. 마지막까지 자리에 앉아 있던 사람은 <span class="character-lee">준서</span>였다.
+    대사: 늘 끝자리에 앉아 듣기만 하던 <span class="character-hwang">기순</span>이었다. <span class="character-lee">준서</span>는 고개를 들지 않았다.
 
-[11] 화자 타입: DIRECTIVE
-    담당 플레이어: 이준서
-    대사: 그 뒤로 네 사람은 각자의 길을 갔다.
+[11] 화자 타입: PLAYER
+    담당 플레이어: 한세린
+    대사: 이렇게 가만히 있을 거야? 우리 다 같이 망하자는 거야?
 
 [12] 화자 타입: DIRECTIVE
-    담당 플레이어: 이준서
-    대사: <span class="character-lee">준서</span>는 끝까지 자기 입으로 말하지 않았다. 학교에서는 소문만 돌다 말았고 징계도 없었다. 다만 그다음 학기부터 그를 조장으로 부르는 사람이 없었다. 몇 년 뒤 회사에서 비슷한 일이 생겼을 때도 그는 같은 방식으로 버텼다. 그때는 그를 지켜보는 사람이 훨씬 많았다.
+    담당 플레이어: 최도윤
+    대사: <span class="character-lee">준서</span>는 여전히 말이 없었다.
 
-[13] 화자 타입: DIRECTIVE
-    담당 플레이어: 한세린
-    대사: <span class="character-han">세린</span>은 자기가 적은 이름을 한동안 생각했다. 좋아한다고 믿었던 사람의 이름을 자기 손으로 적은 것이다. 졸업할 때까지 <span class="character-lee">준서</span>와 다시 말을 섞지 않았다. 남에게 어떻게 보일지 따지느라 쓰던 시간을 그 뒤로는 다른 일에 썼다.
+[13] 화자 타입: PLAYER
+    담당 플레이어: 최도윤
+    대사: 선배. 발표는 내일 아침입니다.
 
 [14] 화자 타입: DIRECTIVE
-    담당 플레이어: 최도윤
-    대사: <span class="character-choi">도윤</span>은 그날 처음으로 선배 앞에서 본 대로 말했다. 말하고 나서도 손이 한참 떨렸다. 겁이 많은 건 그대로였지만, 본 것을 못 본 척하는 일은 줄었다.
+    담당 플레이어: 황기순
+    대사: 열 시가 넘었다. 창밖의 눈은 그치지 않았다.
 
 [15] 화자 타입: DIRECTIVE
-    담당 플레이어: 황기순
-    대사: <span class="character-hwang">기순</span>은 오래 지난 뒤에도 그 밤을 가끔 떠올렸다. 늘 뒤에 서서 보기만 하던 그가 처음으로 이름 하나를 적어 낸 밤이었다. 그 뒤로는 할 말이 있으면 그 자리에서 했다.
-
-[16] 화자 타입: DIRECTIVE
     담당 플레이어: 이준서
-    대사: <span class="character-lee">준서</span>가 묻으려 한 것은 끝내 묻히지 않았다. 그 밤에 그의 입에서 나온 말은 하나도 없었다.
+    대사: <span class="character-lee">준서</span>는 끝내 입을 열지 않았다. 남은 세 사람이 서로를 보았다.

@@ -2,33 +2,73 @@ StoryID : fd09b053-3bce-4c0b-ac06-0287d42b86c3
 RoleID : 5e4c365f-84cc-4350-9468-a47712f960c9
 
 <!-- ============================================ -->
-<!-- 1) 숨기고 싶은 비밀 -->
+<!-- 1) 비밀 : 당신에게 불리한 것들 -->
 <!-- ============================================ -->
 
 <div class="story-content">
-  <div class="secret-section">
-    <p class="guide-text">※ 노출여부가 별도의 감점으로 이어지지는 않으나, 가급적 숨기는 것을 권장합니다.</p>
-    <p>당신은 늘 조용한 학생이었습니다. 그 조용함은 자신을 숨기기 위한 가장 확실한 방법이기도 했습니다.</p>
-    <div class="subsection-title">■ 당신에게 불리한 것들</div>
-    <p class="guide-text">※ 아래는 당신 스스로 알고 있는 사실입니다. 실제 조사에서 드러나는 단서의 내용과는 다를 수 있습니다.</p>
-    <ul class="goal-list">
-      <li>집에 가는 길이라고 말했지만, 18시경 원스탑 서비스센터 공용 PC 앞에 있었습니다. 자기 자료가 AI 탐지에 걸리는지 확인하려고 학생증으로 로그인했습니다.</li>
-      <li>복학 이후 성적이 갑자기 치솟았습니다.</li>
-      <li>어학연수를 함께 다녀온 같은 과 동기가 있습니다.</li>
-      <li>팀 발표자료의 참고문헌에 실재하지 않는 출처가 섞여 있습니다.</li>
-      <li>학생증 뒷면에 <span class="emphasis">'잘난 남자'</span>라고 적어 두었습니다.</li>
-      <li>사건 시각 내내 건물 안에 있었습니다.</li>
-      <li><span class="character-han">한세린</span>의 다이어리를 읽은 뒤 한참을 울었습니다.</li>
-    </ul>
-  </div>
+  <p class="guide-text">※ 비밀의 노출여부가 별도의 감점으로 이어지지는 않으나, 가급적 숨기는 것을 권장합니다. 아래는 당신 스스로 알고 있는 사실이라 실제 조사에서 드러나는 단서와 다를 수 있습니다.</p>
+  <ul class="goal-list">
+    <li>집에 가는 길이라고 말했지만, 18시경 원스탑 서비스센터 공용 PC 앞에 있었습니다. 자기 자료가 AI 탐지에 걸리는지 확인하려고 학생증으로 로그인했습니다.</li>
+    <li>복학 이후 성적이 갑자기 치솟았습니다.</li>
+    <li>어학연수를 함께 다녀온 같은 과 동기가 있습니다.</li>
+    <li>팀 발표자료의 참고문헌에 실재하지 않는 출처가 섞여 있습니다.</li>
+    <li>학생증 뒷면에 <span class="emphasis">'잘난 남자'</span>라고 적어 두었습니다.</li>
+    <li>사건 시각 내내 건물 안에 있었습니다.</li>
+    <li><span class="character-han">한세린</span>의 다이어리를 읽은 뒤 한참을 울었습니다.</li>
+  </ul>
 </div>
 
 <!-- ============================================ -->
-<!-- 2) 목표 -->
+<!-- 2) 단계별 역할 지침 -->
 <!-- ============================================ -->
+
+[자료조사] (단계 4)
 <div class="story-content">
-  <ul class="goal-list">
-    <li><strong>사건의 진범 찾기</strong>: 누군가 당신보다 먼저 움직여 이 사태를 만들었습니다. 자신에게 쏠릴 수 있는 의심을 차단하려면 반드시 진짜 범인을 찾아내야 합니다.</li>
-    <li><strong><span class="character-han">한세린</span>에게 확인받기</strong>: 지난 두 학기 동안 밤을 새워 그녀의 과제를 대신 해왔습니다. 오늘 이 소동이 끝나기 전에, 그것이 그녀에게 무엇이었는지 반드시 확인하고 싶습니다.</li>
-  </ul>
+  <section class="content-section">
+    <div class="section-title">목표</div>
+    <ul class="goal-list">
+      <li><strong>사건의 진범 찾기</strong>: 누군가 당신보다 먼저 움직여 이 사태를 만들었습니다. 자신에게 쏠릴 의심을 막으려면 진짜 범인을 찾아내야 합니다.</li>
+      <li><strong><span class="character-han">한세린</span>에게 확인받기</strong>: 두 학기 동안 밤을 새워 그녀의 과제를 대신 했습니다. 오늘 소동이 끝나기 전에 그것이 그녀에게 무엇이었는지 확인하고 싶습니다.</li>
+    </ul>
+  </section>
+  <section class="content-section">
+    <div class="section-title">추가 정보 - 사라진 USB</div>
+    <p class="guide-text">조금 전까지 오간 이야기를 되짚다가, 학생휴게실에서 USB를 잃어버렸다는 것을 깨닫습니다.</p>
+    <ul class="goal-list">
+      <li><strong>USB 발각 대비</strong>: 백업이 있느냐는 말이 오갈 때 주머니를 더듬어 보고 알았습니다. 늘 들어 있던 USB가 없습니다. 마지막으로 만진 것은 학생휴게실 소파에 앉았을 때입니다. 겉면에 아무 표시도 없지만 PC에 꽂아 보면 '세린선배' 폴더와 당신이 대신 만들어 준 과제 파일들이 그대로 보입니다. 누군가 그 USB를 들고 와 캐묻기 시작하면 어떻게 둘러댈지 미리 정해 두어야 합니다.</li>
+    </ul>
+  </section>
+</div>
+
+[자료취합] (단계 6)
+<div class="story-content">
+  <section class="content-section">
+    <div class="section-title">목표</div>
+    <ul class="goal-list">
+      <li><strong>사건의 진범 찾기</strong>: 누군가 당신보다 먼저 움직여 이 사태를 만들었습니다. 자신에게 쏠릴 의심을 막으려면 진짜 범인을 찾아내야 합니다.</li>
+      <li><strong><span class="character-han">한세린</span>에게 확인받기</strong>: 두 학기 동안 밤을 새워 그녀의 과제를 대신 했습니다. 오늘 소동이 끝나기 전에 그것이 그녀에게 무엇이었는지 확인하고 싶습니다.</li>
+    </ul>
+  </section>
+</div>
+
+[프레젠테이션] (단계 7)
+<div class="story-content">
+  <section class="content-section">
+    <div class="section-title">목표</div>
+    <ul class="goal-list">
+      <li><strong>사건의 진범 찾기</strong>: 누군가 당신보다 먼저 움직여 이 사태를 만들었습니다. 자신에게 쏠릴 의심을 막으려면 진짜 범인을 찾아내야 합니다.</li>
+      <li><strong><span class="character-han">한세린</span>에게 확인받기</strong>: 두 학기 동안 밤을 새워 그녀의 과제를 대신 했습니다. 오늘 소동이 끝나기 전에 그것이 그녀에게 무엇이었는지 확인하고 싶습니다.</li>
+    </ul>
+  </section>
+</div>
+
+[종강] (단계 8)
+<div class="story-content">
+  <section class="content-section">
+    <div class="section-title">목표</div>
+    <ul class="goal-list">
+      <li><strong>사건의 진범 찾기</strong>: 누군가 당신보다 먼저 움직여 이 사태를 만들었습니다. 자신에게 쏠릴 의심을 막으려면 진짜 범인을 찾아내야 합니다.</li>
+      <li><strong><span class="character-han">한세린</span>에게 확인받기</strong>: 두 학기 동안 밤을 새워 그녀의 과제를 대신 했습니다. 오늘 소동이 끝나기 전에 그것이 그녀에게 무엇이었는지 확인하고 싶습니다.</li>
+    </ul>
+  </section>
 </div>

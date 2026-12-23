@@ -20,13 +20,10 @@ groupId : b45af06b-d22f-4c8f-bb5b-2f32e5bf8398
 시작 표시 상태 : 앞면
 단계 시작시 자동 획득 : N
 내용 :
-강의실 입구에 서 있는 <span class="character-lee">이준서</span>의 모습이다.
-회색 후드티와 남색 패딩 조끼를 걸친 깔끔한 차림이다.
-뚜렷한 이목구비와 정돈된 헤어스타일로 여유로운 분위기를 풍긴다.
+회색 후드티 위에 남색 패딩 조끼를 걸쳤다. 머리는 짧고 단정하다.
 ------------------------------------------------------------
 <div class="story-content">
-  <p>강의실 입구에 서 있는 <span class="character-lee">이준서</span>의 모습이다.</p>
-  <p>회색 후드티와 남색 패딩 조끼를 걸친 깔끔한 차림이다. 뚜렷한 이목구비와 정돈된 헤어스타일로 여유로운 분위기를 풍긴다.</p>
+  <p>회색 후드티 위에 남색 패딩 조끼를 걸쳤다. 머리는 짧고 단정하다.</p>
 </div>
 
 ============================================================
@@ -49,13 +46,10 @@ groupId : 6c14a4e2-e580-46fc-94dc-4db61824c9da
 시작 표시 상태 : 앞면
 단계 시작시 자동 획득 : N
 내용 :
-복도 한가운데 서 있는 <span class="character-han">한세린</span>의 모습이다.
-짙은 검은색 코트와 무채색 니트 차림이다.
-단정한 긴 생머리와 날카로운 눈매 때문에 쉽게 다가가기 어려운 분위기를 풍긴다.
+짙은 검은색 코트에 무채색 니트를 입었다. 긴 생머리에 눈매가 날카롭다.
 ------------------------------------------------------------
 <div class="story-content">
-  <p>복도 한가운데 서 있는 <span class="character-han">한세린</span>의 모습이다.</p>
-  <p>짙은 검은색 코트와 무채색 니트 차림이다. 단정한 긴 생머리와 날카로운 눈매 때문에 쉽게 다가가기 어려운 분위기를 풍긴다.</p>
+  <p>짙은 검은색 코트에 무채색 니트를 입었다. 긴 생머리에 눈매가 날카롭다.</p>
 </div>
 
 ============================================================
@@ -78,13 +72,10 @@ groupId : 098e89b9-ebdd-4f35-a897-4d54e08049a0
 시작 표시 상태 : 앞면
 단계 시작시 자동 획득 : N
 내용 :
-조심스럽게 우리 쪽을 바라보는 <span class="character-hwang">황기순</span>의 모습이다.
-살짝 부스스한 머리칼과 둥근 안경, 검은색 패딩 차림으로 부드럽고 평범한 인상이다.
-소심하고 조심스러운 태도가 배어 있다.
+둥근 안경에 짙은 색 패딩 차림이다. 머리칼이 살짝 부스스하다.
 ------------------------------------------------------------
 <div class="story-content">
-  <p>조심스럽게 우리 쪽을 바라보는 <span class="character-hwang">황기순</span>의 모습이다.</p>
-  <p>살짝 부스스한 머리칼과 둥근 안경, 검은색 패딩 차림으로 부드럽고 평범한 인상이다. 소심하고 조심스러운 태도가 배어 있다.</p>
+  <p>둥근 안경에 짙은 색 패딩 차림이다. 머리칼이 살짝 부스스하다.</p>
 </div>
 
 ============================================================
@@ -107,13 +98,10 @@ groupId : 0fac47b1-00a1-4bd3-bf60-4d877bac2780
 시작 표시 상태 : 앞면
 단계 시작시 자동 획득 : N
 내용 :
-강의실 뒤편에 서 있는 <span class="character-choi">최도윤</span>의 모습이다.
-얇은 금속테 안경을 쓰고 단정한 갈색 재킷을 입은 수수한 인상이다.
-침착하고 학구적인 분위기를 풍긴다.
+얇은 금속테 안경에 단정한 갈색 재킷 차림이다.
 ------------------------------------------------------------
 <div class="story-content">
-  <p>강의실 뒤편에 서 있는 <span class="character-choi">최도윤</span>의 모습이다.</p>
-  <p>얇은 금속테 안경을 쓰고 단정한 갈색 재킷을 입은 수수한 인상이다. 침착하고 학구적인 분위기를 풍긴다.</p>
+  <p>얇은 금속테 안경에 단정한 갈색 재킷 차림이다.</p>
 </div>
 
 ============================================================
@@ -274,7 +262,7 @@ groupId : fa28f8e4-7cb6-499a-b161-241051cad994
 ------------------------------------------------------------
 <div class="story-content">
   <p>화이트보드 뒤편, 단상 밑 모서리에 무언가 떨어져 있다.</p>
-  <p><span class="emphasis">장갑 한 짝</span>이다. 여성용이고 크기가 작다.</p>
+  <p>여성용 <span class="emphasis">장갑 한 짝</span>이다.</p>
 </div>
 
 ============================================================
@@ -300,7 +288,7 @@ groupId : fa28f8e4-7cb6-499a-b161-241051cad994
 <div class="story-content">
   <p>단상 위 발표용 컴퓨터가 켜져 있다.</p>
   <p>바탕화면의 '창의적 설계_기말발표' 폴더 안에 내일 발표할 여러 조의 PPT 파일들이 있다. 우리 조의 파일인 <span class="emphasis">'9조_사용자경험개선_최종.pptx'</span>도 보인다.</p>
-  <p>[발표자료#1 ~ 발표자료#4 단서들을 조사할 수 있습니다.]</p>
+  <div class="clue-unlock">발표자료#1 ~ 발표자료#4 단서들을 조사할 수 있습니다.</div>
 </div>
 
 ============================================================
@@ -318,7 +306,8 @@ groupId : fa28f8e4-7cb6-499a-b161-241051cad994
 획득 조건 내용 : 없음
 ------------------------------------------------------------
 <div class="story-content">
-  <p>발표용 PPT의 첫 번째 슬라이드(표지)다.</p>
+  <div class="clue-intro">발표용 PPT의 첫 번째 슬라이드(표지)다.</div>
+  <div class="divider-gold"></div>
   
   <div class="document-page text-center">
     <p class="text-muted text-subtitle">창의적 설계 기말 프로젝트</p>
@@ -354,7 +343,8 @@ groupId : fa28f8e4-7cb6-499a-b161-241051cad994
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>발표용 PPT의 두 번째 슬라이드다. 다음과 같은 문장이 적혀 있다.</p>
+  <div class="clue-intro">발표용 PPT의 두 번째 슬라이드다. 다음과 같은 문장이 적혀 있다.</div>
+  <div class="divider-gold"></div>
   
   <div class="document-page text-left">
     <h4>😊 프로젝트 개요</h4>
@@ -389,7 +379,8 @@ groupId : fa28f8e4-7cb6-499a-b161-241051cad994
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>발표용 PPT의 37번째 슬라이드다.</p>
+  <div class="clue-intro">발표용 PPT의 37번째 슬라이드다.</div>
+  <div class="divider-gold"></div>
   
   <div class="document-page text-left">
     <h4>시스템 설계시 주요 고려사항</h4>
@@ -430,7 +421,8 @@ groupId : fa28f8e4-7cb6-499a-b161-241051cad994
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>발표용 PPT의 '참고 자료' 슬라이드다.</p>
+  <div class="clue-intro">발표용 PPT의 '참고 자료' 슬라이드다.</div>
+  <div class="divider-gold"></div>
   
   <div class="document-page text-left">
     <h4>References</h4>
@@ -469,9 +461,7 @@ groupId : b45af06b-d22f-4c8f-bb5b-2f32e5bf8398
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p><span class="character-lee">이준서</span>는 고급스러운 외투를 걸친 캐주얼 차림에 운동화를 신고 있다.</p>
-  <p>신발 바닥과 옆면에 눈이 묻어 있다. 아직 녹지 않았다.</p>
-  <p>운동화는 남들 것보다 길고 폭도 넓으며, 한정판에만 있는 장식이 달려 있다.</p>
+  <p><span class="character-lee">이준서</span>가 신은 운동화 바닥과 옆면에 눈이 묻어 있다.</p>
 </div>
 
 ============================================================
@@ -495,7 +485,8 @@ groupId : b45af06b-d22f-4c8f-bb5b-2f32e5bf8398
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>정보통계학과 남학생의 증언이다.</p>
+  <div class="clue-intro">정보통계학과 남학생의 증언이다.</div>
+  <div class="divider-gold"></div>
   <p>"<span class="character-lee">준서</span>는 과에서 꽤 신뢰받는 편이었어요. 말은 많지 않아도 맡은 일은 꼭 끝내는 스타일입니다."</p>
   <p>"조별과제 때 귀찮은 역할도 조용히 처리했고, 특히 공간 정리나 장비 다루는 일에 익숙했어요."</p>
   <p>"공군에서 정비 쪽을 했다고 들었습니다. 저번 데이터실 정리 때도 천장 쪽 배선 정리나 위쪽 구조 만지는 일을 자기가 하겠다고 먼저 나섰어요."</p>
@@ -522,10 +513,10 @@ groupId : b45af06b-d22f-4c8f-bb5b-2f32e5bf8398
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>창의적 설계 수업 조교의 증언이다.</p>
+  <div class="clue-intro">창의적 설계 수업 조교의 증언이다.</div>
+  <div class="divider-gold"></div>
   <p>"조 편성 때 <span class="character-lee">이준서</span> 학생이 기억나요. 원래 자리에서 일어나 굳이 <span class="character-han">한세린</span> 학생이 앉아 있던 강의실 중간으로 자리를 옮기더군요."</p>
   <p>"<span class="character-han">세린</span> 학생이 눈에 띄는 편이라 관심 가질 수도 있겠다고 생각했습니다."</p>
-  <p>"조가 만들어진 후에는 <span class="character-lee">이준서</span> 학생이 조장을 맡았어요. 누가 떠밀었다기보다 자연스럽게 상황을 정리하며 역할을 가져갔습니다."</p>
 </div>
 
 ============================================================
@@ -549,7 +540,8 @@ groupId : b45af06b-d22f-4c8f-bb5b-2f32e5bf8398
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>정보통계학과 학생의 증언이다.</p>
+  <div class="clue-intro">정보통계학과 학생의 증언이다.</div>
+  <div class="divider-gold"></div>
   <p>"<span class="character-lee">이준서</span>와 조별과제를 한 적이 있습니다. 조장 얘기가 나왔을 때, 먼저 나서서 선언한 것도 아닌데 자연스럽게 조장이 되어 있었어요."</p>
   <p>"'제가 일정부터 나눠볼게요'라며 역할을 분배하고 일정을 관리하는 게 예전에 여러 번 해본 사람처럼 매끄러웠습니다. 회의도 짧았고요."</p>
   <p>"조원들 중에 불만을 갖는 사람은 없었습니다."</p>
@@ -626,7 +618,8 @@ groupId : a3e59376-1468-47dd-8f72-bf6b436ede23
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>자판기 옆에서 한 남학생이 통화 중이다.</p>
+  <div class="clue-intro">자판기 옆에서 한 남학생이 통화 중이다.</div>
+  <div class="divider-gold"></div>
   <div class="quote-box">
     "정보통계학과 안 가길 잘한 것 같아. 거긴 과 안에서 연애하다 걸리면 망했다고 봐야 된다니까. 같은 학번끼리 엮여서 문제 된 적도 있었다고 들었어. 뭐... 그래도 숨어서 할 사람들은 다 했겠지만."
   </div>
@@ -704,7 +697,7 @@ groupId : a3e59376-1468-47dd-8f72-bf6b436ede23
 ------------------------------------------------------------
 <div class="story-content">
   <p>복도 끝 행정실에 불이 켜져 있다.</p>
-  <p>[이과대학 행정실#1 단서를 조사할 수 있습니다.]</p>
+  <div class="clue-unlock">이과대학 행정실#1 단서를 조사할 수 있습니다.</div>
 </div>
 
 ============================================================
@@ -730,7 +723,7 @@ groupId : a3e59376-1468-47dd-8f72-bf6b436ede23
 <div class="story-content">
   <p>행정실 벽 쪽에 금속 관리함이 있다. 안에 여러 개의 열쇠가 있고, 그중 하나에 '비품창고' 스티커가 붙어 있다.</p>
   <p>야근 중인 행정직원에게 요청해서 열쇠를 빌렸다.</p>
-  <p>[이과대학 비품창고 입구#1 단서를 조사할 수 있습니다.]</p>
+  <div class="clue-unlock">이과대학 비품창고 입구#1 단서를 조사할 수 있습니다.</div>
 </div>
 
 ============================================================
@@ -757,7 +750,7 @@ groupId : a3e59376-1468-47dd-8f72-bf6b436ede23
   <p>본관에서 조금 떨어진 외부에 독립된 작은 비품창고가 있다.</p>
   <p>강의실이 있는 2층 창문에서도 창고를 오가는 모습이 보일 만한 위치다.</p>
   <p>창고로 이어지는 길은 흙길이지만 눈이 두껍게 쌓여 바닥 상태를 확인하기 어렵다.</p>
-  <p>[이과대학 비품창고 내부#1 단서를 조사할 수 있습니다.]</p>
+  <div class="clue-unlock">이과대학 비품창고 내부#1 단서를 조사할 수 있습니다.</div>
 </div>
 
 ============================================================
@@ -781,8 +774,8 @@ groupId : a3e59376-1468-47dd-8f72-bf6b436ede23
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>창고 안쪽 벽에 접이식 사다리가 세워져 있다. 손때가 묻어 있다.</p>
-  <p>사다리 발판 부분에 아직 굳지 않은 흙이 묻어 있다.</p>
+  <p>창고 안쪽 벽에 접이식 사다리가 세워져 있다.</p>
+  <p>발판에 아직 굳지 않은 흙이 묻어 있다.</p>
 </div>
 
 ============================================================
@@ -830,7 +823,8 @@ groupId : 6c14a4e2-e580-46fc-94dc-4db61824c9da
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>컴퓨터공학과 여학생의 증언이다.</p>
+  <div class="clue-intro">컴퓨터공학과 여학생의 증언이다.</div>
+  <div class="divider-gold"></div>
   <p>"<span class="character-han">세린</span>이 걔는 원래 꼴초예요. 그런데 이번 학기에는 피우는 걸 못 봤네요."</p>
 </div>
 
@@ -855,7 +849,8 @@ groupId : 6c14a4e2-e580-46fc-94dc-4db61824c9da
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>컴퓨터공학과 남학생의 증언이다.</p>
+  <div class="clue-intro">컴퓨터공학과 남학생의 증언이다.</div>
+  <div class="divider-gold"></div>
   <p>"<span class="character-han">세린</span>이에게 고백한 애들이 꽤 많았어요. 하지만 사귄 적은 없다고 하더라고요. 수준에 맞는 남자가 없어서 그렇다나."</p>
   <p>"잘난 남자 만나 팔자 고치려 한다는 말도 돌지만, 차인 애들이 퍼트린 루머 아닐까요."</p>
 </div>
@@ -881,7 +876,8 @@ groupId : 6c14a4e2-e580-46fc-94dc-4db61824c9da
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>타 학과 교양 수업을 같이 들었던 학생의 증언이다.</p>
+  <div class="clue-intro">타 학과 교양 수업을 같이 들었던 학생의 증언이다.</div>
+  <div class="divider-gold"></div>
   <p>"<span class="character-han">세린</span>이는 애초에 학점에 관심이 없어 보였어요. 조원들끼리 모일 때 맨날 늦고 안 올 때도 있었어요."</p>
   <p>"하지만 발표는 대본 읽는 티가 안 나게 잘하더라고요."</p>
 </div>
@@ -1054,12 +1050,13 @@ groupId : 6c14a4e2-e580-46fc-94dc-4db61824c9da
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p><span class="character-han">한세린</span>과 늘 함께 다니던 <span class="emphasis">장필순</span>의 증언이다.</p>
+  <div class="clue-intro"><span class="character-han">한세린</span>과 늘 함께 다니던 <span class="emphasis">장필순</span>의 증언이다.</div>
+  <div class="divider-gold"></div>
   <p>"<span class="character-han">세린</span>이는 자기가 제일 관심받아야 만족하는 타입이에요."</p>
   <p>"예전에 '자기는 왜 항상 두 번째냐, 비교되는 게 싫다'고 속상해한 적이 있어요."</p>
   <p>"누가 첫 번째인지는 말 안 했지만, 자기보다 더 주목받는 사람이 있는 상황 자체를 싫어했어요."</p>
-  <p>[이 단서를 <span class="character-lee">이준서</span> / <span class="character-choi">최도윤</span>이 소지하였거나 게임 보드에 앞면으로 공개되었다면, <span class="character-han">한세린</span>에 대하여#6 단서를 조사할 수 있습니다.]</p>
-  <p>[이 단서를 <span class="character-hwang">황기순</span>이 소지하였거나 게임 보드에 앞면으로 공개되었다면, <span class="character-han">한세린</span>에 대하여#8 단서를 조사할 수 있습니다.]</p>
+  <div class="clue-unlock">이 단서를 <span class="character-lee">이준서</span> / <span class="character-choi">최도윤</span>이 소지하였거나 게임 보드에 앞면으로 공개되었다면, <span class="character-han">한세린</span>에 대하여#6 단서를 조사할 수 있습니다.</div>
+  <div class="clue-unlock">이 단서를 <span class="character-hwang">황기순</span>이 소지하였거나 게임 보드에 앞면으로 공개되었다면, <span class="character-han">한세린</span>에 대하여#8 단서를 조사할 수 있습니다.</div>
 </div>
 
 ============================================================
@@ -1083,11 +1080,12 @@ groupId : 6c14a4e2-e580-46fc-94dc-4db61824c9da
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p><span class="emphasis">장필순</span>의 추가 증언이다.</p>
+  <div class="clue-intro"><span class="emphasis">장필순</span>의 추가 증언이다.</div>
+  <div class="divider-gold"></div>
   <p>"근데 <span class="character-han">세린</span>이한테 무슨 일 있어요? 아까 어떤 안경 쓴 선배도 <span class="character-han">세린</span>이에 대해 물어봤는데, 또 물어보는 사람이 있으니 이상해서요. <span class="character-han">세린</span>이랑 <span class="character-lee">준서</span>가 사귈 것 같다고 알려줬더니 굉장히 표정이 안 좋았거든요."</p>
   <p>"아무튼, 제가 생각하기엔 <span class="character-han">세린</span>이가 질투했던 건 정통과 <span class="mystery">전지혜</span>였을 거예요."</p>
   <p>"몇 년 전 가을, <span class="mystery">지혜</span>가 자퇴하고 나서는 학교에서 여왕처럼 다녔고, 그때부터는 남자애들도 엄청 대시했거든요."</p>
-  <p>[이 단서가 앞면으로 공개되었거나 <span class="character-lee">이준서</span>가 소유하였다면, <span class="character-han">한세린</span>에 대하여#7 단서를 조사할 수 있습니다.]</p>
+  <div class="clue-unlock">이 단서가 앞면으로 공개되었거나 <span class="character-lee">이준서</span>가 소유하였다면, <span class="character-han">한세린</span>에 대하여#7 단서를 조사할 수 있습니다.</div>
 </div>
 
 ============================================================
@@ -1190,8 +1188,7 @@ groupId : 0fac47b1-00a1-4bd3-bf60-4d877bac2780
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p><span class="character-choi">최도윤</span>의 겉모습은 차분해 보인다.</p>
-  <p>다만 눈이 약간 충혈되어 있고, 코끝이 살짝 붉어져 있다.</p>
+  <p><span class="character-choi">최도윤</span>의 눈이 약간 충혈되어 있고, 코끝이 살짝 붉어져 있다.</p>
 </div>
 
 ============================================================
@@ -1215,7 +1212,8 @@ groupId : 0fac47b1-00a1-4bd3-bf60-4d877bac2780
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>컴공과 사무실 조교의 증언이다.</p>
+  <div class="clue-intro">컴공과 사무실 조교의 증언이다.</div>
+  <div class="divider-gold"></div>
   <p>"저녁쯤 사무실 안에서 조교들끼리 '창의적 설계' 수업에 <span class="emphasis">옵튼AI 채점 서비스</span>를 시범 도입한다는 얘기를 하고 있었습니다."</p>
 </div>
 
@@ -1240,7 +1238,8 @@ groupId : 0fac47b1-00a1-4bd3-bf60-4d877bac2780
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>컴공과 남학생의 증언이다.</p>
+  <div class="clue-intro">컴공과 남학생의 증언이다.</div>
+  <div class="divider-gold"></div>
   <p>"예전에 <span class="character-choi">도윤</span>이가 이상형 얘기를 한 적이 있어요. 똑 부러지고 눈에 띄는 타입, 말 잘하고 분위기를 주도하며 사람들의 시선을 받는 쪽이 좋다고 했습니다."</p>
   <p>"그러고 보니 우리 과에 그런 사람이 없진 않죠."</p>
 </div>
@@ -1291,7 +1290,8 @@ groupId : a3e59376-1468-47dd-8f72-bf6b436ede23
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>이과대학 게시판에 깔끔하게 출력된 신문 칼럼이 붙어 있다.</p>
+  <div class="clue-intro">이과대학 게시판에 깔끔하게 출력된 신문 칼럼이 붙어 있다.</div>
+  <div class="divider-gold"></div>
   <p>제목은 「대화형 AI, 우리는 어디까지 구분할 수 있을까」이며, 하단에 형광펜으로 표시된 문장이 있다.</p>
   <div class="quote-box">
     "옵튼AI가 2022년 8월 초, 세계 최초로 공개한 대화형 AI 서비스는 사람이 쓴 글과 구분하기 어려울 정도의 자연스러운 문장을 생성해 큰 관심을 받았다. 특히 일상적인 설명문이나 정리된 서술에서는 작성 주체를 판단하기가 점점 어려워지고 있다."
@@ -1343,7 +1343,8 @@ groupId : 0fac47b1-00a1-4bd3-bf60-4d877bac2780
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>컴공과 학생 두 명의 증언이다.</p>
+  <div class="clue-intro">컴공과 학생 두 명의 증언이다.</div>
+  <div class="divider-gold"></div>
   <div class="quote-box">
     "<span class="character-choi">도윤</span>이랑은 재작년부터 작년까지 1년 동안 같이 어학연수를 다녀왔어요. 영어로 말 한마디 제대로 못해서 쩔쩔매던 애였는데, 제출한 에세이는 원어민 수준이어서 신기했어요."<br><br>
     "비결을 묻자 당황하며 노트북을 덮어버렸는데, 그때 화면에서 커서가 혼자 움직이며 뭔가 써 내려갔던 기억이 나요."
@@ -1371,7 +1372,7 @@ groupId : a3e59376-1468-47dd-8f72-bf6b436ede23
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>조별과제 단체 채팅방의 메시지 내용이다.</p>
+  <div class="clue-intro">조별과제 단체 채팅방의 메시지 내용이다.</div>
   <div class="divider-gold"></div>
   <p>19:00 | <span class="character-han">한세린</span> 큰일 났어요. 다들 강의실로 와주세요.</p>
   <p>19:01 | <span class="character-lee">이준서</span> 응? 무슨 일이야?</p>
@@ -1402,7 +1403,8 @@ groupId : 098e89b9-ebdd-4f35-a897-4d54e08049a0
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>수학과 사무실 조교의 증언이다.</p>
+  <div class="clue-intro">수학과 사무실 조교의 증언이다.</div>
+  <div class="divider-gold"></div>
   <p>"<span class="character-hwang">황기순</span> 학생이 예전 OT 사진 자료 중 본인 사진을 메일로 받아 간 후, 며칠 뒤 다른 과 신입생 사진도 받을 수 있냐고 물었습니다."</p>
   <p>"특히 컴공과 신입생들이 단체로 찍힌 컷을 콕 집어서 달라고 했습니다."</p>
   <p>"왜 필요한지 묻자 '기억이 잘 안 나서요'라고 대답했는데, 본인 얼굴이 나온 것도 아니라서 이상하다고 생각했습니다."</p>
@@ -1429,7 +1431,8 @@ groupId : 098e89b9-ebdd-4f35-a897-4d54e08049a0
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>수학과 학생의 증언이다.</p>
+  <div class="clue-intro">수학과 학생의 증언이다.</div>
+  <div class="divider-gold"></div>
   <p>"<span class="character-hwang">기순</span>이에게 농담으로 '요즘 <span class="character-han">한세린</span>이랑 수업 듣는다며?'라고 물었더니 그저 같은 조일 뿐이라고 하더라구요."</p>
   <p>"하지만 <span class="character-han">세린</span>이 이야기를 할 때는 확실히 평소랑 달랐어요."</p>
   <p>"적어도 관심 없는 사람 얘기할 때 나오는 반응은 아니었어요."</p>
@@ -1456,7 +1459,8 @@ groupId : 098e89b9-ebdd-4f35-a897-4d54e08049a0
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>이과대학 행정실 직원의 증언이다.</p>
+  <div class="clue-intro">이과대학 행정실 직원의 증언이다.</div>
+  <div class="divider-gold"></div>
   <p>"행정 처리 때문에 <span class="character-hwang">황기순</span> 학생을 불렀었는데, 필요한 서류를 말해주는 대로 바로 노트북에서 꺼내서 제출하더라구요."</p>
   <p>"그래서 물어보니까 '미리 챙겨두는 게 습관이 됐다'고 하더군요."</p>
   <p>"그때 바탕화면을 보니 아이콘들이 아주 깔끔하게 정리되어 있어서 인상 깊었죠."</p>
@@ -1483,7 +1487,8 @@ groupId : 098e89b9-ebdd-4f35-a897-4d54e08049a0
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>회의실 기록을 정리하던 학생의 증언이다.</p>
+  <div class="clue-intro">회의실 기록을 정리하던 학생의 증언이다.</div>
+  <div class="divider-gold"></div>
   <p>"<span class="character-hwang">황기순</span> 선배는 조장이나 발표처럼 앞에 나서는 것은 부담스러워했어요. 하지만 문서 편집은 기가 막히게 했어요. 역시 행정병 출신은 다르더라구요."</p>
 </div>
 
@@ -1532,7 +1537,7 @@ groupId : 098e89b9-ebdd-4f35-a897-4d54e08049a0
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>시간이 흐른 뒤 다시 확인한 <span class="character-hwang">황기순</span>의 구두 겉면과 밑창에는 물기가 마른 흔적만 남아 있다. 구두 굽은 보통의 남성용 구두보다 조금 높은 편이다.</p>
+  <p>시간이 흐른 뒤 다시 확인한 <span class="character-hwang">황기순</span>의 구두 겉면과 밑창에는 물기가 마른 흔적만 남아 있다.</p>
 </div>
 
 ============================================================
@@ -1635,7 +1640,8 @@ groupId : a3e59376-1468-47dd-8f72-bf6b436ede23
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>이과대학 게시판에 붙어 있는 안내문이다.</p>
+  <div class="clue-intro">이과대학 게시판에 붙어 있는 안내문이다.</div>
+  <div class="divider-gold"></div>
   <div class="notice-box" style="border: 1px solid #ccc; padding: 15px; background-color: rgba(255,255,255,0.05); border-radius: 4px;">
     <p style="text-align: center; font-weight: bold; font-size: 1.1em; margin-bottom: 15px;">[ 공용 비품 사용 및 창고 관리 안내 ]</p>
     <p>1. 모든 공용 비품은 사용 후 반드시 <strong>비품 창고</strong>에 원위치 시켜 주시기 바랍니다.</p>
@@ -1691,7 +1697,7 @@ groupId : a3e59376-1468-47dd-8f72-bf6b436ede23
 <div class="story-content">
   <p>캐비닛 구석에서 '이과대학 졸업생 연락망'이 철해진 낡은 바인더를 발견했다.</p>
   <p>연도별 명단이 엑셀 출력물 형태로 정리되어 있다.</p>
-  <p>[수학과 학생휴게실#2 단서를 소지하였거나 게임 보드에 앞면으로 공개되었다면, 졸업생 연락망#1 단서를 조사할 수 있습니다.]</p>
+  <div class="clue-unlock">수학과 학생휴게실#2 단서를 소지하였거나 게임 보드에 앞면으로 공개되었다면, 졸업생 연락망#1 단서를 조사할 수 있습니다.</div>
 </div>
 
 ============================================================
@@ -1757,7 +1763,7 @@ groupId : 53824857-b93c-4a39-8dfc-7592b488f22d
       </tr>
     </tbody>
   </table>
-  <p>[이 단서를 <span class="character-lee">이준서</span>/<span class="character-han">한세린</span>/<span class="character-choi">최도윤</span>이 소지하였거나 게임 보드에 앞면으로 공개되었다면, 졸업생과의 통화#1 단서를 조사할 수 있습니다.]</p>
+  <div class="clue-unlock">이 단서를 <span class="character-lee">이준서</span>/<span class="character-han">한세린</span>/<span class="character-choi">최도윤</span>이 소지하였거나 게임 보드에 앞면으로 공개되었다면, 졸업생과의 통화#1 단서를 조사할 수 있습니다.</div>
 </div>
 
 ============================================================
@@ -1781,11 +1787,12 @@ groupId : 53824857-b93c-4a39-8dfc-7592b488f22d
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>졸업생 김경호와의 통화 내용이다.</p>
+  <div class="clue-intro">졸업생 김경호와의 통화 내용이다.</div>
+  <div class="divider-gold"></div>
   <div class="quote-box">
     <p>"예전 가을 축제 때, 휴가 나온 친한 선배와 학생주점에 갔었어요. 그때 선배가 군대 인트라넷에서 우리 학교에서 아주 인기 많았던 여학생에 대한 글을 본 적이 있다고 했죠."</p>
   </div>
-  <p>[이 단서를 <span class="character-han">한세린</span>/<span class="character-choi">최도윤</span>이 소지하였거나 게임 보드에 앞면으로 공개되었다면, 졸업생과의 통화#2 단서를 조사할 수 있습니다.]</p>
+  <div class="clue-unlock">이 단서를 <span class="character-han">한세린</span>/<span class="character-choi">최도윤</span>이 소지하였거나 게임 보드에 앞면으로 공개되었다면, 졸업생과의 통화#2 단서를 조사할 수 있습니다.</div>
 </div>
 
 ============================================================
@@ -1803,7 +1810,8 @@ groupId : 53824857-b93c-4a39-8dfc-7592b488f22d
 획득 조건 내용 : 한세린/최도윤만 획득 가능, '졸업생과의 통화#1' 단서 소지
 ------------------------------------------------------------
 <div class="story-content">
-  <p>졸업생 김경호와의 통화 내용이다.</p>
+  <div class="clue-intro">졸업생 김경호와의 통화 내용이다.</div>
+  <div class="divider-gold"></div>
   <div class="quote-box">
     <p>"선배 말로는, 그 여학생의 사적인 데이트나 연애 이야기들이 아주 구체적으로 적혀 있었다고 했어요. 다른 사람들에게는 말하기 힘든 내용들까지요."</p>
     <p>"글을 쓴 사람의 닉네임이 특이했다던데, 영문이었고 무슨 '왕'이라던가..."</p>
@@ -1856,10 +1864,10 @@ groupId : a3e59376-1468-47dd-8f72-bf6b436ede23
 ------------------------------------------------------------
 <div class="story-content">
   <p>원스탑 서비스센터 안쪽 학생용 데스크탑 중 한 대의 모니터에 학사 시스템 로그인 화면이 떠 있다.</p>
-  <p>[<span class="character-lee">이준서</span>의 학생증을 소지했다면 '원스탑 서비스센터#1' 단서를 조사할 수 있습니다.]</p>
-  <p>[<span class="character-han">한세린</span>의 학생증을 소지했다면 '원스탑 서비스센터#2' 단서를 조사할 수 있습니다.]</p>
-  <p>[<span class="character-choi">최도윤</span>의 학생증을 소지했다면 '원스탑 서비스센터#3' 단서를 조사할 수 있습니다.]</p>
-  <p>[<span class="character-hwang">황기순</span>의 학생증을 소지했다면 '원스탑 서비스센터#4' 단서를 조사할 수 있습니다.]</p>
+  <div class="clue-unlock"><span class="character-lee">이준서</span>의 학생증을 소지했다면 '원스탑 서비스센터#1' 단서를 조사할 수 있습니다.</div>
+  <div class="clue-unlock"><span class="character-han">한세린</span>의 학생증을 소지했다면 '원스탑 서비스센터#2' 단서를 조사할 수 있습니다.</div>
+  <div class="clue-unlock"><span class="character-choi">최도윤</span>의 학생증을 소지했다면 '원스탑 서비스센터#3' 단서를 조사할 수 있습니다.</div>
+  <div class="clue-unlock"><span class="character-hwang">황기순</span>의 학생증을 소지했다면 '원스탑 서비스센터#4' 단서를 조사할 수 있습니다.</div>
 </div>
 
 ============================================================
@@ -2336,7 +2344,8 @@ groupId : 53824857-b93c-4a39-8dfc-7592b488f22d
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>수학과 게시판 공고문이다.</p>
+  <div class="clue-intro">수학과 게시판 공고문이다.</div>
+  <div class="divider-gold"></div>
   <div class="notice-box">
     <h3 class="notice-title">2023 하반기 우수 인재 추천 채용</h3>
     <p class="notice-subtitle">사람과 기술을 잇는 기업, <strong>옵튼AI</strong></p>
@@ -2384,7 +2393,8 @@ groupId : fa28f8e4-7cb6-499a-b161-241051cad994
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>'창의적 설계' 과목 강의계획서의 한 부분에 붉은 펜으로 밑줄이 그어져 있다.</p>
+  <div class="clue-intro">'창의적 설계' 과목 강의계획서의 한 부분에 붉은 펜으로 밑줄이 그어져 있다.</div>
+  <div class="divider-gold"></div>
   <div class="notice-box">
     <h4>[평가 방법]</h4>
     <ul>
@@ -2416,7 +2426,8 @@ groupId : a3e59376-1468-47dd-8f72-bf6b436ede23
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>보안 시스템 안내문이다.</p>
+  <div class="clue-intro">보안 시스템 안내문이다.</div>
+  <div class="divider-gold"></div>
   <div class="notice-box">
     <h4>[건물 출입 통제 안내]</h4>
     <ul>
@@ -2448,7 +2459,8 @@ variantId : 9cce77d9-f12b-11f0-9cf8-00163eeec7f2
 단계 시작시 자동 획득 : N
 ------------------------------------------------------------
 <div class="story-content">
-  <p>스마트폰의 긴급 재난 문자 알림이다.</p>
+  <div class="clue-intro">스마트폰의 긴급 재난 문자 알림이다.</div>
+  <div class="divider-gold"></div>
   <div class="notice-box" style="background-color: #f8d7da; border-color: #f5c6cb; color: #721c24;">
     <h4>[긴급재난문자]</h4>
     <p><strong>행정안전부</strong></p>
