@@ -28,7 +28,7 @@
     <div class="section-title">공통 정보</div>
     <div class="intro-narrative">
       <p>
-        서력 3025년. 기나긴 10년 전쟁 끝에 마침내 압제자 <span class="character-solite">솔라이트</span>의 본성인 <span class="emphasis">화이트스컬 성채</span>를 함락시킨 반역자들의 연합 <span class="character-bastards">바스타즈</span>.
+        서력 3025년, 반역자들의 연합 <span class="character-bastards">바스타즈</span>는 10년 전쟁 끝에 <span class="character-solite">솔라이트</span>의 본성인 <span class="emphasis">화이트스컬 성채</span>를 함락시켰습니다.
       </p>
       <p>
         수장 <span class="character-skullcrusher">스컬크러셔</span>의 손에 지배자 <span class="character-goldenking">골든 킹</span>이 처단되며 우주에는 마침내 새로운 평화가 찾아온 듯했습니다.<br>
@@ -36,13 +36,13 @@
       </p>
     </div>
     <ul class="info-list">
-      <li><strong>솔라이트에 대하여</strong>: <span class="character-goldenking">골든 킹</span>이 이끄는 우주의 거대 통치 연합으로, 전 우주에 자신들의 질서를 강요해 왔습니다. 그들은 정의를 내세워 평화를 수호한다고 주장하지만, 실상은 반대 세력을 무자비하게 탄압하는 압제적인 통치를 이어왔습니다.</li>
+      <li><strong>솔라이트</strong>: <span class="character-goldenking">골든 킹</span>이 이끄는 우주의 거대 통치 연합으로, 전 우주에 자신들의 질서를 강요해 왔습니다. 그들은 정의와 평화를 지킨다고 주장하지만, 실제로는 반대하는 세력을 무자비하게 탄압해 왔습니다.</li>
       <li><strong>신들의 전쟁</strong>: 약 30년 전, 마신 <span class="mystery">다크 시리어스</span>가 이끄는 암흑 군단과 <span class="character-solite">솔라이트</span>가 격돌한 전 우주적 대전쟁입니다. <span class="character-solite">솔라이트</span>는 <span class="mystery">다크 시리어스</span>를 봉인하고 전쟁을 승리로 이끌었습니다.</li>
       <li><strong>10년 전쟁</strong>: 수장 <span class="character-skullcrusher">스컬크러셔</span>를 필두로 한 연합 <span class="character-bastards">바스타즈</span>가 <span class="character-solite">솔라이트</span>의 폭정을 끝내기 위해 벌여온 전쟁입니다. 오늘 <span class="emphasis">화이트스컬 성채</span>가 함락되고 <span class="character-goldenking">골든 킹</span>이 처단되면서 마침내 승리로 종지부를 찍었습니다.</li>
-      <li><strong>속성에 대하여</strong>: 이 세계의 모든 존재는 고유한 <span class="emphasis">속성</span>을 지니고 있습니다.</li>
-      <li><strong>종족에 대하여</strong>: 이 세계관에는 <span class="emphasis">인간</span> 외에도 <span class="emphasis">수인종</span>과 <span class="emphasis">마족</span> 등 다양한 종족이 공존하며 살아가고 있습니다.</li>
-      <li><strong>성채의 보안</strong>: <span class="emphasis">화이트스컬 성채</span>는 <span class="character-bastards">바스타즈</span> 군대에 의해 완전히 점령되었으며, 현재 성의 모든 출입구는 철통같이 경비되고 있습니다. <span class="emphasis">외부로부터의 침입이나 내부 인원의 무단 이탈은 절대 불가능</span>한 상태입니다.</li>
-      <li><strong>승전 연회</strong>: 승리를 자축하는 성대한 연회가 <span class="emphasis">18:00</span>에 예정되어 있습니다. 현재 시각은 <span class="emphasis">17:00</span>, 수장 <span class="character-skullcrusher">스컬크러셔</span>의 명령에 따라 수색 임무를 완수하기 전까지 이제 한 시간의 여유만이 남아 있습니다.</li>
+      <li><strong>속성</strong>: 이 세계의 모든 존재는 고유한 <span class="emphasis">속성</span>을 지니고 있습니다.</li>
+      <li><strong>종족</strong>: 이 세계에는 <span class="emphasis">인간</span> 외에도 <span class="emphasis">수인종</span>과 <span class="emphasis">마족</span> 등 다양한 종족이 살고 있습니다.</li>
+      <li><strong>성채의 보안</strong>: <span class="character-bastards">바스타즈</span> 군대가 <span class="emphasis">화이트스컬 성채</span>를 완전히 점령하고 모든 출입구를 지키고 있습니다. <span class="emphasis">밖에서 들어올 수도, 안에서 몰래 나갈 수도 없습니다.</span></li>
+      <li><strong>승전 연회</strong>: 승리를 자축하는 성대한 연회가 <span class="emphasis">18:00</span>에 예정되어 있습니다. 현재 시각은 <span class="emphasis">17:00</span>입니다. 수색을 마치기까지 한 시간이 남았습니다.</li>
     </ul>
   </section>
 
@@ -53,22 +53,22 @@
       과거 당신은 <span class="character-solite">솔라이트</span>의 질서에 매료되어 비밀 조직 <span class="emphasis">화이트클로</span>에 자원해 <span class="emphasis">26호</span>라는 코드명을 받았다. 그 후 10년 전쟁 초반 속물적인 <span class="emphasis">용병대장</span>으로 위장해 <span class="character-bastards">바스타즈</span>에 합류한 뒤, 은밀히 정보를 빼돌려 연합을 연전연패하게 만들었다.
     </p>
     <p>
-      그러던 전쟁 중반, 당신은 연합의 병력을 사전에 약속된 함정으로 유도했다. 계획과 달리 매복해 있던 <span class="character-solite">솔라이트</span> 정예병들은 스파이인 당신까지 타깃으로 삼아 무차별 공격을 가해 왔다. 조직에 철저히 버림받아 죽음을 목전에 둔 순간, 구원의 손길을 내민 것은 <span class="character-gorehoof">고어후프</span>였다. 그는 당신을 먼저 피신시키고 자신의 부대원들과 함께 대군을 막아섰으며, 훗날 모든 부대원을 잃고 피투성이가 된 채 발견되었다.
+      그러던 전쟁 중반, 당신은 연합의 병력을 사전에 약속된 함정으로 유도했다. 계획과 달리 매복해 있던 <span class="character-solite">솔라이트</span> 정예병들은 스파이인 당신까지 공격했다. 조직에 버림받아 죽음을 눈앞에 둔 순간, 당신을 구한 것은 <span class="character-gorehoof">고어후프</span>였다. 그는 당신을 먼저 피신시키고 자신의 부대원들과 함께 대군을 막아섰으며, 훗날 모든 부대원을 잃고 피투성이가 된 채 발견되었다.
     </p>
     <p>
-      조직에 대한 배신감과 자신을 구하려다 부대원을 모두 잃은 <span class="character-gorehoof">고어후프</span>에 대한 부채감으로 당신은 진심으로 전향했다. 목숨 빚을 갚고자 당신은 내부 정보를 활용해 <span class="emphasis">철의 성계</span> 요새 공략 전술을 짰고, 그에게 가장 큰 승리의 영광을 안겨주기 위해 선봉장으로 기용했다. 결과적으로 <span class="character-gorehoof">고어후프</span>가 이끌어낸 대승리 덕분에 당신은 연합에서 가장 신뢰받는 대장군으로 자리 잡았다.
+      조직은 당신을 버렸고, <span class="character-gorehoof">고어후프</span>는 당신을 구하려다 부대원을 모두 잃었다. 그날 이후 당신은 진심으로 <span class="character-bastards">바스타즈</span>의 편에 섰다. 목숨 빚을 갚고자 당신은 내부 정보를 활용해 <span class="emphasis">철의 성계</span> 요새 공략 전술을 짰고, 그에게 가장 큰 승리의 영광을 안겨주기 위해 선봉장으로 기용했다. 결과적으로 <span class="character-gorehoof">고어후프</span>가 이끌어낸 대승리 덕분에 당신은 연합에서 가장 신뢰받는 대장군으로 자리 잡았다.
     </p>
     <p>
-      그리고 오늘 아침, 공성전의 최종 작전안을 승인받았다. 먼저 선봉장 <span class="character-gorehoof">고어후프</span>를 정면에 배치해 시선을 끄는 사이, 암살자 <span class="character-slither">슬리더</span>를 <span class="emphasis">지하 수로</span>로 잠입시켰다. 이어서 특공대장 <span class="character-balrog">발로그</span>는 <span class="emphasis">마법탑</span>, 당신 자신은 측면의 <span class="emphasis">외곽 망루</span> 공략을 맡았다. 또한 <span class="character-eldritch">엘드리치</span>와 <span class="character-malice">말리스</span>에게는 후방 지원을 지시하며, 적들의 기습에 대비하기 위해 둘 다 <span class="emphasis">투명 망토</span>를 지급했다. 마지막으로 수장 <span class="character-skullcrusher">스컬크러셔</span>에게는 <span class="character-goldenking">골든 킹</span>을 직접 제압해달라고 요청했다.
+      그리고 오늘 아침, 공성전의 최종 작전안을 승인받았다. 계획은 이랬다. 선봉장 <span class="character-gorehoof">고어후프</span>가 정면에서 시선을 끄는 사이 암살자 <span class="character-slither">슬리더</span>가 <span class="emphasis">지하 수로</span>로 잠입한다. 특공대장 <span class="character-balrog">발로그</span>는 <span class="emphasis">마법탑</span>을, 당신은 측면의 <span class="emphasis">외곽 망루</span>를 공략한다. <span class="character-eldritch">엘드리치</span>와 <span class="character-malice">말리스</span>는 후방에서 지원한다. 두 사람에게는 기습에 대비해 <span class="emphasis">투명 망토</span>를 하나씩 지급했다. 마지막으로 수장 <span class="character-skullcrusher">스컬크러셔</span>에게는 <span class="character-goldenking">골든 킹</span>을 직접 제압해달라고 요청했다.
     </p>
     <p>
       이윽고 오전 10시 진격 명령이 떨어지자, 당신은 측면의 <span class="emphasis">외곽 망루</span>로 접근했다. 당신은 방심한 수비대장의 등 뒤로 몰래 다가가 입을 틀어막고 단검으로 치명상을 입힌 뒤, 성벽 밑으로 차버려 깔끔하게 입막음했다. 지휘관을 잃은 망루 수비대는 순식간에 무너졌고, 마침내 성채가 완전히 함락되었다는 승전보가 울렸다.
     </p>
     <p>
-      승전 직후 <span class="character-skullcrusher">스컬크러셔</span>의 명에 의해 모두 <span class="emphasis">왕좌의 방</span>에 소집되었다. 당신은 <span class="emphasis">지하 창고</span> 수색을 지시받았다. 곧바로 내려가 확인해 보니 문에는 금빛으로 빛나는 거대한 마법 자물쇠가 걸려 있었다. 창고 입구 주변을 샅샅이 뒤지며 열 방법을 찾았으나, 문에 새겨진 특이한 <span class="emphasis">물결 문양</span> 외에는 아무런 단서도 발견할 수 없었다. 그래서 이 마법 자물쇠에 대한 <span class="character-eldritch">엘드리치</span>의 조언을 듣기 위해 <span class="emphasis">서재</span>로 발걸음을 돌렸다.
+      승전 직후 <span class="character-skullcrusher">스컬크러셔</span>가 모두를 <span class="emphasis">왕좌의 방</span>으로 불러 모았다. 당신은 <span class="emphasis">지하창고</span> 수색을 지시받았다. 곧바로 내려가 확인해 보니 문에는 금빛으로 빛나는 거대한 마법 자물쇠가 걸려 있었다. 창고 입구 주변을 샅샅이 뒤지며 열 방법을 찾았으나, 문에 새겨진 특이한 <span class="emphasis">물결 문양</span> 외에는 아무런 단서도 발견할 수 없었다. 그래서 이 마법 자물쇠에 대한 <span class="character-eldritch">엘드리치</span>의 조언을 듣기 위해 <span class="emphasis">서재</span>로 발걸음을 돌렸다.
     </p>
     <p>
-      하지만 <span class="emphasis">서재</span>는 비어 있었다. 이에 다음으로 <span class="character-malice">말리스</span>를 찾기 위해 <span class="emphasis">연구실</span>로 향했다. 이때 입구에서 누군가의 시선을 느꼈으나 서둘러 들어갔고, 아쉽게도 그곳 역시 비어 있었다. 다시 <span class="character-skullcrusher">스컬크러셔</span>에게 이 상황을 보고하려고 <span class="emphasis">왕좌의 방</span>에 들렀으나 그곳 역시 비어 있었다. 결국 <span class="emphasis">지하 창고</span>로 돌아와 다시 수색하던 중, 문틈에 꽂힌 낡은 종이를 발견했다.
+      하지만 <span class="emphasis">서재</span>는 비어 있었다. 이에 다음으로 <span class="character-malice">말리스</span>를 찾기 위해 <span class="emphasis">연구실</span>로 향했다. 이때 입구에서 누군가의 시선을 느꼈으나 서둘러 들어갔다. <span class="character-malice">말리스</span>도 보이지 않았다. <span class="character-skullcrusher">스컬크러셔</span>에게 보고하려고 <span class="emphasis">왕좌의 방</span>에도 들렀지만 그 역시 자리에 없었다. 결국 <span class="emphasis">지하창고</span>로 돌아와 다시 수색하던 중, 문틈에 꽂힌 낡은 종이를 발견했다.
     </p>
     <p>
       놀랍게도 그것은 과거 <span class="character-solite">솔라이트</span>의 스파이 시절 작성한 보고서를 자신이 가지고 있다는 <span class="character-eldritch">엘드리치</span>의 협박 쪽지였다. 만약 진실이 폭로되면 당장 배신자로 낙인찍힐 것이다. 이제 협박에 굴복할지 <span class="character-eldritch">엘드리치</span>의 입을 영원히 막을지 스스로 결단해야만 한다.
@@ -79,14 +79,14 @@
   <section class="content-section">
     <div class="section-title">타임라인</div>
     <ul class="goal-list">
-      <li><strong>09:00</strong>: <span class="character-skullcrusher">스컬크러셔</span>로부터 공성전 최종 작전안 동선 및 역할 배정을 지시받고 최종 승인함.</li>
+      <li><strong>09:00</strong>: 공성전 최종 작전안을 <span class="character-skullcrusher">스컬크러셔</span>에게 올려 승인받음.</li>
       <li><strong>10:00~16:00</strong>: <span class="emphasis">화이트스컬 성채</span> 공성전 시작. 측면 성벽을 타고 <span class="emphasis">외곽 망루</span>로 진입하여 각 구역의 수비대들과 치열한 전투를 벌여 망루를 전부 무력화함.</li>
-      <li><strong>16:00</strong>: <span class="character-goldenking">골든 킹</span>의 전사 소식을 듣고 망루에서 <span class="emphasis">왕좌의 방</span>으로 이동. <span class="character-skullcrusher">스컬크러셔</span>로부터 <span class="emphasis">지하 창고</span> 수색 임무를 배정받음.</li>
-      <li><strong>16:00~16:10</strong>: <span class="emphasis">지하 창고</span>로 이동했으나 문이 굳게 잠겨 있어 진입하지 못함.</li>
+      <li><strong>16:00</strong>: <span class="character-goldenking">골든 킹</span>의 전사 소식을 듣고 망루에서 <span class="emphasis">왕좌의 방</span>으로 이동. <span class="character-skullcrusher">스컬크러셔</span>로부터 <span class="emphasis">지하창고</span> 수색 임무를 배정받음.</li>
+      <li><strong>16:00~16:10</strong>: <span class="emphasis">지하창고</span>로 이동했으나 문이 굳게 잠겨 있어 진입하지 못함.</li>
       <li><strong>16:10~16:20</strong>: <span class="character-eldritch">엘드리치</span>에게 조언을 구하기 위해 <span class="emphasis">서재</span>로 이동했으나 비어 있었음.</li>
       <li><strong>16:20~16:30</strong>: <span class="character-malice">말리스</span>의 도움을 받으려 <span class="emphasis">연구실</span>로 이동했으나 역시 비어 있었음. 입구 주변에서 <span class="emphasis">누군가의 시선</span>을 느꼈으나 무시함.</li>
-      <li><strong>16:30~16:40</strong>: <span class="character-skullcrusher">스컬크러셔</span>에게 <span class="emphasis">지하 창고</span>가 잠겨 있음을 보고하려 <span class="emphasis">왕좌의 방</span>으로 갔으나 부재중이었음.</li>
-      <li><strong>16:40~16:50</strong>: 다시 <span class="emphasis">지하 창고</span>로 돌아와 입구 주변을 샅샅이 수색함.</li>
+      <li><strong>16:30~16:40</strong>: <span class="character-skullcrusher">스컬크러셔</span>에게 <span class="emphasis">지하창고</span>가 잠겨 있음을 보고하려 <span class="emphasis">왕좌의 방</span>으로 갔으나 부재중이었음.</li>
+      <li><strong>16:40~16:50</strong>: 다시 <span class="emphasis">지하창고</span>로 돌아와 입구 주변을 샅샅이 수색함.</li>
       <li><strong>16:50~17:00</strong>: 창고 문틈 사이에 꽂혀 있는 <span class="character-eldritch">엘드리치</span>의 협박 쪽지를 발견하고 내용을 확인한 뒤 당황함.</li>
     </ul>
   </section>
@@ -106,12 +106,12 @@
   <!-- 인물 관계 -->
   <section class="content-section">
     <div class="section-title">인물 관계</div>
-    <p><strong><span class="character-skullcrusher">스컬크러셔에 대해</span></strong>: 연합을 이끄는 수장. 그가 당신에게 보내는 신뢰는 든든하지만, 배신자에게 자비가 없는 성격 탓에 늘 살얼음판을 걷는 기분이다.</p>
-    <p><strong><span class="character-eldritch">엘드리치에 대해</span></strong>: 지혜로운 현자로 믿었으나, 협박 쪽지로 추악한 속내를 드러냈다. 그가 당신의 과거를 폭로하기 전에 먼저 치명적인 약점을 잡아 역으로 입을 막아야 한다.</p>
-    <p><strong><span class="character-balrog">발로그에 대해</span></strong>: 압도적인 파괴력을 지닌 특공대장. 강대한 그가 왜 무력한 <span class="character-eldritch">엘드리치</span>에게 맹종하는지는 의문이다. 당신의 과거가 탄로 나면 그 끔찍한 힘이 당신을 향할까 봐 두려워하고 있다.</p>
-    <p><strong><span class="character-malice">말리스에 대해</span></strong>: 치밀한 모략을 지닌 참모장. 가까운 동료지만 눈치가 너무 빨라 늘 경계하게 된다. 그녀 역시 숨기는 비밀이 있어 보여 적당한 거리를 유지 중이다.</p>
-    <p><strong><span class="character-gorehoof">고어후프에 대해</span></strong>: 당신을 구하려다 부하들을 모두 잃은 은인. 유일하게 믿는 동료이나, 과거가 탄로 날 때 닥쳐올 그의 배신감 탓에 거리를 두게 된다.</p>
-    <p><strong><span class="character-slither">슬리더에 대해</span></strong>: 당신조차 기척을 눈치채기 힘든 뛰어난 암살자. 당신의 행적을 캐고 다니는 건 아닌지 늘 예의 주시하고 있다.</p>
+    <p><strong><span class="character-skullcrusher">스컬크러셔</span></strong>: 연합을 이끄는 수장. 그가 당신에게 보내는 신뢰는 든든하지만, 배신자에게 자비가 없는 성격 탓에 늘 살얼음판을 걷는 기분이다.</p>
+    <p><strong><span class="character-eldritch">엘드리치</span></strong>: 지혜로운 현자로 믿었으나, 협박 쪽지로 추악한 속내를 드러냈다. 그가 당신의 과거를 폭로하기 전에 먼저 치명적인 약점을 잡아 역으로 입을 막아야 한다.</p>
+    <p><strong><span class="character-balrog">발로그</span></strong>: 압도적인 파괴력을 지닌 특공대장. 강대한 그가 왜 무력한 <span class="character-eldritch">엘드리치</span>에게 맹종하는지는 의문이다. 당신의 과거가 탄로 나면 그 끔찍한 힘이 당신을 향할까 봐 두려워하고 있다.</p>
+    <p><strong><span class="character-malice">말리스</span></strong>: 치밀한 모략을 지닌 참모장. 가까운 동료지만 눈치가 너무 빨라 늘 경계하게 된다. 그녀 역시 숨기는 비밀이 있어 보여 적당한 거리를 유지 중이다.</p>
+    <p><strong><span class="character-gorehoof">고어후프</span></strong>: 당신을 구하려다 부하들을 모두 잃은 은인. 유일하게 믿는 동료이나, 과거가 탄로 날 때 닥쳐올 그의 배신감 탓에 거리를 두게 된다.</p>
+    <p><strong><span class="character-slither">슬리더</span></strong>: 당신조차 기척을 눈치채기 힘든 뛰어난 암살자. 당신의 행적을 캐고 다니는 건 아닌지 늘 예의 주시하고 있다.</p>
   </section>
   <section class="content-section">
     <details>
@@ -124,7 +124,7 @@
       </summary>
       <div class="collapsible-content">
         <ul class="goal-list">
-          <li>당신은 요원 시절의 기억으로, <span class="emphasis">화이트스컬 성채</span>의 <span class="emphasis">지하 창고</span>에 고대의 세 여전사가 사용하던 전설적인 무기들이 보관되어 있다는 것을 알고 있습니다. 이 정보를 신뢰할 수 있는 동료에게만 은밀히 공유하여 유리한 협력 관계를 이끌어내 보세요.</li>
+          <li>당신은 요원 시절의 기억으로, <span class="emphasis">화이트스컬 성채</span>의 <span class="emphasis">지하창고</span>에 고대의 세 여전사가 사용하던 전설적인 무기들이 보관되어 있다는 것을 알고 있습니다. 이 정보를 신뢰할 수 있는 동료에게만 은밀히 공유하여 유리한 협력 관계를 이끌어내 보세요.</li>
           <li>당신은 웨폰마스터입니다. 실전에서는 아무리 많은 무기를 소지하더라도, 그중 가장 강력한 무기 단 1개의 전투력만 적용된다는 사실을 잘 알고 있습니다.</li>
         </ul>
       </div>
@@ -164,7 +164,7 @@
       조사가 시작되면서, 승전 소집 당시의 상황을 떠올린다.
     </p>
     <ul class="goal-list">
-      <li><strong>17:00 소집 당시의 기억</strong>: 수색 도중 소집 명령을 받고 왕좌의 방에 모였을 때, <span class="character-slither">슬리더</span>의 오른쪽에 서 있었다. 무심코 그의 모습을 살펴보던 중, <span class="character-slither">슬리더</span>의 다리와 꼬리가 젖어 있는 것을 보았다. 당시에는 경황이 없어 무심코 넘겼으나, 지금 생각해보니 무척 이상한 일이었다.</li>
+      <li><strong>17:00 소집 당시의 기억</strong>: 수색 도중 소집 명령을 받고 왕좌의 방에 모였을 때, <span class="character-slither">슬리더</span>의 오른쪽에 서 있었다. 곁눈으로 보니 <span class="character-slither">슬리더</span>의 다리와 꼬리가 젖어 있었다. 그때는 경황이 없어 그냥 넘겼지만, 지금 생각해 보니 이상한 일이다.</li>
     </ul>
   </section>
 </div>

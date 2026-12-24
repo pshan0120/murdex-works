@@ -28,7 +28,7 @@
     <div class="section-title">공통 정보</div>
     <div class="intro-narrative">
       <p>
-        서력 3025년. 기나긴 10년 전쟁 끝에 마침내 압제자 <span class="character-solite">솔라이트</span>의 본성인 <span class="emphasis">화이트스컬 성채</span>를 함락시킨 반역자들의 연합 <span class="character-bastards">바스타즈</span>.
+        서력 3025년, 반역자들의 연합 <span class="character-bastards">바스타즈</span>는 10년 전쟁 끝에 <span class="character-solite">솔라이트</span>의 본성인 <span class="emphasis">화이트스컬 성채</span>를 함락시켰습니다.
       </p>
       <p>
         수장 <span class="character-skullcrusher">스컬크러셔</span>의 손에 지배자 <span class="character-goldenking">골든 킹</span>이 처단되며 우주에는 마침내 새로운 평화가 찾아온 듯했습니다.<br>
@@ -36,13 +36,13 @@
       </p>
     </div>
     <ul class="info-list">
-      <li><strong>솔라이트에 대하여</strong>: <span class="character-goldenking">골든 킹</span>이 이끄는 우주의 거대 통치 연합으로, 전 우주에 자신들의 질서를 강요해 왔습니다. 그들은 정의를 내세워 평화를 수호한다고 주장하지만, 실상은 반대 세력을 무자비하게 탄압하는 압제적인 통치를 이어왔습니다.</li>
+      <li><strong>솔라이트</strong>: <span class="character-goldenking">골든 킹</span>이 이끄는 우주의 거대 통치 연합으로, 전 우주에 자신들의 질서를 강요해 왔습니다. 그들은 정의와 평화를 지킨다고 주장하지만, 실제로는 반대하는 세력을 무자비하게 탄압해 왔습니다.</li>
       <li><strong>신들의 전쟁</strong>: 약 30년 전, 마신 <span class="mystery">다크 시리어스</span>가 이끄는 암흑 군단과 <span class="character-solite">솔라이트</span>가 격돌한 전 우주적 대전쟁입니다. <span class="character-solite">솔라이트</span>는 <span class="mystery">다크 시리어스</span>를 봉인하고 전쟁을 승리로 이끌었습니다.</li>
       <li><strong>10년 전쟁</strong>: 수장 <span class="character-skullcrusher">스컬크러셔</span>를 필두로 한 연합 <span class="character-bastards">바스타즈</span>가 <span class="character-solite">솔라이트</span>의 폭정을 끝내기 위해 벌여온 전쟁입니다. 오늘 <span class="emphasis">화이트스컬 성채</span>가 함락되고 <span class="character-goldenking">골든 킹</span>이 처단되면서 마침내 승리로 종지부를 찍었습니다.</li>
-      <li><strong>속성에 대하여</strong>: 이 세계의 모든 존재는 고유한 <span class="emphasis">속성</span>을 지니고 있습니다.</li>
-      <li><strong>종족에 대하여</strong>: 이 세계관에는 <span class="emphasis">인간</span> 외에도 <span class="emphasis">수인종</span>과 <span class="emphasis">마족</span> 등 다양한 종족이 공존하며 살아가고 있습니다.</li>
-      <li><strong>성채의 보안</strong>: <span class="emphasis">화이트스컬 성채</span>는 <span class="character-bastards">바스타즈</span> 군대에 의해 완전히 점령되었으며, 현재 성의 모든 출입구는 철통같이 경비되고 있습니다. <span class="emphasis">외부로부터의 침입이나 내부 인원의 무단 이탈은 절대 불가능</span>한 상태입니다.</li>
-      <li><strong>승전 연회</strong>: 승리를 자축하는 성대한 연회가 <span class="emphasis">18:00</span>에 예정되어 있습니다. 현재 시각은 <span class="emphasis">17:00</span>, 수장 <span class="character-skullcrusher">스컬크러셔</span>의 명령에 따라 수색 임무를 완수하기 전까지 이제 한 시간의 여유만이 남아 있습니다.</li>
+      <li><strong>속성</strong>: 이 세계의 모든 존재는 고유한 <span class="emphasis">속성</span>을 지니고 있습니다.</li>
+      <li><strong>종족</strong>: 이 세계에는 <span class="emphasis">인간</span> 외에도 <span class="emphasis">수인종</span>과 <span class="emphasis">마족</span> 등 다양한 종족이 살고 있습니다.</li>
+      <li><strong>성채의 보안</strong>: <span class="character-bastards">바스타즈</span> 군대가 <span class="emphasis">화이트스컬 성채</span>를 완전히 점령하고 모든 출입구를 지키고 있습니다. <span class="emphasis">밖에서 들어올 수도, 안에서 몰래 나갈 수도 없습니다.</span></li>
+      <li><strong>승전 연회</strong>: 승리를 자축하는 성대한 연회가 <span class="emphasis">18:00</span>에 예정되어 있습니다. 현재 시각은 <span class="emphasis">17:00</span>입니다. 수색을 마치기까지 한 시간이 남았습니다.</li>
     </ul>
   </section>
 
@@ -62,7 +62,7 @@
       그 후 10년의 전쟁 동안 <span class="emphasis">특공대장</span>으로서 은밀한 타격 임무를 완수하며 활약했다. 하지만 그 이면에는 오직 <span class="character-eldritch">엘드리치</span>의 도구로 소모되며 위험한 전장으로 내몰리는 현실이 있었다.
     </p>
     <p>
-      이처럼 분노가 치밀 때마다 당신은 홀로 마족의 기호품인 <span class="emphasis">흑요석</span>을 씹으며 감정을 삭혔다. 하지만 계약에 묶여 <span class="character-eldritch">엘드리치</span>를 심판할 방법이 없었기에, 결국 굴레에서 벗어날 수 없을지도 모른다는 무력감에 빠졌다. 그럴 때마다 마족들 사이에서 전해 내려오던 <span class="emphasis">심연의 적석</span>에 대한 이야기를 떠올렸다. 아득한 옛날 수인종과의 전쟁에서 패배하며 빼앗겼다는 마족의 보물. 그것을 가진 마족은 그 어떤 계약에도 구속받지 않는 권능을 가지게 된다고 했다. 그것이 비록 전설 같은 이야기라도, 혹시라도 손에 넣을 수 있다면 얼마나 좋을까 하는 상상을 해왔다.
+      분노가 치밀 때마다 당신은 홀로 마족의 기호품인 <span class="emphasis">흑요석</span>을 씹으며 감정을 삭였다. 하지만 계약에 묶여 <span class="character-eldritch">엘드리치</span>를 심판할 방법이 없었기에, 결국 굴레에서 벗어날 수 없을지도 모른다는 무력감에 빠졌다. 그럴 때마다 마족들 사이에서 전해 내려오던 <span class="emphasis">심연의 적석</span>에 대한 이야기를 떠올렸다. 아득한 옛날 수인종과의 전쟁에서 패배하며 빼앗겼다는 마족의 보물. 그것을 가진 마족은 그 어떤 계약에도 구속받지 않는 권능을 가지게 된다고 했다. 전설일 뿐이라고 생각하면서도, 그 보물을 손에 넣는 상상을 하곤 했다.
     </p>
     <p>
       오늘 오전, 공성전이 시작되자 고공에서 <span class="emphasis">마법탑</span>으로 강습한 당신은 <span class="emphasis">일반 마법에 면역</span>이 있는 체질을 앞세워 <span class="emphasis">마력을 방출</span>해 <span class="character-solite">골든 서클</span> 마법사들을 폭사시켰다. 하지만 정오 무렵 어디서 발동되었는지 알 수 없는 강력한 <span class="emphasis">빛의 마법</span>에 간접적인 타격을 입어 일시적으로 힘을 잃고 탈진했다. 무력하게 주저앉은 그 순간 30년 전의 공포가 생생하게 떠올랐으나, 다행히 합류한 <span class="character-malice">말리스</span>가 병력을 지휘한 덕분에 무사히 16시경 마법탑 공략을 마쳤다.
@@ -71,13 +71,13 @@
       <span class="character-skullcrusher">스컬크러셔</span>는 모든 멤버를 <span class="emphasis">왕좌의 방</span>으로 소집한 뒤, 승리를 선포하며 각자의 수색 임무를 하달했다. 당신이 배정받은 구역은 <span class="emphasis">무기고</span>였다. 그곳을 수색하던 중 진열대 구석에서 <span class="character-eldritch">엘드리치</span>가 남긴 쪽지를 발견했다. 그 안에는 전쟁 후에도 계약이 계속될 것이며 영원히 하수인으로 남으라는 조롱이 담겨 있었다.
     </p>
     <p>
-      절망과 분노를 삭이던 중, 16시 30분경 참모장 <span class="character-malice">말리스</span>가 찾아왔다. 이유는 모르겠지만, 그녀는 교묘한 말솜씨로 <span class="character-eldritch">엘드리치</span>를 제거하려는 의도를 넌지시 내비쳤다. 당신은 계약주를 해치는 일은 절대 불가하다며 완강히 거절했다. 그러자 당황한 그녀는 잔당으로부터 보호할 방어용 부비트랩이라며 다급히 말을 바꿨다.
+      절망과 분노를 삭이던 중, 16시 30분경 참모장 <span class="character-malice">말리스</span>가 찾아왔다. 이유는 모르겠지만, 그녀는 교묘한 말솜씨로 <span class="character-eldritch">엘드리치</span>를 제거하려는 의도를 넌지시 내비쳤다. 당신은 계약주를 해치는 일은 절대 불가하다며 완강히 거절했다. 그러자 당황한 그녀는 <span class="character-eldritch">엘드리치</span>를 잔당에게서 지켜 줄 방어용 부비트랩이라며 다급히 말을 바꿨다.
     </p>
     <p>
-      비록 진짜 목적을 숨긴 얄팍한 거짓말이었으나 오히려 당신에겐 그 명분이 필요했다. '방어 트랩'이라는 핑계라면 계약의 맹점을 찔러 금기를 피할 수 있으리라 계산한 것이다. 결국 당신은 알면서도 속아 넘어간 척하며 제안을 수락했다.
+      비록 진짜 목적을 숨긴 얄팍한 거짓말이었으나 오히려 당신에겐 그 명분이 필요했다. '방어 트랩'이라고 믿은 셈 치면 계약의 금기를 피할 수 있으리라 계산한 것이다. 결국 당신은 알면서도 속아 넘어간 척하며 제안을 수락했다.
     </p>
     <p>
-      우선 당신은 그녀가 건넨 <span class="emphasis">투명 망토</span>를 두르고 도구들을 챙겨 아무도 없는 <span class="emphasis">서재</span>로 향했다. 서재 한가운데 놓인 의자 바로 위에는 바닥에서 3미터쯤 되는 높이로 화려한 <span class="emphasis">샹들리에</span>가 매달려 있었다. 당신은 그 아래쪽 금속 프레임 한 곳에 <span class="emphasis">마나플레어 와이어</span>를 감고, 와이어 끝에 <span class="emphasis">단검</span>을 날끝이 아래로 향하게 매달아 의자 바로 위에 오게 했다. 마력이 닿아 와이어가 타서 끊어지면 단검이 의자에 앉은 사람의 정수리로 곧장 떨어지는 구조였다. 크리스털 장식 사이에는 내부가 드러나도록 가공한 <span class="emphasis">몽유석</span>을 숨겨 두어, 기화한 가스가 앉은 사람을 잠들게 하도록 했다. 이렇게 트랩을 완성하고 16시 40분경 <span class="emphasis">연구실</span>로 돌아가 완료를 보고하자, 그녀는 잔당이 나타나면 신호할 테니 그에 맞춰 마력을 방출하라고 지시했다. 이에 당신은 끝까지 속은 척 <span class="character-eldritch">엘드리치</span>를 지키기 위해 그리하겠다고 답했다. 이제 방어 명분 뒤에 숨은 이 간접적인 죽음이야말로 노예 신분에서 해방될 유일한 길이라 믿고 있다.
+      우선 당신은 그녀가 건넨 <span class="emphasis">투명 망토</span>를 두르고 도구들을 챙겨 아무도 없는 <span class="emphasis">서재</span>로 향했다. 서재 한가운데 놓인 의자 바로 위에는 바닥에서 3미터쯤 되는 높이로 화려한 <span class="emphasis">샹들리에</span>가 매달려 있었다. 당신은 그 아래쪽 금속 프레임 한 곳에 <span class="emphasis">마나플레어 와이어</span>를 감고, 와이어 끝에 <span class="emphasis">단검</span>을 날끝이 아래로 향하게 매달아 의자 바로 위에 오게 했다. 마력이 닿아 와이어가 타서 끊어지면 단검이 의자에 앉은 사람의 정수리로 곧장 떨어지는 구조였다. 크리스털 장식 사이에는 내부가 드러나도록 가공한 <span class="emphasis">몽유석</span>을 숨겨 두어, 기화한 가스가 앉은 사람을 잠들게 하도록 했다. 이렇게 트랩을 완성하고 16시 40분경 <span class="emphasis">연구실</span>로 돌아가 완료를 보고하자, 그녀는 잔당이 나타나면 신호할 테니 그에 맞춰 마력을 방출하라고 지시했다. 이에 당신은 끝까지 속은 척 <span class="character-eldritch">엘드리치</span>를 지키기 위해 그리하겠다고 답했다. 당신은 직접 손을 대지 않고 그를 죽게 하는 것이 노예 신분에서 벗어날 유일한 길이라 믿고 있다.
     </p>
   </section>
 
@@ -88,7 +88,7 @@
     <ul class="goal-list">
       <li><strong>10:00~11:00</strong>: <span class="emphasis">화이트스컬 공성전</span> 시작. 고공에서 <span class="emphasis">마법탑</span> 꼭대기로 강습하여 난입. 일반 마법에 면역인 체질을 이용해 적의 공격을 무력화하며 마력을 폭발적으로 방출함. 적들의 마력과 반응한 연쇄적인 마력 역류 폭발로 수십 명의 마법사들을 폭사시킴.</li>
       <li><strong>11:00~12:00</strong>: <span class="emphasis">마법탑</span> 내부의 복잡한 통로를 장악하며 남은 <span class="character-solite">골든 서클</span> 마법사들과 방어 병력을 공격.</li>
-      <li><strong>12:00~16:00</strong>: 어디선가 발동된 강력한 <span class="emphasis">빛의 마법</span>에 간접 타격을 입어 탈진함. 그 무력감으로 인해 30년 전의 공포가 떠올라 주저앉은 채 마력을 갈무리함. 그동안 <span class="character-malice">말리스</span>가 병력을 지휘해 남은 저항군을 소탕하고 마법탑 공략을 마무리함.</li>
+      <li><strong>12:00~16:00</strong>: 어디선가 발동된 강력한 <span class="emphasis">빛의 마법</span>에 간접 타격을 입어 탈진함. 그 무력감에 30년 전의 공포가 떠올라 주저앉은 채 마력을 갈무리함. 그동안 <span class="character-malice">말리스</span>가 병력을 지휘해 남은 저항군을 소탕하고 마법탑 공략을 마무리함.</li>
       <li><strong>16:00</strong>: <span class="emphasis">왕좌의 방</span>으로 합류. <span class="character-skullcrusher">스컬크러셔</span>로부터 <span class="emphasis">무기고</span> 수색 및 조사를 지시받음.</li>
       <li><strong>16:10~16:30</strong>: <span class="emphasis">무기고</span> 구석에서 <span class="character-eldritch">엘드리치</span>가 남겨둔 종신 노예 계약 쪽지를 발견하고 극도로 절망함.</li>
       <li><strong>16:30~16:40</strong>: <span class="emphasis">무기고</span>로 찾아온 <span class="character-malice">말리스</span>와 접촉함. 암살 제안을 거절했으나, 잔당 소탕용 부비트랩이라는 거짓말에 뻔히 알면서도 속은 척 동조함. 저주를 피할 방어 명분을 얻은 뒤 트랩 부품과 <span class="emphasis">투명 망토</span>를 건네받음.</li>
@@ -112,12 +112,12 @@
   <!-- 인물 관계 -->
   <section class="content-section">
     <div class="section-title">인물 관계</div>
-    <p><strong><span class="character-skullcrusher">스컬크러셔에 대해</span></strong>: 10년 전 <span class="character-eldritch">엘드리치</span>의 소개로 합류를 허락한 수장이다. 당신의 정체를 모른 채 실력만으로 특공대장 직위를 주었다. 그의 무력과 지휘력을 인정하며, 자유를 얻은 후엔 대등한 전우로 남고자 한다.</p>
-    <p><strong><span class="character-eldritch">엘드리치에 대해</span></strong>: 10년 전 정체를 빌미로 <span class="emphasis">마법 계약서</span>를 강요한 계약주다. 약속과 달리 쪽지로 영구적인 종속을 통보했다. 오늘 밤 그가 파멸하여 계약에서 해방되기를 기다리고 있다.</p>
-    <p><strong><span class="character-malice">말리스에 대해</span></strong>: 오늘 무기고로 찾아와 암살 의중을 넌지시 내비쳤다. 저주를 피하기 위해 완강히 거절했으나, '방어용 부비트랩'이라는 명분을 빌려 암살 계획에 동참했다. 그녀를 통해 자유를 얻으려 하지만, 약점을 잡힌 상태라 늘 경계하고 있다.</p>
-    <p><strong><span class="character-slither">슬리더에 대해</span></strong>: 기습과 암살 전문이다. 그의 예리한 감각이 정체나 계획을 눈치챌까 우려한다. 사태가 틀어지면 가장 먼저 위협이 될 대상이므로 가급적 시선이 닿지 않게 행동 중이다.</p>
-    <p><strong><span class="character-gorehoof">고어후프에 대해</span></strong>: 지난 10년간 자주 합을 맞춘 선봉장이다. 파괴적인 전투 방식은 인정하나, 충동적인 성향이 비밀 유지와 탈출 계획에 변수가 될 수 있어 일정한 거리를 두고 있다.</p>
-    <p><strong><span class="character-elantra">엘란트라에 대해</span></strong>: 부대를 지휘하는 대장군이다. 그녀의 전략 덕에 기습 성공률이 높았다. 하지만 지나치게 분석적인 성향 탓에 정체가 들통날 것을 경계하여 사적인 교류는 철저히 배제하고 있다.</p>
+    <p><strong><span class="character-skullcrusher">스컬크러셔</span></strong>: 10년 전 <span class="character-eldritch">엘드리치</span>의 소개로 합류를 허락한 수장이다. 당신의 정체를 모른 채 실력만으로 특공대장 직위를 주었다. 그의 무력과 지휘력을 인정하며, 자유를 얻은 후엔 대등한 전우로 남고자 한다.</p>
+    <p><strong><span class="character-eldritch">엘드리치</span></strong>: 10년 전 정체를 빌미로 <span class="emphasis">마법 계약서</span>를 강요한 계약주다. 약속과 달리 쪽지로 영구적인 종속을 통보했다. 오늘 밤 그가 파멸하여 계약에서 해방되기를 기다리고 있다.</p>
+    <p><strong><span class="character-malice">말리스</span></strong>: 오늘 무기고로 찾아와 암살 의중을 넌지시 내비쳤다. 저주를 피하기 위해 완강히 거절했으나, '방어용 부비트랩'이라는 명분을 빌려 암살 계획에 동참했다. 그녀를 통해 자유를 얻으려 하지만, 약점을 잡힌 상태라 늘 경계하고 있다.</p>
+    <p><strong><span class="character-slither">슬리더</span></strong>: 기습과 암살 전문이다. 그의 예리한 감각이 정체나 계획을 눈치챌까 우려한다. 사태가 틀어지면 가장 먼저 위협이 될 대상이므로 가급적 시선이 닿지 않게 행동 중이다.</p>
+    <p><strong><span class="character-gorehoof">고어후프</span></strong>: 지난 10년간 자주 합을 맞춘 선봉장이다. 파괴적인 전투 방식은 인정하나, 충동적인 성향이 비밀 유지와 탈출 계획에 변수가 될 수 있어 일정한 거리를 두고 있다.</p>
+    <p><strong><span class="character-elantra">엘란트라</span></strong>: 부대를 지휘하는 대장군이다. 그녀의 전략 덕에 기습 성공률이 높았다. 하지만 지나치게 분석적인 성향 탓에 정체가 들통날 것을 경계하여 사적인 교류는 철저히 배제하고 있다.</p>
   </section>
   <section class="content-section">
     <details>
@@ -130,7 +130,7 @@
       </summary>
       <div class="collapsible-content">
         <ul class="goal-list">
-          <li><span class="character-malice">말리스</span>와 우선적으로 밀담을 나누어 알리바이를 맞춰 두는 것이 유리합니다. 단, 그녀를 전적으로 신뢰하지는 마세요. 각자의 목적을 위해 임시로 결성된 위태로운 공조일 뿐, 언제 서로에게 책임을 떠넘길지 모릅니다.</li>
+          <li><span class="character-malice">말리스</span>와 같은 조가 되면 밀담으로 알리바이를 맞춰 두는 것이 유리합니다. 단, 그녀를 전적으로 신뢰하지는 마세요. 각자의 목적을 위해 임시로 결성된 위태로운 공조일 뿐, 언제 서로에게 책임을 떠넘길지 모릅니다.</li>
         </ul>
       </div>
     </details>
@@ -143,7 +143,7 @@
   <p class="guide-text">※ 노출 여부가 별도의 감점으로 이어지지는 않으나, 가급적 숨기는 것을 권장합니다.</p>
   <ul>
     <li><strong>마신 군단의 탈영병</strong>: 30년 전 세상을 파괴하던 마신 <span class="mystery">다크 시리어스</span> 군단의 탈영병이었다는 사실은 당신의 가장 치명적인 약점이다. 이것이 밝혀지는 순간 당신은 전 우주에서 공공의 적이 되어 처단당할 것이다.</li>
-    <li><strong>살인 트랩 설치 가담</strong>: 16:40경 <span class="character-malice">말리스</span>가 거짓말로 제안한 살인 트랩을, 뻔히 알면서도 속은 척하며 <span class="emphasis">서재</span>에 설치했다. 본심은 엘드리치 암살에 동조한 것이었으나, 겉으로는 '잔당으로부터 <span class="character-eldritch">엘드리치</span>를 방어한다'는 명분을 내세웠으므로 마법 계약의 금기를 회피할 수 있으리라 믿고 있다. 다만 당신 스스로 마력을 방출한 적은 없어서, 트랩이 실제로 무엇에 반응해 작동했는지는 당신도 알지 못한다.</li>
+    <li><strong>살인 트랩 설치 가담</strong>: 16:40경 <span class="character-malice">말리스</span>가 거짓말로 제안한 살인 트랩을, 뻔히 알면서도 속은 척하며 <span class="emphasis">서재</span>에 설치했다. 본심은 엘드리치 암살에 동조한 것이었으나, 겉으로는 '잔당으로부터 <span class="character-eldritch">엘드리치</span>를 방어한다'는 명분을 내세웠으므로 마법 계약의 금기를 회피할 수 있으리라 믿고 있다. </li>
   </ul>
 </div>
 
@@ -154,13 +154,13 @@
   <section class="content-section">
     <div class="section-title">메인 목표 - 발로그</div>
     <ul class="goal-list">
-      <li><strong>암살 의도 부인</strong>: <span class="character-malice">말리스</span>가 둘러댄 '방어용 부비트랩'이라는 명분을 방패 삼아 암살 의도를 철저히 부인하라. 해당 트랩을 설치한 주체가 당신으로 지목되지 않도록 알리바이를 관리하는 것이 최우선이다.</li>
+      <li><strong>암살 의도 부인</strong>: <span class="character-malice">말리스</span>가 둘러댄 '방어용 부비트랩'이라는 명분을 방패 삼아 암살 의도를 철저히 부인하라. 트랩을 설치한 사람이 당신이라는 것을 들키지 않도록 알리바이부터 준비하라.</li>
     </ul>
   </section>
   <section class="content-section">
     <div class="section-title">서브 목표 - 발로그</div>
     <ul class="goal-list">
-      <li><strong>심연의 적석 확인</strong>: 어딘지 모르게 끌리는 느낌이 있다. 전설로만 들어온 그 보물이 정말 이 성 안에 있는지 확인해야 한다.</li>
+      <li><strong>심연의 적석 확인</strong>: 이 성에 들어온 뒤로 무언가가 당신을 끌어당기는 느낌이 든다. 전설로만 들어온 그 보물이 정말 이 성 안에 있는지 확인해야 한다.</li>
     </ul>
   </section>
 </div>
@@ -194,7 +194,7 @@
     </p>
     <ul class="goal-list">
       <li><strong>18:10</strong>: <span class="character-skullcrusher">스컬크러셔</span>의 지시에 따라 <span class="character-eldritch">엘드리치</span>를 데리러 <span class="emphasis">서재</span>로 이동함.</li>
-      <li><strong>18:15</strong>: <span class="emphasis">서재</span>에 도착하여 <span class="character-eldritch">엘드리치</span>가 사망해 있는 것을 발견. 자신이 샹들리에에 매달아 두었던 <span class="emphasis">단검</span>이 정수리에 꽂혀 있는 것을 보고 소스라치게 놀람. 급히 <span class="emphasis">단검</span>을 회수한 뒤 <span class="emphasis">문서고</span>로 이동하여, 원래 <span class="emphasis">단검</span>이 있던 선반 구석에 돌려두고 <span class="emphasis">연회장</span>으로 복귀.</li>
+      <li><strong>18:15</strong>: <span class="emphasis">서재</span>에 도착하여 <span class="character-eldritch">엘드리치</span>가 숨져 있는 것을 발견. 당신이 샹들리에에 매달아 두었던 <span class="emphasis">단검</span>이 정수리에 꽂혀 있는 것을 보고 소스라치게 놀람. 급히 <span class="emphasis">단검</span>을 회수한 뒤 <span class="emphasis">문서고</span>로 이동하여, 원래 <span class="emphasis">단검</span>이 있던 선반 구석에 돌려두고 <span class="emphasis">연회장</span>으로 복귀.</li>
     </ul>
   </section>
 </div>

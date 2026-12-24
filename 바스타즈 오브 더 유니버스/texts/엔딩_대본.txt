@@ -26,210 +26,196 @@ EndingID : 9af7209a-02a2-407c-9aff-08a118876b4c
 대본
 
 [1] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 마지막 촛불이 흔들리는 왕좌의 방. 생존자들의 눈은 모두 한 사람, 수장 <span class="character-skullcrusher">스컬크러셔</span>를 향해 있었다.
+    담당 플레이어: 고어후프
+    대사: 마지막 촛불이 흔들리는 왕좌의 방. 모두의 눈이 수장 <span class="character-skullcrusher">스컬크러셔</span>를 향해 있었다.
 
 [2] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 날 배신했던 <span class="character-goldenking">골든 킹</span>의 개, <span class="character-solite">류크</span>. 그 이름을 이런 곳에서 다시 듣게 되다니... 이보다 더한 오산이 있을까요.
+    대사: 이제 <span class="character-solite">류크</span>라고 불러야겠군요. <span class="character-goldenking">골든 킹</span>의 심복이 우리 수장이었다니, 10년을 감쪽같이 속았네요.
 
 [3] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: ...류크. 내 종족의 씨를 말린 놈이, 우리 대장 낯짝을 하고 있었다고?
+    대사: <span class="character-solite">류크</span>라면 우리 부족을 몰살한 놈이잖아! 내가 그런 놈을 대장으로 모셨단 말이냐!
 
 [4] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 수장의 검은 고대 유물로 알려졌으나 실제로는 마신의 것이었습니다. 그런 자를 지휘관으로 믿었다니, 더는 신뢰할 근거가 없군요.
-
-[5] 화자 타입: PLAYER
-    화자: 발로그
-    화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: <span class="character-solite">솔라이트</span>의 기사가 우리를 이용해 왕좌에 올랐다. 처음부터, 그게 목적이었다.
-
-[6] 화자 타입: PLAYER
     화자: 슬리더
     화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: 서기관을 베고, 입을 막았지. ...내가 끝낸다.
+    대사: 늪지대를 토벌한 기사도 <span class="character-solite">류크</span>였다. 거긴 내 고향이다.
+
+[5] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 현자님은 그 정체를 알고 계셨습니다. 입을 막을 이유는 충분합니다.
+
+[6] 화자 타입: PLAYER
+    화자: 발로그
+    화자 표시 HTML: <span class="character-balrog">발로그</span>
+    대사: 서기관도 같은 이유로 죽였다. <span class="character-eldritch">엘드리치</span>라고 살려 뒀을 리 없다.
 
 [7] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...전부 사실이다. 하지만 그때는 그럴 수밖에 없었다.
+    대사: <span class="character-solite">류크</span>가 맞다. 서기관도 내가 베었다. 하지만 <span class="character-eldritch">엘드리치</span>는 내가 죽이지 않았다!
 
 [8] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: 아무도 그 말을 듣지 않았다. 처형이 결정되는 순간, <span class="character-skullcrusher">스컬크러셔</span>의 대검이 촛불 그림자를 갈랐다.
+    담당 플레이어: 말리스
+    대사: 아무도 그 말을 믿지 않았다. 처형이 결정되자 <span class="character-skullcrusher">스컬크러셔</span>가 대검을 뽑아 들었다.
 
 [9] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...이대로는, 끝낼 수 없다!
+    대사: 여기서 이렇게 죽을 수는 없다! 비켜라!
 
 [10] 화자 타입: DIRECTIVE
     담당 플레이어: 엘란트라
-    대사: 칼끝이 <span class="character-malice">말리스</span>의 목을 노렸다. <span class="character-gorehoof">고어후프</span>가 그 앞을 막아서며 도끼로 받아냈고, 불티가 사방으로 튀었다.
+    대사: 칼끝이 <span class="character-malice">말리스</span>의 목을 노렸다. <span class="character-gorehoof">고어후프</span>가 그 앞을 막아서며 도끼로 대검을 받아냈다. 불티가 사방으로 튀었다.
 
 [11] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: 여기선 못 지나간다! 네가 노릴 사람은 여기 없어!
+    대사: <span class="character-malice">말리스</span>는 못 건드린다! 나부터 상대해라!
 
 [12] 화자 타입: DIRECTIVE
     담당 플레이어: 발로그
-    대사: 힘겨루기가 이어지는 사이, <span class="character-elantra">엘란트라</span>의 투창이 투구를 스치며 시야를 흔들었다. 그 틈에 <span class="character-balrog">발로그</span>의 그림자가 머리 위에서 떨어져 내렸다.
+    대사: 두 사람이 힘을 겨루는 사이, <span class="character-elantra">엘란트라</span>의 투창이 <span class="character-skullcrusher">스컬크러셔</span>의 투구를 스쳤다. 그가 고개를 돌려 피했다.
 
 [13] 화자 타입: PLAYER
     화자: 엘란트라
     화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 시야는 제가 가렸습니다, 위를 부탁합니다!
+    대사: <span class="character-balrog">발로그</span>, 지금입니다! 위가 비었습니다!
 
-[14] 화자 타입: PLAYER
+[14] 화자 타입: DIRECTIVE
+    담당 플레이어: 슬리더
+    대사: <span class="character-balrog">발로그</span>가 천장에서 떨어져 내리며 <span class="character-skullcrusher">스컬크러셔</span>의 어깨를 짓눌렀다. <span class="character-skullcrusher">스컬크러셔</span>의 무릎이 꺾였다. 그의 등 뒤에는 벽을 타고 온 <span class="character-slither">슬리더</span>가 있었다.
+
+[15] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 위는, 내가 막는다.
-
-[15] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: 어깨를 짓누르는 무게에 <span class="character-skullcrusher">스컬크러셔</span>의 무릎이 꺾였다. 등 뒤로 이미 벽을 타고 따라붙어 있던 <span class="character-slither">슬리더</span>가, 마지막 틈을 놓치지 않았다.
+    대사: 붙잡았다. <span class="character-slither">슬리더</span>, 끝내라.
 
 [16] 화자 타입: PLAYER
     화자: 슬리더
     화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...여기까지다. 조용히 끝내 주지.
+    대사: 움직이지 마라. 금방 끝난다.
 
 [17] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: 단검이 갑옷 이음새를 정확히 파고들었다.
+    담당 플레이어: 엘드리치
+    대사: <span class="character-slither">슬리더</span>의 단검이 갑옷 이음새를 파고들었다.
 
 [18] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...나는 다만, 살아남으려 했을 뿐이다.
+    대사: <span class="character-eldritch">엘드리치</span>는… 내 목숨을 살려 준 분이다. 내가 어떻게 그분을…
 
 [19] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: <span class="character-skullcrusher">스컬크러셔</span>가 무너졌다.
+    담당 플레이어: 고어후프
+    대사: <span class="character-skullcrusher">스컬크러셔</span>는 말을 맺지 못하고 쓰러졌다.
 
 [20] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: '살아남으려 했다'라... 마지막까지 자기 합리화군요.
+    대사: <span class="character-eldritch">엘드리치</span>가 목숨을 살려 줬다고요? 그런 얘기는 한 번도 못 들었는데요.
 
 [21] 화자 타입: PLAYER
-    화자: 고어후프
-    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: 속이 시원하진 않다만, 끝은 끝이지.
-
-[22] 화자 타입: PLAYER
     화자: 엘란트라
     화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 사건은 종결됐습니다. 남은 건 정리뿐이군요.
+    대사: 죽는 순간까지 거짓말을 할 이유가 있을까요. 뭔가 놓친 것 같습니다.
 
-[23] 화자 타입: PLAYER
-    화자: 발로그
-    화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 이걸로 끝인가.
+[22] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 이제 와서 따져 봐야 뭐 해. 어쨌든 우리 부족을 몰살한 놈이야.
 
-[24] 화자 타입: PLAYER
-    화자: 슬리더
-    화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...조용해졌군.
+[23] 화자 타입: DIRECTIVE
+    담당 플레이어: 스컬크러셔
+    대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-skullcrusher">스컬크러셔</span>의 시신으로 스며들었다.
 
-[25] 화자 타입: DIRECTIVE
+[24] 화자 타입: DIRECTIVE
     담당 플레이어: 말리스
-    대사: 잠깐의 시간이 흘렀다.
+    대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 뒤틀린 육신이 일어섰다. 그 모습은 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>였다.
 
-[26] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-skullcrusher">스컬크러셔</span>의 시신으로 스며들었다.
+[25] 화자 타입: PLAYER
+    화자: 엘드리치
+    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
+    대사: <span class="character-solite">류크</span>, 10년을 공들여 키운 보람이 있구나. 이 몸은 내가 잘 쓰마.
+
+[26] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: 그 목소리… <span class="character-eldritch">엘드리치</span>? 당신이 마신이었다고요?
 
 [27] 화자 타입: DIRECTIVE
     담당 플레이어: 엘란트라
-    대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 뒤틀린 육신이 일어섰다. 본모습, 마신 <span class="mystery">다크 시리어스</span>였다.
+    대사: <span class="character-malice">말리스</span>는 그 자리에서 굳어 버렸다. 하지만 곧 정신을 차리고 소리쳤다.
 
 [28] 화자 타입: PLAYER
-    화자: 엘드리치
-    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: ...됐다. 드디어, 돌아왔군.
-
-[29] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: <span class="character-eldritch">엘드리치</span>...? 아니, 그럴 리가...
+    대사: 다들 흩어져요! 뭉쳐 있으면 한꺼번에 당해요!
 
-[30] 화자 타입: DIRECTIVE
+[29] 화자 타입: DIRECTIVE
     담당 플레이어: 발로그
-    대사: <span class="character-malice">말리스</span>는 그 자리에서 굳어 버렸다. 하지만 짧은 침묵 끝에 이를 악물고 소리쳤다.
+    대사: <span class="character-gorehoof">고어후프</span>가 먼저 뛰어들어 도끼를 내리쳤다. 마신은 가볍게 피하더니 손등으로 그를 후려쳤다. 그의 거구가 돌기둥을 부수며 처박혔다.
 
-[31] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 전원 흩어져요! 붙잡히면 끝이에요!
-
-[32] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: 명령이 끝나기도 전에 <span class="character-gorehoof">고어후프</span>가 뛰어들었다. 도끼는 조금 전과 똑같은 궤적을 그렸지만, 그 자리엔 이미 아무도 없었다. 대답 대신 날아든 손등에 그의 거구가 돌기둥을 부수며 처박혔다.
-
-[33] 화자 타입: PLAYER
+[30] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: ...크르릉! 어림도 없다!
+    대사: 크윽… 스치지도 않았어! <span class="character-malice">말리스</span>, 도망쳐!
 
-[34] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: <span class="character-elantra">엘란트라</span>의 투창이 가슴팍을 노리고 날아갔다. 하지만 닿기도 전에 재가 되어 흩날렸다.
+[31] 화자 타입: DIRECTIVE
+    담당 플레이어: 슬리더
+    대사: <span class="character-elantra">엘란트라</span>의 투창이 마신의 가슴으로 날아갔다. 하지만 닿기도 전에 재가 되어 흩어졌다.
 
-[35] 화자 타입: PLAYER
+[32] 화자 타입: PLAYER
     화자: 엘란트라
     화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: ...무기가 전혀 통하지 않는군요. 물리 공격으로는, 승산이 없습니다.
+    대사: 창이 닿지도 않습니다! 다들 물러나십시오!
 
-[36] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: 그 위로 <span class="character-balrog">발로그</span>가 내리꽂혔다. 마신은 돌아보지도 않고 한 손으로 그의 목을 잡아채, 그대로 바닥에 처박았다.
+[33] 화자 타입: DIRECTIVE
+    담당 플레이어: 스컬크러셔
+    대사: 마신이 손을 휘두르자 <span class="character-elantra">엘란트라</span>가 벽까지 날아가 쓰러졌다. 이번에는 <span class="character-balrog">발로그</span>가 위에서 덮쳤다. 마신은 돌아보지도 않고 한 손으로 그의 목을 잡아 바닥에 내리쳤다.
 
-[37] 화자 타입: PLAYER
+[34] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: ...이 압도적인 격차. 30년 전과, 조금도 다르지 않다.
+    대사: 틀림없다… 30년 전, 내가 섬기던 그 마신이다.
 
-[38] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 벽을 타고 접근한 <span class="character-slither">슬리더</span>의 단검이 뻗어 나왔지만, 마신의 눈은 이미 그를 향해 있었다. 목이 꺾이는 소리와 함께 그가 쓰러졌다.
+[35] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘드리치
+    대사: <span class="character-slither">슬리더</span>가 벽을 타고 마신의 등 뒤로 다가갔다. 그런데 단검을 뻗기도 전에 마신과 눈이 마주쳤다.
 
-[39] 화자 타입: PLAYER
+[36] 화자 타입: PLAYER
     화자: 슬리더
     화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...읽혔다.
+    대사: 어떻게 알았지…?
 
-[40] 화자 타입: DIRECTIVE
+[37] 화자 타입: DIRECTIVE
     담당 플레이어: 고어후프
-    대사: 홀로 남은 <span class="character-malice">말리스</span> 앞으로, 마신이 서두르지 않고 다가섰다.
+    대사: 목이 꺾이는 소리와 함께 <span class="character-slither">슬리더</span>가 쓰러졌다. 이제 <span class="character-malice">말리스</span> 혼자 남았다. 마신이 천천히 다가왔다.
 
-[41] 화자 타입: PLAYER
+[38] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: ...내 계산이, 이렇게까지 어긋날 줄은 몰랐는데.
+    대사: 내가 죽이려던 게… 이런 괴물이었다니.
 
-[42] 화자 타입: DIRECTIVE
+[39] 화자 타입: DIRECTIVE
     담당 플레이어: 엘란트라
     대사: <span class="character-malice">말리스</span>마저 쓰러지며, 마신의 승리가 확정되었다.
 
-[43] 화자 타입: PLAYER
+[40] 화자 타입: PLAYER
     화자: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: 고작 다섯이서 날 막겠다고 덤빈 건가. 이제 이 우주는 다시 어둠 아래 잠들 것이다.
+    대사: 다섯이 덤벼도 이 정도인가. 이제 이 우주에 나를 막을 자는 없다.
 
-[44] 화자 타입: DIRECTIVE
+[41] 화자 타입: DIRECTIVE
+    담당 플레이어: 말리스
+    대사: <span class="character-skullcrusher">스컬크러셔</span>는 <span class="character-eldritch">엘드리치</span>를 죽이지 않았다. 죽이려고 계획한 사람은 <span class="character-malice">말리스</span>와 <span class="character-balrog">발로그</span>였다. 하지만 두 사람이 놓은 트랩을 작동시킨 것은 <span class="character-eldritch">엘드리치</span> 자신이었다. 이제 그 사실을 밝힐 사람은 아무도 없었다.
+
+[42] 화자 타입: DIRECTIVE
     담당 플레이어: 발로그
-    대사: 아무도 몰랐다. <span class="character-skullcrusher">스컬크러셔</span>가 죽는 순간까지 결백했다는 것을. 그리고 아무도 알지 못했다. <span class="character-eldritch">엘드리치</span>를 죽이려 계획한 것은 <span class="character-malice">말리스</span>와 <span class="character-balrog">발로그</span>였지만, 정작 그 트랩을 작동시켜 그를 죽인 것은 다른 누구도 아닌 <span class="character-eldritch">엘드리치</span> 자신이었다는 사실을. 하지만 이제 그 사실을 밝힐 이는 남지 않았다.
-
-[45] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: 바스타즈의 이름은 그 밤으로 끝났다. 화이트스컬 성에는 어둠만이 남았다.
+    대사: <span class="character-bastards">바스타즈</span>의 이름은 그 밤으로 끝났다. 화이트스컬 성에는 어둠만이 남았다.
 
 
 <!-- ============================================ -->
@@ -253,209 +239,203 @@ EndingID : 36aa992b-8183-4327-ad3f-eb9829997f20
 대본
 
 [1] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 모든 시선이 참모장 <span class="character-malice">말리스</span>를 향했다. 그녀의 눈동자가 흔들렸다.
+    담당 플레이어: 말리스
+    대사: 모든 시선이 참모장 <span class="character-malice">말리스</span>를 향했다. <span class="character-elantra">엘란트라</span>가 찢긴 기록지 한 장을 들어 보였다.
 
 [2] 화자 타입: PLAYER
     화자: 엘란트라
     화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 천장의 마나플레어 와이어와 몽유석. 처음부터 계획된 살해였습니다. 우연한 사고일 수는 없습니다.
+    대사: 연구실에서 나온 계산식을 풀어 보았습니다. 단검이 떨어지는 높이와 시간이더군요. 이런 계산을 할 수 있는 사람은 <span class="character-malice">말리스</span>, 당신뿐입니다.
 
 [3] 화자 타입: PLAYER
     화자: 슬리더
     화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: 내 단검이 흉기였다. 문서고에서 사라졌을 때 알아챘어야 했군.
+    대사: 내 단검을 훔친 것도 너였군. 나를 범인으로 만들 셈이었나.
 
 [4] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 참모장으로 세운 게 나였다. 그 믿음의 대가가 이거였나.
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: 저는 마력이 없어요. 그 트랩을 작동시킬 수도 없다고요. 서재에 설치한 사람은 <span class="character-balrog">발로그</span>예요!
 
-[5] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: 다들 고개를 끄덕였다. 하지만 <span class="character-gorehoof">고어후프</span>만은 도끼 자루를 쥔 손에 힘을 주며 앞으로 나섰다.
+[5] 화자 타입: PLAYER
+    화자: 발로그
+    화자 표시 HTML: <span class="character-balrog">발로그</span>
+    대사: 너는 잔당을 막을 장치라고 했다. 살인 트랩인 줄 알았다면 손대지 않았다.
 
 [6] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: <span class="character-malice">말리스</span>가 이런 짓을 할 리 없다! 증거랍시고 우기지 마라!
+    대사: <span class="character-malice">말리스</span>가 그런 짓을 할 리 없다! 뭔가 이유가 있을 거다. 그렇지, <span class="character-malice">말리스</span>?
 
 [7] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: 그 격한 반응에 <span class="character-elantra">엘란트라</span>가 잠시 그를 응시했다.
+    담당 플레이어: 엘란트라
+    대사: <span class="character-malice">말리스</span>는 <span class="character-gorehoof">고어후프</span>를 바라보다가 고개를 떨구었다.
 
 [8] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 저는 마력이 없어요. 그런 정교한 트랩을 제가 어떻게 짜죠? <span class="character-balrog">발로그</span>, 망토를 쓰고 직접 설치한 건 당신이잖아요.
+    대사: …이유는 있어요. <span class="character-eldritch">엘드리치</span>는 제 딸을 인질로 잡고 저를 협박했어요. 그래서 트랩을 만들었어요. 하지만 작동시킨 건 제가 아니에요!
 
 [9] 화자 타입: PLAYER
-    화자: 발로그
-    화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 잔당을 막을 방어 장치라고 했잖나. 살해 트랩인 줄 알았다면 손댔을 리 없다.
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 딸이 있다는 말은 처음 듣는다. 왜 나에게 말하지 않았나.
 
 [10] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 연구실에서 나온 계산식, 낙하 각도와 시간까지 적힌 그 필체는 당신 것이더군요. 더는 발뺌하지 마세요.
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: 말했으면 도와주셨을 건가요?
 
 [11] 화자 타입: DIRECTIVE
     담당 플레이어: 고어후프
-    대사: <span class="character-gorehoof">고어후프</span>는 아무 말도 하지 못했다. <span class="character-malice">말리스</span>는 더 이상 할 말을 찾지 못했다. 처형이 결정되었다.
+    대사: <span class="character-skullcrusher">스컬크러셔</span>는 잠시 대답하지 못했다. 이윽고 그가 대검을 뽑았다.
 
-[12] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 도망칠 곳도, 맞설 힘도 없었다.
-
-[13] 화자 타입: PLAYER
+[12] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 가만히 있어라.
+    대사: 동료를 죽이려고 덫을 놓은 자를 살려 둘 수는 없다. 처형한다.
 
-[14] 화자 타입: DIRECTIVE
+[13] 화자 타입: DIRECTIVE
     담당 플레이어: 발로그
-    대사: 대검을 쥔 손이 어깨를 짓눌렀다. <span class="character-elantra">엘란트라</span>의 방패가 남은 퇴로마저 막아섰다. <span class="character-gorehoof">고어후프</span>는 도끼를 늘어뜨린 채 그 자리에서 움직이지 못했다.
+    대사: <span class="character-gorehoof">고어후프</span>가 <span class="character-malice">말리스</span>의 앞을 막아섰다. 그의 도끼가 부들부들 떨렸다.
+
+[14] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 안 된다! <span class="character-malice">말리스</span>한테 손대지 마라!
 
 [15] 화자 타입: PLAYER
-    화자: 슬리더
-    화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...내 이름을 판 대가다.
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: <span class="character-gorehoof">고어후프</span>, 비키세요. 당신까지 다칠 필요는 없어요.
 
 [16] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: 단검이 그녀의 가슴에 박혔다. <span class="character-balrog">발로그</span>는 한 걸음 물러선 채 고개를 돌렸다. <span class="character-gorehoof">고어후프</span>는 품속에서 붉은색 목걸이를 매만지며 눈을 질끈 감았다.
+    담당 플레이어: 슬리더
+    대사: <span class="character-balrog">발로그</span>와 <span class="character-elantra">엘란트라</span>가 <span class="character-gorehoof">고어후프</span>를 붙잡아 끌어냈다. <span class="character-slither">슬리더</span>의 단검이 <span class="character-malice">말리스</span>의 가슴에 박혔다.
 
 [17] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: ...아가, 미안해. 결국 데리러 가지 못했구나.
+    대사: 아가… 미안해. 엄마가… 데리러 가지 못했어…
 
 [18] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: <span class="character-malice">말리스</span>가 무너졌다.
+    담당 플레이어: 스컬크러셔
+    대사: <span class="character-malice">말리스</span>는 허공으로 손을 뻗다가 쓰러졌다.
 
 [19] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 아이 이야기까지 나올 줄은 몰랐군. ...그래도 이걸로 끝이다.
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 딸이 있었구나… 말했으면 이 성을 다 뒤져서라도 찾아 줬을 텐데!
 
 [20] 화자 타입: PLAYER
     화자: 엘란트라
     화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 이걸로 상황은 정리됐군요.
+    대사: <span class="character-malice">말리스</span>는 끝까지 자기가 작동시키지 않았다고 했습니다. 그 말이 사실이라면 누가 한 겁니까.
 
 [21] 화자 타입: PLAYER
-    화자: 고어후프
-    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: ...결국, 전하지도 못했군.
-
-[22] 화자 타입: PLAYER
-    화자: 슬리더
-    화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...내 단검을 훔친 자가 누군지는 밝혀졌군.
-
-[23] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: ...끝났군.
+    대사: 나도 아니다. 나는 마력을 쓴 적이 없다.
 
-[24] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: 잠깐의 시간이 흘렀다.
+[22] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘드리치
+    대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-malice">말리스</span>의 시신으로 스며들었다.
 
-[25] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 어두운 기운이 <span class="character-malice">말리스</span>의 시신으로 스며들었다.
+[23] 화자 타입: DIRECTIVE
+    담당 플레이어: 말리스
+    대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 뒤틀린 육신이 일어섰다. 그 모습은 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>였다. 얼굴만은 <span class="character-malice">말리스</span> 그대로였다.
 
-[26] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 뒤틀린 육신이 일어섰다. 본모습, 마신 <span class="mystery">다크 시리어스</span>였다.
+[24] 화자 타입: PLAYER
+    화자: 엘드리치
+    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
+    대사: 내가 했다. <span class="character-malice">말리스</span>, 네가 만든 덫은 아주 쓸 만했다.
+
+[25] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 스승님…? 스스로 목숨을 끊으셨단 말입니까? 왜 그런 짓을…
+
+[26] 화자 타입: PLAYER
+    화자: 엘드리치
+    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
+    대사: 새 몸이 필요했다. 너희가 서로 죽이기를 기다리고 있었지.
 
 [27] 화자 타입: PLAYER
-    화자: 엘드리치
-    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: 가녀린 몸이지만, 충분하군. <span class="character-malice">말리스</span>, 네 계산이 결국 날 살렸다.
-
-[28] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 스승님...? 설마 당신이, 그 마신이었단 말입니까...
-
-[29] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 짧은 정적 끝에, 그는 대검을 고쳐 쥐고 소리쳤다.
-
-[30] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 전원 대형을 갖춰라! 절대 물러서지 마라!
-
-[31] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: <span class="character-gorehoof">고어후프</span>가 도끼를 치켜들었다. 하지만 그 얼굴을 보는 순간 손이 멎었고, 마신의 반격이 그를 무너진 계단 아래로 처박았다.
-
-[32] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: ...그 얼굴로, 어떻게 나한테 이럴 수가.
+    대사: 네놈 때문에 <span class="character-malice">말리스</span>가 죽었다! 내가 끝장내 주마!
 
-[33] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: <span class="character-elantra">엘란트라</span>의 창이 날아갔지만, 꿰뚫은 건 잔상이었다.
+[28] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘란트라
+    대사: <span class="character-gorehoof">고어후프</span>가 도끼를 치켜들고 달려들었다. 하지만 <span class="character-malice">말리스</span>의 얼굴을 보는 순간 손이 멈췄다. 마신의 손끝에서 불길이 뿜어져 나와 그를 덮쳤다.
 
-[34] 화자 타입: PLAYER
+[29] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: <span class="character-malice">말리스</span>의 얼굴로… 웃지 마라…
+
+[30] 화자 타입: DIRECTIVE
+    담당 플레이어: 발로그
+    대사: <span class="character-gorehoof">고어후프</span>가 쓰러졌다. <span class="character-elantra">엘란트라</span>가 창을 던졌다. 창은 마신의 몸을 그대로 지나갔다. 그 자리에 있던 것은 환영이었다.
+
+[31] 화자 타입: PLAYER
     화자: 엘란트라
     화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: ...허상이라니, 실체가 없습니다.
+    대사: <span class="character-malice">말리스</span>는 마법을 쓰지 못했습니다. 그런데 어떻게…
 
-[35] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: <span class="character-slither">슬리더</span>의 단검이 마신의 가슴에 꽂혔다. 하지만 피 한 방울 흐르지 않았고, 그는 그대로 튕겨 나가 쓰러졌다.
-
-[36] 화자 타입: PLAYER
-    화자: 슬리더
-    화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...안 통하나, 이것도.
-
-[37] 화자 타입: PLAYER
+[32] 화자 타입: PLAYER
     화자: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: <span class="character-balrog">발로그</span>. '속은 척'이라... 그 얕은 수를 내가 몰랐을 것 같나?
+    대사: 이 여자는 골든 서클에서 가장 뛰어난 마법사였다. 마력만 빼앗겼을 뿐이지.
 
-[38] 화자 타입: PLAYER
+[33] 화자 타입: DIRECTIVE
+    담당 플레이어: 고어후프
+    대사: 얼음 조각이 쏟아져 <span class="character-elantra">엘란트라</span>를 꿰뚫었다. <span class="character-slither">슬리더</span>가 등 뒤로 돌아가 단검을 꽂았다. 이번에도 환영이었다.
+
+[34] 화자 타입: PLAYER
+    화자: 슬리더
+    화자 표시 HTML: <span class="character-slither">슬리더</span>
+    대사: 분명히 찔렀는데… 진짜는 어디냐…
+
+[35] 화자 타입: DIRECTIVE
+    담당 플레이어: 스컬크러셔
+    대사: <span class="character-slither">슬리더</span>의 발밑에서 바위가 솟구쳤다. 그는 튕겨 나가 다시 일어나지 못했다. 마신이 <span class="character-balrog">발로그</span>에게 다가섰다.
+
+[36] 화자 타입: PLAYER
+    화자: 엘드리치
+    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
+    대사: <span class="character-balrog">발로그</span>, 너는 살인 트랩인 줄 알고 있었지. 네가 단검을 매다는 모습을 내가 다 보았다.
+
+[37] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: ...어떻게, 그걸.
+    대사: 보고 있었다고? 그럼 처음부터… 전부 네 계획이었나…
 
-[39] 화자 타입: DIRECTIVE
+[38] 화자 타입: DIRECTIVE
     담당 플레이어: 슬리더
-    대사: <span class="character-balrog">발로그</span>는 날개를 펴기도 전에 무너졌다.
+    대사: <span class="character-balrog">발로그</span>는 날개를 펴기도 전에 쓰러졌다. 이제 <span class="character-skullcrusher">스컬크러셔</span> 혼자 남았다.
 
-[40] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: 홀로 남은 <span class="character-skullcrusher">스컬크러셔</span>가 대검을 들어 올렸다.
-
-[41] 화자 타입: PLAYER
+[39] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...그래도, 마지막까지 수장답게.
+    대사: 다들 저를 믿고 여기까지 온 자들이었습니다. 저 혼자 물러설 수는 없습니다.
+
+[40] 화자 타입: DIRECTIVE
+    담당 플레이어: 말리스
+    대사: <span class="character-skullcrusher">스컬크러셔</span>마저 쓰러지며, 마신의 승리가 확정되었다.
+
+[41] 화자 타입: PLAYER
+    화자: 엘드리치
+    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
+    대사: <span class="character-malice">말리스</span>의 지식과 내 마력이 하나가 되었다. 이제 이 우주에 나를 막을 자는 없다.
 
 [42] 화자 타입: DIRECTIVE
     담당 플레이어: 고어후프
-    대사: <span class="character-skullcrusher">스컬크러셔</span>마저 쓰러지며, 마신의 승리가 확정되었다.
+    대사: <span class="character-malice">말리스</span>는 <span class="character-eldritch">엘드리치</span>를 죽이려고 트랩을 만들었다. <span class="character-balrog">발로그</span>는 살인 트랩인 줄 알면서도 그것을 서재에 설치했다. 하지만 트랩을 작동시킨 것은 <span class="character-eldritch">엘드리치</span> 자신이었다. 이제 그 사실을 아는 사람은 아무도 살아 있지 않았다.
 
-[43] 화자 타입: PLAYER
-    화자: 엘드리치
-    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: <span class="character-malice">말리스</span>, 그 치밀한 계산으로도 이 밤은 피하지 못했군. 이 우주도 머지않아, 온전히 내 것이 될 것이다.
-
-[44] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 그 말을 새겨듣는 이는 없었다. 아무도 몰랐다. <span class="character-balrog">발로그</span>가 진심으로 무고하지는 않았다는 것을. 저주를 피하려 살인 트랩인 걸 알면서도 손을 보탰을 뿐이었다. 다만 그조차 몰랐다. 그 트랩을 실제로 작동시킨 것은 다름 아닌 <span class="character-eldritch">엘드리치</span> 자신이었다는 사실을. 하지만 이제 그 사실을 밝힐 이는 남지 않았다.
-
-[45] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: 침묵 속에 갇힌 건 결국 바스타즈 전원이었다. 화이트스컬 성에는 어둠만이 남았다.
+[43] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘드리치
+    대사: 덫을 놓은 자도, 덫을 찾아낸 자도 모두 쓰러졌다. 화이트스컬 성채에는 어둠만이 남았다.
 
 
 <!-- ============================================ -->
@@ -479,198 +459,189 @@ EndingID : 0e4f9887-aacc-4487-83fb-d8aee2d570d6
 대본
 
 [1] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 왕좌의 방 등불이 일렁였고, 시선이 암살자 <span class="character-slither">슬리더</span>에게 꽂혔다.
+    담당 플레이어: 고어후프
+    대사: 등불이 일렁이는 왕좌의 방. 모두의 눈이 암살자 <span class="character-slither">슬리더</span>를 향해 있었다.
 
 [2] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: <span class="character-eldritch">엘드리치</span>를 꿰뚫은 단검, 당신 것이더군요. 흔적 없이 접근할 수 있는 것도 당신뿐이고요.
+    대사: <span class="character-eldritch">엘드리치</span>를 죽인 단검은 당신 것이에요, <span class="character-slither">슬리더</span>. 여기 있는 사람 모두가 알아봤어요.
 
 [3] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 현자님께 소리 없이 다가갈 수 있는 사람은 당신 말고 없습니다. 분석은 끝났습니다.
+    화자: 슬리더
+    화자 표시 HTML: <span class="character-slither">슬리더</span>
+    대사: 내 단검은 맞다. 하지만 문서고 선반에 두었다가 도둑맞았다.
 
 [4] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 암살자를 곁에 둔 내가 어리석었군. 결국 이런 식으로 뒤통수를 치나.
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 왜 이제야 말씀하십니까. 그리고 소집 때 당신의 다리와 꼬리가 젖어 있더군요. 문서고에는 물이 없습니다.
 
 [5] 화자 타입: PLAYER
-    화자: 발로그
-    화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 벽과 천장을 타고 움직인 자는 너뿐이다. 다른 가능성은 없다.
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 나도 옆에서 봤다! 대체 어디를 다녀온 거냐!
 
 [6] 화자 타입: PLAYER
-    화자: 고어후프
-    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: 등 뒤에서 칼을 꽂는 비겁한 수법. 사내답게 정정당당히 붙을 배짱도 없나!
+    화자: 슬리더
+    화자 표시 HTML: <span class="character-slither">슬리더</span>
+    대사: 지하창고에 갔었다. 보물을 찾으려던 것뿐이다. 영감은 죽이지 않았다.
 
 [7] 화자 타입: PLAYER
-    화자: 슬리더
-    화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: 누군가 날 함정에 빠뜨렸다. 내가 그 늙은이를 죽여서 얻을 게 뭔데.
-
-[8] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 아무도 그 말을 믿지 않았다. 처형이 결정되자 <span class="character-slither">슬리더</span>가 천장 틈으로 몸을 날렸다. 하지만 <span class="character-balrog">발로그</span>가 먼저 그 위를 막아섰고, <span class="character-elantra">엘란트라</span>의 방패가 남은 퇴로마저 끊었다.
-
-[9] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 위쪽은 없다. 천장을 타도 못 벗어난다.
+    대사: 소리 없이 서재에 드나들 수 있는 자는 너뿐이다.
+
+[8] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 내 명령을 어기고 보물이나 뒤지고 있었단 말이냐. 더 들을 것도 없다.
+
+[9] 화자 타입: DIRECTIVE
+    담당 플레이어: 말리스
+    대사: 처형이 결정되자 <span class="character-slither">슬리더</span>가 벽을 타고 천장으로 달아났다. 하지만 <span class="character-balrog">발로그</span>가 먼저 날아올라 위를 막았다. <span class="character-elantra">엘란트라</span>는 방패를 들고 문 앞을 막아섰다.
 
 [10] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 여기도 없습니다. 독 안에 든 쥐입니다.
-
-[11] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: 착지하는 순간, <span class="character-skullcrusher">스컬크러셔</span>의 대검과 <span class="character-gorehoof">고어후프</span>의 도끼가 동시에 떨어졌다. <span class="character-malice">말리스</span>의 신호에 맞춘 협공이었다.
-
-[12] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 지금이에요, 놓치지 마세요!
-
-[13] 화자 타입: PLAYER
-    화자: 슬리더
-    화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: 빌어먹을... <span class="character-solite">솔라이트</span> 놈들을 다 죽이기도 전에...
-
-
-[14] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: <span class="character-slither">슬리더</span>가 무너졌다.
-
-[15] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 마지막까지 원한만 남았군요.
-
-[16] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 이걸로 결론이 났습니다.
-
-[17] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 도마뱀치고는, 말이 많았다.
+    대사: 위로는 못 나간다. 내려가라.
 
-[18] 화자 타입: PLAYER
+[11] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 문도 막혔습니다. 포기하십시오.
+
+[12] 화자 타입: DIRECTIVE
+    담당 플레이어: 발로그
+    대사: 갈 곳을 잃은 <span class="character-slither">슬리더</span>가 바닥으로 뛰어내렸다. <span class="character-malice">말리스</span>는 그 순간을 기다리고 있었다.
+
+[13] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: 지금이에요! 놓치지 마세요!
+
+[14] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘란트라
+    대사: <span class="character-skullcrusher">스컬크러셔</span>의 대검과 <span class="character-gorehoof">고어후프</span>의 도끼가 동시에 떨어졌다.
+
+[15] 화자 타입: PLAYER
+    화자: 슬리더
+    화자 표시 HTML: <span class="character-slither">슬리더</span>
+    대사: 고향에… 돌아가야 하는데… 아직 동족들도… 다 찾지 못했는데…
+
+[16] 화자 타입: DIRECTIVE
+    담당 플레이어: 스컬크러셔
+    대사: <span class="character-slither">슬리더</span>는 말을 맺지 못하고 쓰러졌다.
+
+[17] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: 찝찝하지만, 어쩔 수 없지.
+    대사: 고향이라니. 저 녀석도 나처럼 다 잃은 놈이었나.
+
+[18] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 10년을 함께 싸우면서도 고향 이야기는 한 번도 하지 않았습니다.
 
 [19] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 이걸로 끝이다.
+    대사: 그만해라. 사정이 있다고 죄가 없어지지는 않는다.
 
 [20] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: 잠깐의 시간이 흘렀다.
+    담당 플레이어: 슬리더
+    대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-slither">슬리더</span>의 시신으로 스며들었다.
 
 [21] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 어두운 기운이 <span class="character-slither">슬리더</span>의 시신으로 스며들었다.
+    담당 플레이어: 말리스
+    대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 뒤틀린 육신이 일어섰다. 그 모습은 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>였다.
 
-[22] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 뒤틀린 육신이 일어섰다. 본모습, 마신 <span class="mystery">다크 시리어스</span>였다.
-
-[23] 화자 타입: PLAYER
+[22] 화자 타입: PLAYER
     화자: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: 이 가벼운 몸이라니. <span class="character-slither">슬리더</span>, 네 발버둥이 나를 완성했다.
+    대사: 가볍고 빠르구나. <span class="character-slither">슬리더</span>, 이 몸이 마음에 든다.
 
-[24] 화자 타입: PLAYER
+[23] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...스승님? 어떻게 당신이, 이런 모습으로...
+    대사: 그 목소리는… 스승님? 어째서 그런 모습으로…
+
+[24] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: <span class="character-eldritch">엘드리치</span>가 스승이었다고요? 수장님, 지금 그게 무슨 말이에요!
 
 [25] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 짧은 침묵 끝에, 그는 대검을 고쳐 쥐고 소리쳤다.
+    담당 플레이어: 엘드리치
+    대사: <span class="character-skullcrusher">스컬크러셔</span>는 대답하지 못했다. 그는 대검을 고쳐 쥐고 앞으로 나섰다.
 
 [26] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 전원 산개해서 압박해라! 놓치지 마라!
+    대사: 설명은 나중에 하겠다! 전원, 놈을 포위해라!
 
 [27] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: <span class="character-balrog">발로그</span>가 급강하했다. 하지만 그 자리엔 이미 아무도 없었고, 등 뒤에서 날아든 반격에 그대로 추락했다.
+    담당 플레이어: 고어후프
+    대사: <span class="character-balrog">발로그</span>가 위에서 덮쳤다. 하지만 그 자리에는 이미 아무도 없었다. 마신은 어느새 그의 등 뒤에 있었다.
 
 [28] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: ...속도가, 다르다. 따라잡을 수가 없어.
+    대사: 빠르다. <span class="character-slither">슬리더</span>보다도 훨씬…
 
 [29] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: <span class="character-elantra">엘란트라</span>가 궤적을 계산해 창을 던졌다. 하지만 마신은 이미 그 계산 밖에 있었고, 그녀는 결과를 확인하지도 못한 채 쓰러졌다.
+    담당 플레이어: 슬리더
+    대사: <span class="character-balrog">발로그</span>가 등을 베여 바닥으로 떨어졌다. <span class="character-elantra">엘란트라</span>는 마신이 움직일 자리를 내다보고 창을 던졌다. 창은 빈 벽에 꽂혔다.
 
 [30] 화자 타입: PLAYER
     화자: 엘란트라
     화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: ...변수를 계산할 수 없습니다, 이건.
+    대사: 분명히 저쪽으로 움직일 줄 알았는데…
 
 [31] 화자 타입: DIRECTIVE
     담당 플레이어: 발로그
-    대사: <span class="character-malice">말리스</span>를 향해 뻗어오는 그림자를, <span class="character-gorehoof">고어후프</span>가 몸으로 막아섰다. 그가 무너졌다.
+    대사: 그녀는 다음 창을 들기도 전에 쓰러졌다. 이번에는 마신이 <span class="character-malice">말리스</span>에게 달려들었다. <span class="character-gorehoof">고어후프</span>가 그 앞을 몸으로 막아섰다.
 
 [32] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: ...이걸로 됐다. 다치지 마라.
+    대사: <span class="character-malice">말리스</span>… 다친 데 없지? 그럼 됐다…
 
 [33] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: <span class="character-gorehoof">고어후프</span>?!
+    대사: <span class="character-gorehoof">고어후프</span>! 왜 저를… 저는 그럴 만한 사람이 아니에요!
 
 [34] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: 그녀는 그 자리에서 얼어붙었다.
+    담당 플레이어: 엘란트라
+    대사: <span class="character-gorehoof">고어후프</span>가 그녀의 발치에 쓰러졌다. <span class="character-malice">말리스</span>는 달아나지 못했다. 마신의 손이 그녀를 덮쳤다. 이제 <span class="character-skullcrusher">스컬크러셔</span> 혼자 남았다.
 
 [35] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: ...이런 식으로 끝나는 건가.
-
-[36] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: <span class="character-malice">말리스</span>도 쓰러졌다.
-
-[37] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: 홀로 남은 <span class="character-skullcrusher">스컬크러셔</span>가 대검을 들었다.
-
-[38] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...스승님, 마지막까지 그 이름 뒤에 숨을 겁니까.
+    대사: 스승님, 10년 전 저를 살려 주신 것도 이날을 위해서였습니까.
+
+[36] 화자 타입: PLAYER
+    화자: 엘드리치
+    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
+    대사: 물론이다. 너만큼 쓸모 있는 제자도 없었지.
+
+[37] 화자 타입: DIRECTIVE
+    담당 플레이어: 스컬크러셔
+    대사: <span class="character-skullcrusher">스컬크러셔</span>마저 쓰러지며, 마신의 승리가 확정되었다.
+
+[38] 화자 타입: PLAYER
+    화자: 엘드리치
+    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
+    대사: 이 몸이라면 어디든 갈 수 있다. 이제 이 우주에 나를 피할 곳은 없다.
 
 [39] 화자 타입: DIRECTIVE
     담당 플레이어: 말리스
-    대사: <span class="character-skullcrusher">스컬크러셔</span>마저 쓰러지며, 마신의 승리가 확정되었다.
+    대사: <span class="character-slither">슬리더</span>는 <span class="character-eldritch">엘드리치</span>를 죽이지 않았다. <span class="character-malice">말리스</span>가 그의 단검을 훔쳤다. <span class="character-balrog">발로그</span>는 그 단검이 달린 트랩을 서재에 설치했다. 하지만 트랩을 작동시킨 것은 <span class="character-eldritch">엘드리치</span> 자신이었다. 이제 그 사실을 밝힐 사람은 아무도 없었다.
 
-[40] 화자 타입: PLAYER
-    화자: 엘드리치
-    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: 평생을 쫓기며 살았겠지. 하지만 이제, 이 우주 그 무엇도 나에게서 달아날 곳은 없다.
-
-[41] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 아무도 몰랐다. <span class="character-slither">슬리더</span>가 죽는 순간까지 결백했다는 것을. <span class="character-eldritch">엘드리치</span>를 죽이려 트랩을 놓은 건 <span class="character-malice">말리스</span>와 <span class="character-balrog">발로그</span>였으나, 그 손으로는 끝내 그를 죽이지 못했다. 트랩을 작동시킨 건 <span class="character-eldritch">엘드리치</span> 자신이었다. 하지만 이제 그 사실을 밝힐 이는 남지 않았다.
-
-[42] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: 그림자마저 삼켜진 밤이었다. 바스타즈의 시대는 그렇게 끝났다.
+[40] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘드리치
+    대사: 그림자마저 삼켜진 밤이었다. <span class="character-bastards">바스타즈</span>의 시대는 그렇게 끝났다.
 
 
 <!-- ============================================ -->
@@ -694,189 +665,201 @@ EndingID : 27a81bf4-0c24-4f4d-ba11-d444850dcfae
 대본
 
 [1] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 모든 증거는 거구의 수인 <span class="character-gorehoof">고어후프</span>가 이성을 잃고 <span class="character-eldritch">엘드리치</span>를 살해했음을 가리키고 있었다.
+    담당 플레이어: 말리스
+    대사: 모든 증거가 선봉장 <span class="character-gorehoof">고어후프</span>를 가리키고 있었다. 그는 왕좌의 방 한가운데에 서 있었다.
 
 [2] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 식당에 남은 뼈의 이빨 자국, 당신 것이더군요. 이성을 잃으면 무슨 짓을 할지 예측할 수 없는 사람입니다.
-
-[3] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 협박까지 당하고 있었다지. 죽일 이유는 충분하다.
+    대사: 네가 발골용 칼을 들고 나가는 것을 요리사가 봤다.
+
+[3] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 그래, 들고 나갔다! 그 영감을 죽일 생각이었다! 하지만 서재에 닿기도 전에 돌아왔어!
 
 [4] 화자 타입: PLAYER
     화자: 슬리더
     화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: 칼도 있었고, 동기도 있었다. 더 볼 것도 없군.
+    대사: 죽이러 갔다가 그냥 돌아왔다고? 그 말을 믿으라는 건가.
 
 [5] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 명예를 지킨다더니, 결국 짐승처럼 굴었나.
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 배가 고파서… 도저히 참을 수가 없었다. 식당으로 돌아가서 먹었다. 그게 전부다!
 
 [6] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 정황은 다 갖춰졌네요.
+    대사: 사람을 죽이러 가다가 배가 고파서 돌아왔다고요? 변명치고는 너무하네요.
 
 [7] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 무기고에서 우리 병사의 갑옷이 나왔다. 거기 난 이빨 자국도 네 것이더군. <span class="character-eldritch">엘드리치</span>가 그 일을 알고 있었던 거냐.
+
+[8] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: 칼을 들고 나선 건 인정한다. 하지만 그 방에 닿기도 전에 발길을 돌렸어! 나는 손끝 하나 대지 않았다!
+    대사: 그 일은 변명하지 않겠다. 하지만 영감은 내가 죽이지 않았다!
 
-[8] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: 아무도 그 말을 믿어주지 않았다. 처형이 결정되었다.
-
-[9] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: <span class="character-balrog">발로그</span>가 공중에서 짓눌러 움직임을 묶었다. <span class="character-elantra">엘란트라</span>의 장창이 무릎 뒤를 쳐 무너뜨렸다. <span class="character-slither">슬리더</span>의 단검이 힘줄을 끊었다.
+[9] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: <span class="character-gorehoof">고어후프</span>는 제 목숨을 구해 준 사람입니다. 정말 이렇게 해야만 합니까.
 
 [10] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 지금이에요.
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 은혜는 은혜고, 죄는 죄다. 처형한다.
 
 [11] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: <span class="character-skullcrusher">스컬크러셔</span>의 대검이 마무리를 지었다.
+    담당 플레이어: 엘란트라
+    대사: <span class="character-gorehoof">고어후프</span>가 도끼를 움켜쥐었다. 하지만 앞에 선 동료들의 얼굴을 둘러보고는 도끼를 바닥에 내려놓았다.
 
 [12] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: ...전하지 못한 게, 딱 하나 있었는데.
+    대사: 내 손으로 동료를 해치는 건 그때 한 번으로 충분하다. 어서 끝내라.
 
 [13] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: <span class="character-gorehoof">고어후프</span>가 무너졌다. 품속에서 붉은 목걸이 하나가 굴러떨어졌다. <span class="character-malice">말리스</span>는 그것을 잠시 내려다보았을 뿐, 이내 시선을 돌렸다.
+    담당 플레이어: 발로그
+    대사: <span class="character-elantra">엘란트라</span>가 고개를 돌렸다. <span class="character-skullcrusher">스컬크러셔</span>의 대검이 <span class="character-gorehoof">고어후프</span>의 가슴을 꿰뚫었다.
 
 [14] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 더 볼 것도 없다는 말, 동의합니다.
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: <span class="character-malice">말리스</span>… 부족장님이 그러셨다… 소중한 사람이 생기거든… 꼭…
 
-[15] 화자 타입: PLAYER
-    화자: 발로그
-    화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: ...예상한 결과다.
+[15] 화자 타입: DIRECTIVE
+    담당 플레이어: 슬리더
+    대사: <span class="character-gorehoof">고어후프</span>는 말을 맺지 못하고 쓰러졌다.
 
 [16] 화자 타입: PLAYER
-    화자: 슬리더
-    화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...조용하다.
-
-[17] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...명예는, 끝내 지키지 못했군.
-
-[18] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 치정 문제였을지도 모르겠네요.
+    대사: 소중한 사람이요? 그 얘기를 왜 저한테…
+
+[17] 화자 타입: PLAYER
+    화자: 슬리더
+    화자 표시 HTML: <span class="character-slither">슬리더</span>
+    대사: 정말 몰라서 묻는 건가.
+
+[18] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: <span class="character-gorehoof">고어후프</span>는 끝까지 저항하지 않았습니다. 우리가 잘못 판단한 건지도 모릅니다.
 
 [19] 화자 타입: DIRECTIVE
     담당 플레이어: 고어후프
-    대사: 잠깐의 시간이 흘렀다.
+    대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-gorehoof">고어후프</span>의 시신으로 스며들었다.
 
 [20] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 어두운 기운이 <span class="character-gorehoof">고어후프</span>의 시신으로 스며들었다.
+    담당 플레이어: 스컬크러셔
+    대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 뒤틀린 육신이 일어섰다. 그 모습은 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>였다.
 
-[21] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 짓밟힌 육신이 일어섰다. 본모습, 마신 <span class="mystery">다크 시리어스</span>였다.
-
-[22] 화자 타입: PLAYER
+[21] 화자 타입: PLAYER
     화자: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: 이 짐승 같은 완력이라니. <span class="character-gorehoof">고어후프</span>, 네 광기가 나를 완성했다.
+    대사: 힘이 끓어넘치는구나. 이런 몸을 충견으로만 부렸다면 아까울 뻔했군.
 
-[23] 화자 타입: PLAYER
+[22] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...스승님? 설마, 이 짐승 같은 힘이 당신 것이었습니까...
+    대사: 스승님…? 스승님이 왜 거기서 나오십니까!
+
+[23] 화자 타입: PLAYER
+    화자: 슬리더
+    화자 표시 HTML: <span class="character-slither">슬리더</span>
+    대사: 스승? 영감이 스승이었다는 건가.
 
 [24] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: 짧은 침묵 끝에, 그는 대검을 고쳐 쥐고 소리쳤다.
+    담당 플레이어: 엘드리치
+    대사: <span class="character-skullcrusher">스컬크러셔</span>는 대답하지 못했다. 마신이 바닥에 놓인 도끼를 집어 들었다.
 
 [25] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 전원 흩어져서 틈을 노려라!
+    대사: 전원 흩어져라! 정면으로 맞서지 마라!
 
 [26] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: <span class="character-malice">말리스</span>가 대형을 지시하려 했지만 소용없었다. 손짓 한 번에 그녀가 나가떨어졌다.
+    담당 플레이어: 말리스
+    대사: <span class="character-elantra">엘란트라</span>가 방패를 들고 앞을 막아섰다. 마신이 도끼를 내리찍었다. 방패가 두 조각으로 갈라졌다.
 
 [27] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 전술로는... 상대가 안 돼요.
-
-[28] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: <span class="character-elantra">엘란트라</span>의 방패가 정면을 막아섰지만, 방패째로 튕겨 나갔다.
-
-[29] 화자 타입: PLAYER
     화자: 엘란트라
     화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: ...방패로는, 버틸 수 없는 힘이군요.
+    대사: 그 도끼 덕분에 살았는데… 이번에는 그 도끼에 죽는군요.
 
-[30] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: <span class="character-slither">슬리더</span>가 몸을 날렸지만, 그대로 붙잡혀 짓눌렸다.
+[28] 화자 타입: DIRECTIVE
+    담당 플레이어: 고어후프
+    대사: <span class="character-elantra">엘란트라</span>가 쓰러졌다. <span class="character-slither">슬리더</span>가 등 뒤에서 마신의 목을 노렸다. 마신은 그의 꼬리를 붙잡아 기둥에 내던졌다.
 
-[31] 화자 타입: PLAYER
+[29] 화자 타입: PLAYER
     화자: 슬리더
     화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...잡혔다.
+    대사: 무식한 힘은… 여전하군…
 
-[32] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: <span class="character-balrog">발로그</span>가 공중에서 강습했지만, 그대로 붙잡혀 바닥에 처박혔다.
+[30] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘란트라
+    대사: <span class="character-slither">슬리더</span>는 다시 일어나지 못했다. <span class="character-balrog">발로그</span>가 날아오르자 마신이 도끼를 던졌다. 도끼가 그의 날개를 찢었다.
 
-[33] 화자 타입: PLAYER
+[31] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: ...공중에도, 도피처는 없다.
+    대사: 공중에서도… 피할 수 없다니.
 
-[34] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: 홀로 남은 <span class="character-skullcrusher">스컬크러셔</span>가 대검을 들었다.
+[32] 화자 타입: DIRECTIVE
+    담당 플레이어: 슬리더
+    대사: <span class="character-balrog">발로그</span>가 바닥으로 떨어졌다. <span class="character-malice">말리스</span>는 달아나지 않았다. 그녀는 마신의 얼굴을 올려다보았다.
 
-[35] 화자 타입: PLAYER
+[33] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: <span class="character-gorehoof">고어후프</span>, 저예요. 제 목소리 들리죠? 대답 좀 해 봐요!
+
+[34] 화자 타입: PLAYER
+    화자: 엘드리치
+    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
+    대사: 너희 손으로 죽인 놈이 대답할 리가 있나.
+
+[35] 화자 타입: DIRECTIVE
+    담당 플레이어: 발로그
+    대사: 마신의 손이 <span class="character-malice">말리스</span>를 후려쳤다. 그녀가 힘없이 쓰러졌다. 이제 <span class="character-skullcrusher">스컬크러셔</span> 혼자 남았다.
+
+[36] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...스승님, 당신이 지켰어야 할 명예가 이겁니까.
-
-[36] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: <span class="character-skullcrusher">스컬크러셔</span>마저 쓰러지며, 마신의 승리가 확정되었다.
+    대사: 저 충직한 녀석을 의심하게 만든 것도 스승님이었습니까.
 
 [37] 화자 타입: PLAYER
     화자: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: 다섯이 와도 벌레처럼 짓밟힐 뿐이었다. 이 우주도 곧, 내 발밑에서 짓눌릴 것이다.
+    대사: 의심한 것은 너희다. 나는 기다리기만 했지.
 
 [38] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: 아무도 몰랐다. <span class="character-gorehoof">고어후프</span>가 죽는 순간까지 결백했다는 것을. <span class="character-malice">말리스</span>와 <span class="character-balrog">발로그</span>가 짠 살인 계획도, 실은 끝내 완성되지 못했다. <span class="character-eldritch">엘드리치</span>는 그들의 트랩을 스스로 작동시켜 자기 죽음을 완성했을 뿐이었다. 하지만 이제 그 사실을 밝힐 이는 남지 않았다.
+    담당 플레이어: 스컬크러셔
+    대사: <span class="character-skullcrusher">스컬크러셔</span>마저 쓰러지며, 마신의 승리가 확정되었다.
 
-[39] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: 야성도 이성도 소용없는 밤이었다. 바스타즈의 시대는 그렇게 저물었다.
+[39] 화자 타입: PLAYER
+    화자: 엘드리치
+    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
+    대사: 이 힘이면 충분하다. 이제 온 우주가 내 발밑에 엎드릴 것이다.
+
+[40] 화자 타입: DIRECTIVE
+    담당 플레이어: 말리스
+    대사: <span class="character-gorehoof">고어후프</span>는 <span class="character-eldritch">엘드리치</span>를 죽이지 않았다. 트랩을 놓은 사람은 <span class="character-malice">말리스</span>와 <span class="character-balrog">발로그</span>였다. 하지만 그것을 작동시킨 것은 <span class="character-eldritch">엘드리치</span> 자신이었다. 이제 그 사실을 밝힐 사람은 아무도 없었다.
+
+[41] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘드리치
+    대사: 야성도 이성도 소용없는 밤이었다. <span class="character-bastards">바스타즈</span>의 시대는 그렇게 저물었다.
 
 
 <!-- ============================================ -->
-<!-- Ending 5. 찢겨진 날개 -->
+<!-- Ending 5. 찢긴 날개 -->
 <!-- ============================================ -->
 
-제목: 찢겨진 날개
+제목: 찢긴 날개
 EndingID : f020addd-7fa3-46e1-9abd-12c04d57f6c0
 엔딩타입: BAD_ENDING
 조건: 발로그 처형 & 생존한 멤버들의 전투력 총합 ≤ 마신이 된 엘드리치의 전투력
@@ -893,205 +876,195 @@ EndingID : f020addd-7fa3-46e1-9abd-12c04d57f6c0
 대본
 
 [1] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 마족 <span class="character-balrog">발로그</span>가 계약주인 <span class="character-eldritch">엘드리치</span>를 살해한 범인으로 지목되었다.
+    담당 플레이어: 말리스
+    대사: 모두의 눈이 특공대장 <span class="character-balrog">발로그</span>를 향해 있었다. 그의 앞에는 검은 가루가 묻은 단검이 놓여 있었다.
 
 [2] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 사역마의 제약이 깨졌다는 건, 처음부터 그 계약 자체가 허술했다는 뜻일 것입니다.
-
-[3] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 마족을 동료로 들인 게 내 실수였군. 그 날개, 여기서 꺾겠다.
-
-[4] 화자 타입: PLAYER
-    화자: 고어후프
-    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: <span class="character-eldritch">엘드리치</span>한테 그렇게 굽신거리더니, 결국 이런 식으로 은혜를 갚나!
-
-[5] 화자 타입: PLAYER
     화자: 슬리더
     화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: 유황 냄새가 짙군. 그 날개, 다시는 못 펴게 해주지.
+    대사: 문서고에 돌아온 내 단검이다. 자루에 묻은 가루, 네가 늘 씹던 흑요석이더군.
 
-[6] 화자 타입: PLAYER
+[3] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 서재 샹들리에에는 무언가를 매단 흔적이 있었습니다. 3미터 높이지만 당신이라면 날아서 닿을 수 있지요.
+
+[4] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 내 의지가 아니었다. 서재에 함정을 깔라고 한 건 <span class="character-malice">말리스</span>, 당신이었잖나.
+    대사: 서재에 트랩을 설치한 것은 인정한다. 하지만 시킨 사람은 <span class="character-malice">말리스</span>다.
 
-[7] 화자 타입: PLAYER
+[5] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 저는 조언만 했을 뿐이에요. 그걸 살인 트랩으로 만든 건 당신의 선택이었죠.
+    대사: 저는 잔당을 막을 방법을 알려 드렸을 뿐이에요. 거기에 단검을 매단 건 당신이잖아요.
 
-[8] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: 아무도 그의 항변을 믿지 않았다. 처형이 결정되었다.
+[6] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 둘이 연구실에 같이 들어가는 건 나도 봤다. 하지만 <span class="character-malice">말리스</span>가 그런 짓을 시킬 리 없어!
+
+[7] 화자 타입: PLAYER
+    화자: 발로그
+    화자 표시 HTML: <span class="character-balrog">발로그</span>
+    대사: 그 트랩은 마력이 닿아야 작동한다. 나는 마력을 쓴 적이 없다.
+
+[8] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 우리 중에 마력을 쓸 수 있는 자는 너 하나다. 너를 믿었다, <span class="character-balrog">발로그</span>. 그래서 더 용서할 수 없다.
 
 [9] 화자 타입: DIRECTIVE
     담당 플레이어: 고어후프
-    대사: <span class="character-elantra">엘란트라</span>의 방패와 투창이 비행 궤적을 묶었다. <span class="character-balrog">발로그</span>가 반격하려 하자, <span class="character-gorehoof">고어후프</span>가 그 궤도를 막아서며 <span class="character-malice">말리스</span>에게서 떨어뜨렸다.
+    대사: 처형이 결정되었다. <span class="character-balrog">발로그</span>가 날개를 펼치고 솟구쳤다. 높은 창문 너머로 밤하늘이 보였다.
 
 [10] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 끌어내려라!
-
-[11] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: <span class="character-skullcrusher">스컬크러셔</span>와 <span class="character-gorehoof">고어후프</span>가 그를 바닥으로 끌어내렸고, <span class="character-slither">슬리더</span>의 단검이 심장을 꿰뚫었다.
-
-[12] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: ...결국, 죽음만이 이 계약을 끊는 길이었군.
+    대사: 계약은 끝났다. 이제 나는… 어디로든 갈 수 있다.
 
-[13] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: <span class="character-balrog">발로그</span>가 무너졌다.
+[11] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘란트라
+    대사: <span class="character-elantra">엘란트라</span>의 투창이 그의 한쪽 날개를 찢었다. <span class="character-balrog">발로그</span>가 바닥으로 떨어졌다. <span class="character-gorehoof">고어후프</span>가 달려들어 그를 짓눌렀다.
 
-[14] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 이걸로 마무리하겠습니다.
-
-[15] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 결국, 스스로 끊어낸 셈이군.
-
-[16] 화자 타입: PLAYER
+[12] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: 그래도, 이제는 자유롭겠지.
+    대사: 가만히 있어라! 나도 이러고 싶지 않다!
+
+[13] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: <span class="character-slither">슬리더</span>, 끝내라.
+
+[14] 화자 타입: DIRECTIVE
+    담당 플레이어: 슬리더
+    대사: <span class="character-slither">슬리더</span>의 단검이 <span class="character-balrog">발로그</span>의 심장을 꿰뚫었다.
+
+[15] 화자 타입: PLAYER
+    화자: 발로그
+    화자 표시 HTML: <span class="character-balrog">발로그</span>
+    대사: 겨우 풀려났는데… 하루도… 자유롭게 살지 못했군.
+
+[16] 화자 타입: DIRECTIVE
+    담당 플레이어: 스컬크러셔
+    대사: <span class="character-balrog">발로그</span>는 창밖의 밤하늘을 바라보다가 숨을 거두었다.
 
 [17] 화자 타입: PLAYER
     화자: 슬리더
     화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...마족 냄새도, 이제 안 나는군.
+    대사: 풀려났다니. 대체 무엇에 묶여 있었던 거지.
 
 [18] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: <span class="character-eldritch">엘드리치</span>와 맺은 계약일 겁니다. 계약주가 죽어야 풀린다고 하더군요.
+
+[19] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 계약이 끊어졌으니, 이제 편히 쉬겠네요.
-
-[19] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 잠깐의 시간이 흘렀다.
+    대사: 그럼 죽일 이유도 충분했네요. 더 따질 것도 없어요.
 
 [20] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 어두운 기운이 <span class="character-balrog">발로그</span>의 시신으로 스며들었다.
+    담당 플레이어: 발로그
+    대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-balrog">발로그</span>의 시신으로 스며들었다.
 
 [21] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 찢겨진 날개가 다시 펼쳐졌다. 본모습, 마신 <span class="mystery">다크 시리어스</span>였다.
+    담당 플레이어: 말리스
+    대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 찢어진 날개가 다시 펼쳐졌다. 그 모습은 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>였다.
 
 [22] 화자 타입: PLAYER
     화자: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: 마족의 피인가! <span class="character-balrog">발로그</span>, 네 본성이 이 몸을 완성했다.
+    대사: 풀려났다고? 착각하지 마라, <span class="character-balrog">발로그</span>. 네 몸은 영원히 내 것이다.
 
 [23] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...스승님? 어떻게, 당신이...
+    대사: 스승님…? 정말 스승님이십니까?
 
-[24] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: 짧은 침묵 끝에, 그는 대검을 고쳐 쥐고 소리쳤다.
-
-[25] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 전원 방어 대형! 흩어지지 마라!
-
-[26] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: <span class="character-slither">슬리더</span>가 벽을 타고 숨으려 했지만, 몰아치는 바람이 은신을 걷어내며 그를 벽에 처박았다.
-    효과음: works/효과음/nature/바람_돌풍.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_misc_scene_sfx.py --apply)
-
-[27] 화자 타입: PLAYER
-    화자: 슬리더
-    화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...숨을 곳이, 없다. 바람까지 날 쫓는군.
-
-[28] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: <span class="character-elantra">엘란트라</span>가 궤적을 예측해 방패를 세웠지만, 바람이 방향을 비웃듯 바꾸며 그녀를 날려 보냈다.
-
-[29] 화자 타입: PLAYER
+[24] 화자 타입: PLAYER
     화자: 엘란트라
     화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: ...바람이, 계산을 벗어납니다.
+    대사: 현자님이 수장님의 스승이었다는 말입니까?
 
-[30] 화자 타입: DIRECTIVE
+[25] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘드리치
+    대사: <span class="character-skullcrusher">스컬크러셔</span>가 대답하기도 전에 마신이 날개를 크게 휘둘렀다. 왕좌의 방에 거센 바람이 몰아쳤다.
+    효과음: works/효과음/nature/바람_돌풍.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_misc_scene_sfx.py --apply)
+
+[26] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 전원 자세를 낮춰라! 바람에 휩쓸리지 마라!
+
+[27] 화자 타입: DIRECTIVE
+    담당 플레이어: 고어후프
+    대사: <span class="character-slither">슬리더</span>가 벽을 타고 숨으려 했다. 하지만 돌풍이 그를 벽에서 떼어 내 바닥에 내동댕이쳤다.
+
+[28] 화자 타입: PLAYER
+    화자: 슬리더
+    화자 표시 HTML: <span class="character-slither">슬리더</span>
+    대사: 벽에… 붙어 있을 수가 없다…
+
+[29] 화자 타입: DIRECTIVE
     담당 플레이어: 발로그
-    대사: <span class="character-malice">말리스</span>를 향해 휘몰아치는 돌풍 앞에, <span class="character-gorehoof">고어후프</span>가 몸을 던져 막아섰다.
+    대사: <span class="character-slither">슬리더</span>는 다시 일어나지 못했다. <span class="character-elantra">엘란트라</span>가 방패를 세우고 바람을 막아섰다.
 
-[31] 화자 타입: PLAYER
+[30] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 제 뒤로 오십시오! 어서요!
+
+[31] 화자 타입: DIRECTIVE
+    담당 플레이어: 슬리더
+    대사: 방패가 바람에 날아갔다. <span class="character-elantra">엘란트라</span>도 벽에 부딪혀 쓰러졌다. 돌풍이 이번에는 <span class="character-malice">말리스</span>를 덮쳤다. <span class="character-gorehoof">고어후프</span>가 그녀를 온몸으로 감싸안았다.
+
+[32] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: ...너는, 다치게 둘 수 없다.
-
-[32] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 마신의 힘을 버티지 못한 두 다리가 꺾였다. 그가 무너졌다.
+    대사: <span class="character-malice">말리스</span>, 하나만 묻자. <span class="character-balrog">발로그</span>한테… 정말 네가 시킨 거냐.
 
 [33] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: ...설마, 당신...
+    대사: 미안해요… 제가 시켰어요.
 
-[34] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: 그제야 그녀는 그가 오랫동안 품어온 마음을 알아챘다. 깨달음은 너무 늦게 찾아왔다.
+[34] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 그랬군. 그래도… 나는 네 편이다.
 
-[35] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: ...이렇게 알게 될 줄은 몰랐는데.
-
-[36] 화자 타입: DIRECTIVE
+[35] 화자 타입: DIRECTIVE
     담당 플레이어: 엘란트라
-    대사: 마신이 다가섰다.
+    대사: 바람이 다시 몰아쳤다. 두 사람은 함께 쓰러졌다. 이제 <span class="character-skullcrusher">스컬크러셔</span> 혼자 남았다.
+
+[36] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: <span class="character-balrog">발로그</span>를 저에게 데려온 것도 스승님이셨지요. 그때부터 이럴 작정이었습니까.
 
 [37] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: ...미안해요.
+    화자: 엘드리치
+    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
+    대사: 누구의 몸이든 상관없었다. 너희 중 하나는 죽을 테니까.
 
 [38] 화자 타입: DIRECTIVE
     담당 플레이어: 스컬크러셔
-    대사: <span class="character-malice">말리스</span>도 곧 쓰러졌다.
-
-[39] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: 홀로 남은 <span class="character-skullcrusher">스컬크러셔</span>가 대검을 들었다.
-
-[40] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...스승님, 이 바람은 대체 누구를 향한 겁니까.
-
-[41] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
     대사: <span class="character-skullcrusher">스컬크러셔</span>마저 쓰러지며, 마신의 승리가 확정되었다.
 
-[42] 화자 타입: PLAYER
+[39] 화자 타입: PLAYER
     화자: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: 다섯 모두 바람 앞의 촛불이었을 뿐. 이 우주도 이제, 내 날개 아래 잠잠해질 것이다.
+    대사: 온 우주의 하늘이 내 것이다. 이제 누구도 나에게서 달아날 수 없다.
 
-[43] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: <span class="character-balrog">발로그</span>는 죄가 없지 않았다. 하지만 모든 걸 꾸민 이는 따로 있었다. <span class="character-eldritch">엘드리치</span>를 죽음으로 몰아넣을 계획을 짠 것은 처음부터 <span class="character-malice">말리스</span>였다. 하지만 이제 그 사실을 밝힐 이는 남지 않았다.
-
-[44] 화자 타입: DIRECTIVE
+[40] 화자 타입: DIRECTIVE
     담당 플레이어: 말리스
-    대사: 찢겨진 날개는 다시 펼쳐지지 않았다. 바스타즈의 시대는 그렇게 끝났다.
+    대사: <span class="character-balrog">발로그</span>에게도 죄는 있었다. 그는 살인 트랩인 줄 알면서도 그것을 서재에 설치했다. 하지만 계획을 세운 사람은 <span class="character-malice">말리스</span>였다. 그리고 트랩을 작동시킨 것은 <span class="character-eldritch">엘드리치</span> 자신이었다. 이제 그 사실을 밝힐 사람은 아무도 없었다.
+
+[41] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘드리치
+    대사: 찢긴 날개는 끝내 자유롭게 날지 못했다. <span class="character-bastards">바스타즈</span>의 시대는 그렇게 끝났다.
 
 
 <!-- ============================================ -->
@@ -1115,204 +1088,193 @@ EndingID : 4bc626f2-157d-40fa-8eea-f71ba72ed0c8
 대본
 
 [1] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 대장군 <span class="character-elantra">엘란트라</span>가 <span class="character-eldritch">엘드리치</span>를 살해한 범인으로 지목되었다.
+    담당 플레이어: 고어후프
+    대사: 왕좌의 방 바닥에 낡은 보고서 한 장이 펼쳐져 있었다. 모두가 대장군 <span class="character-elantra">엘란트라</span>를 바라보았다.
 
 [2] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: <span class="character-solite">솔라이트</span>의 요원 26호. 왕좌의 방에서 나온 보고서, 당신 필체더군요.
+    대사: <span class="character-solite">솔라이트</span> 요원 26호가 쓴 보고서예요. 문서고 기록에는 한 수인종이 26호를 구해 줬다고 나와요. <span class="character-elantra">엘란트라</span>, 당신 얘기잖아요.
 
 [3] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 협박을 당하고 있었다지. 입을 막을 이유는 충분했다.
+    대사: <span class="character-eldritch">엘드리치</span>에게 협박도 받고 있었다. 입을 막을 이유는 충분하다.
 
 [4] 화자 타입: PLAYER
     화자: 슬리더
     화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: 지휘관치고, 알리바이가 허술하군.
+    대사: 지하창고 앞에서 30분 넘게 사라졌다더군. 어디에 있었지?
 
 [5] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 대장군으로 세운 게 나였다. 처음부터 스파이였다니.
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 창고 문을 열 방법을 여쭈려고 서재에 갔습니다. 현자님은 자리에 안 계셨습니다. 저는 그분을 죽이지 않았습니다.
 
 [6] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: ...몇 번이나 내 등을 맡겼던 사람이다. 이게 정말 사실인가.
+    대사: 그런 건 됐다! 5년 전 그 함정, 그것도 네가 판 거냐?
 
 [7] 화자 타입: PLAYER
     화자: 엘란트라
     화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 과거는 부인하지 않겠습니다. 하지만 현자님을 죽인 건 제가 아닙니다.
+    대사: 예. 제가 부대를 그곳으로 이끌었습니다. 그날 <span class="character-solite">솔라이트</span>는 저까지 죽이려 했습니다. 당신이 구해 준 뒤로는 한 번도 <span class="character-bastards">바스타즈</span>를 배신하지 않았습니다.
 
-[8] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: 증거가 그녀를 가리켰다. 처형이 결정되었다.
+[8] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 내 부하들은 거기서 다 죽었다! 전부 다!
 
-[9] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: <span class="character-elantra">엘란트라</span>가 창을 들어 세 번의 공격을 막아냈다. 하지만 다섯을 상대로는 오래가지 못했다.
+[9] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 처음부터 사실대로 말했다면 달랐을 거다. 이제 네 말은 하나도 믿을 수 없다.
 
-[10] 화자 타입: PLAYER
-    화자: 발로그
-    화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 위쪽을 맡지.
+[10] 화자 타입: DIRECTIVE
+    담당 플레이어: 말리스
+    대사: 처형이 결정되자 <span class="character-elantra">엘란트라</span>가 창을 들었다. 그녀는 <span class="character-balrog">발로그</span>의 공격을 막아 내고 <span class="character-slither">슬리더</span>의 단검을 쳐 냈다. 그때 <span class="character-gorehoof">고어후프</span>가 도끼를 들고 달려들었다.
 
 [11] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: <span class="character-balrog">발로그</span>가 퇴로를 끊고, <span class="character-slither">슬리더</span>의 단검이 창을 쥔 손목을 그었다. <span class="character-malice">말리스</span>가 사각의 빈틈을 알려주자, <span class="character-gorehoof">고어후프</span>는 도끼를 들고 다가섰다.
+    담당 플레이어: 엘란트라
+    대사: <span class="character-elantra">엘란트라</span>의 창끝이 <span class="character-gorehoof">고어후프</span>의 목 바로 앞에서 멈췄다. 그녀는 천천히 창을 내렸다.
 
 [12] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 지금이에요!
+    대사: 지금이에요! 멈췄어요!
 
 [13] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: <span class="character-skullcrusher">스컬크러셔</span>의 대검이 결국 그녀를 무너뜨렸다.
+    담당 플레이어: 발로그
+    대사: <span class="character-skullcrusher">스컬크러셔</span>의 대검이 <span class="character-elantra">엘란트라</span>의 가슴을 꿰뚫었다.
 
 [14] 화자 타입: PLAYER
     화자: 엘란트라
     화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: ...전술적 오판이었습니까. 어디서부터 틀어진 것인지...
+    대사: <span class="character-gorehoof">고어후프</span>… 그날 빚을… 이렇게라도 갚게 되는군요…
 
 [15] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: <span class="character-elantra">엘란트라</span>가 무너졌다.
+    담당 플레이어: 슬리더
+    대사: <span class="character-elantra">엘란트라</span>가 창을 놓치고 쓰러졌다.
 
 [16] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 결론은 이미 나왔죠.
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 왜 멈춘 거냐. 나를 찌를 수 있었잖아!
 
 [17] 화자 타입: PLAYER
     화자: 슬리더
     화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...대장군답게, 끝까지 침착했군.
+    대사: 대장군이 그런 틈을 놓칠 리 없다. 일부러 멈춘 거다.
 
 [18] 화자 타입: PLAYER
-    화자: 발로그
-    화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: ...예상 밖이었다.
-
-[19] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: ...내가 살려낸 목숨인데, 이렇게 되는군.
+    대사: 나도 너한테 숨긴 게 있었다… 이제 말할 수도 없게 됐군.
 
-[20] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...방벽이, 무너졌군.
+[19] 화자 타입: DIRECTIVE
+    담당 플레이어: 스컬크러셔
+    대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-elantra">엘란트라</span>의 시신으로 스며들었다.
 
-[21] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: 잠깐의 시간이 흘렀다.
-
-[22] 화자 타입: DIRECTIVE
+[20] 화자 타입: DIRECTIVE
     담당 플레이어: 말리스
-    대사: 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 어두운 기운이 <span class="character-elantra">엘란트라</span>의 시신으로 스며들었다.
+    대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 뒤틀린 육신이 일어나 창을 집어 들었다. 그 모습은 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>였다.
 
-[23] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 강철 같던 육신이 다시 일어섰다. 본모습, 마신 <span class="mystery">다크 시리어스</span>였다.
-
-[24] 화자 타입: PLAYER
+[21] 화자 타입: PLAYER
     화자: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: <span class="character-elantra">엘란트라</span>, 네 통찰력이 이 몸을 흠 없이 빚어냈다.
+    대사: <span class="character-elantra">엘란트라</span>가 아는 것이 전부 보이는구나. 너희가 어떻게 싸우는지도 훤히 알겠다.
 
-[25] 화자 타입: PLAYER
+[22] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...스승님? 설마, 당신이었단 말입니까...
+    대사: 스승님…? 돌아가신 게 아니었습니까!
 
-[26] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: 짧은 침묵 끝에, 그는 대검을 고쳐 쥐고 소리쳤다.
-
-[27] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 전원 각자 판단으로 움직여라! 예측당하지 마라!
-
-[28] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: <span class="character-slither">슬리더</span>가 벽을 타고 돌아 들어갔지만, 마신은 이미 그 자리에서 기다리고 있었다. 그는 그대로 붙잡혀 쓰러졌다.
-
-[29] 화자 타입: PLAYER
-    화자: 슬리더
-    화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...움직임이, 읽혔다.
-
-[30] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: <span class="character-balrog">발로그</span>가 사각에서 급습했지만, 마신의 반격이 먼저 그를 갈랐다.
-
-[31] 화자 타입: PLAYER
+[23] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: ...빈틈은 없었나.
+    대사: 스승이라고? 저것은 마신이다. 물러서라.
 
-[32] 화자 타입: DIRECTIVE
+[24] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘드리치
+    대사: <span class="character-skullcrusher">스컬크러셔</span>는 대검을 고쳐 쥐었다. 하지만 선뜻 나서지 못했다. <span class="character-slither">슬리더</span>가 먼저 벽을 타고 마신의 뒤로 돌아갔다. 그가 내려올 자리에는 이미 창끝이 기다리고 있었다.
+
+[25] 화자 타입: PLAYER
+    화자: 슬리더
+    화자 표시 HTML: <span class="character-slither">슬리더</span>
+    대사: 내가 어디로 올지… 알고 있었군…
+
+[26] 화자 타입: DIRECTIVE
+    담당 플레이어: 고어후프
+    대사: <span class="character-slither">슬리더</span>가 쓰러졌다. <span class="character-balrog">발로그</span>가 날아오르자 마신이 창을 던졌다. 창은 그의 가슴을 정확히 꿰뚫었다.
+
+[27] 화자 타입: PLAYER
+    화자: 발로그
+    화자 표시 HTML: <span class="character-balrog">발로그</span>
+    대사: 이 투창은… <span class="character-elantra">엘란트라</span>의 솜씨다…
+
+[28] 화자 타입: DIRECTIVE
     담당 플레이어: 엘란트라
-    대사: <span class="character-malice">말리스</span>가 지시를 내리려 했지만, 그녀의 입이 열리기도 전에 마신이 움직였다.
+    대사: <span class="character-balrog">발로그</span>가 바닥으로 떨어졌다. 마신은 떨어진 창을 다시 뽑아 들었다.
 
-[33] 화자 타입: PLAYER
+[29] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: ...명령이, 닿기도 전에.
+    대사: <span class="character-gorehoof">고어후프</span>, 왼쪽을 막으세요! 수장님은…
 
-[34] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: 그녀는 말을 끝맺지 못한 채 쓰러졌다.
+[30] 화자 타입: PLAYER
+    화자: 엘드리치
+    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
+    대사: 오른쪽으로 돌아가라고 할 셈이지? 늦었다.
 
-[35] 화자 타입: PLAYER
-    화자: 고어후프
-    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: ...<span class="character-malice">말리스</span>!
-
-[36] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 이성을 잃은 그가 도끼를 들고 그대로 달려들었다. 마신은 그 궤적을 이미 알고 있었다.
-
-[37] 화자 타입: PLAYER
-    화자: 고어후프
-    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: ...네 복수도, 해주지 못하는군.
-
-[38] 화자 타입: DIRECTIVE
+[31] 화자 타입: DIRECTIVE
     담당 플레이어: 발로그
-    대사: 그가 무너졌다.
+    대사: 마신의 창이 <span class="character-malice">말리스</span>를 꿰뚫었다. 그녀는 지시를 끝내지 못하고 쓰러졌다.
 
-[39] 화자 타입: DIRECTIVE
+[32] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: <span class="character-malice">말리스</span>! 이 자식, 가만두지 않겠다!
+
+[33] 화자 타입: DIRECTIVE
     담당 플레이어: 슬리더
-    대사: 홀로 남은 <span class="character-skullcrusher">스컬크러셔</span>가 대검을 들었다.
+    대사: <span class="character-gorehoof">고어후프</span>가 도끼를 들고 달려들었다. 마신은 몸을 살짝 틀어 도끼를 피하고 그의 옆구리를 찔렀다.
 
-[40] 화자 타입: PLAYER
+[34] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: <span class="character-elantra">엘란트라</span>… 네가 우리 편에 있었으면… 이렇게 지지는 않았을 텐데…
+
+[35] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘드리치
+    대사: <span class="character-gorehoof">고어후프</span>가 쓰러졌다. 이제 <span class="character-skullcrusher">스컬크러셔</span> 혼자 남았다.
+
+[36] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...스승님, 이것도 이미 계산에 있었습니까.
+    대사: 스승님, 저도 처음부터 장기 말이었습니까.
 
-[41] 화자 타입: DIRECTIVE
+[37] 화자 타입: PLAYER
+    화자: 엘드리치
+    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
+    대사: 가장 오래 공들인 말이었지.
+
+[38] 화자 타입: DIRECTIVE
     담당 플레이어: 스컬크러셔
     대사: <span class="character-skullcrusher">스컬크러셔</span>마저 쓰러지며, 마신의 승리가 확정되었다.
 
-[42] 화자 타입: PLAYER
+[39] 화자 타입: PLAYER
     화자: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: 다섯 모두 내 손바닥 위였다. 이 우주의 미래는 이제 내가 그린 대로, 어둠을 향해 흘러갈 것이다.
+    대사: 너희가 어떻게 움직일지 처음부터 다 알고 있었다. 이제 온 우주가 내 뜻대로 움직일 것이다.
 
-[43] 화자 타입: DIRECTIVE
+[40] 화자 타입: DIRECTIVE
+    담당 플레이어: 말리스
+    대사: <span class="character-elantra">엘란트라</span>는 한때 <span class="character-solite">솔라이트</span>의 스파이였다. 하지만 <span class="character-eldritch">엘드리치</span>를 죽이지는 않았다. 트랩을 놓은 사람은 <span class="character-malice">말리스</span>와 <span class="character-balrog">발로그</span>였다. 그것을 작동시킨 것은 <span class="character-eldritch">엘드리치</span> 자신이었다. 이제 그 사실을 밝힐 사람은 아무도 없었다.
+
+[41] 화자 타입: DIRECTIVE
     담당 플레이어: 고어후프
-    대사: 아무도 몰랐다. <span class="character-elantra">엘란트라</span>가 죽는 순간까지 결백했다는 것을. <span class="character-malice">말리스</span>는 죽이려 했고 <span class="character-balrog">발로그</span>는 손을 보탰지만, 두 사람의 계획은 결국 허공을 갈랐다. <span class="character-eldritch">엘드리치</span>를 죽인 손은 <span class="character-eldritch">엘드리치</span> 자신의 것이었다. 하지만 이제 그 사실을 밝힐 이는 남지 않았다.
-
-[44] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 마지막 방벽마저 무너졌다. 바스타즈의 시대는 그렇게 끝났다.
+    대사: 동료들은 자기들을 지켜 주던 방벽을 스스로 무너뜨렸다. <span class="character-bastards">바스타즈</span>의 시대는 그렇게 끝났다.
 
 
 <!-- ============================================ -->
@@ -1336,201 +1298,216 @@ EndingID : 30952cb8-4156-4f82-b647-c99aaa3124c0
 대본
 
 [1] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 모든 증거가 <span class="character-skullcrusher">스컬크러셔</span>를 범인으로 지목했다. 생존자들이 그를 에워쌌다.
+    담당 플레이어: 고어후프
+    대사: 마지막 촛불이 흔들리는 왕좌의 방. 모두의 눈이 수장 <span class="character-skullcrusher">스컬크러셔</span>를 향해 있었다.
 
 [2] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 날 배신했던 <span class="character-goldenking">골든 킹</span>의 개, <span class="character-solite">류크</span>. 그 이름을 이런 곳에서 다시 듣게 되다니... 이보다 더한 오산이 있을까요.
+    대사: 이제 <span class="character-solite">류크</span>라고 불러야겠군요. <span class="character-goldenking">골든 킹</span>의 심복이 우리 수장이었다니, 10년을 감쪽같이 속았네요.
 
 [3] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: ...류크. 내 종족의 씨를 말린 놈이, 우리 대장 낯짝을 하고 있었다고?
+    대사: <span class="character-solite">류크</span>라면 우리 부족을 몰살한 놈이잖아! 내가 그런 놈을 대장으로 모셨단 말이냐!
 
 [4] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 수장의 검은 고대 유물로 알려졌으나 실제로는 마신의 것이었습니다. 그런 자를 지휘관으로 믿었다니, 더는 신뢰할 근거가 없군요.
-
-[5] 화자 타입: PLAYER
-    화자: 발로그
-    화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: <span class="character-solite">솔라이트</span>의 기사가 우리를 이용해 왕좌에 올랐다. 처음부터, 그게 목적이었다.
-
-[6] 화자 타입: PLAYER
     화자: 슬리더
     화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: 서기관을 베고, 입을 막았지. ...내가 끝낸다.
+    대사: 늪지대를 토벌한 기사도 <span class="character-solite">류크</span>였다. 거긴 내 고향이다.
+
+[5] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 현자님은 그 정체를 알고 계셨습니다. 입을 막을 이유는 충분합니다.
+
+[6] 화자 타입: PLAYER
+    화자: 발로그
+    화자 표시 HTML: <span class="character-balrog">발로그</span>
+    대사: 서기관도 같은 이유로 죽였다. <span class="character-eldritch">엘드리치</span>라고 살려 뒀을 리 없다.
 
 [7] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...전부 사실이다. 하지만 그때는 그럴 수밖에 없었다.
+    대사: <span class="character-solite">류크</span>가 맞다. 서기관도 내가 베었다. 하지만 <span class="character-eldritch">엘드리치</span>는 내가 죽이지 않았다!
 
 [8] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: 아무도 그 말을 듣지 않았다. 처형이 결정되는 순간, <span class="character-skullcrusher">스컬크러셔</span>의 대검이 촛불 그림자를 갈랐다.
+    담당 플레이어: 말리스
+    대사: 아무도 그 말을 믿지 않았다. 처형이 결정되자 <span class="character-skullcrusher">스컬크러셔</span>가 대검을 뽑아 들었다.
 
 [9] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...이대로는, 끝낼 수 없다!
+    대사: 여기서 이렇게 죽을 수는 없다! 비켜라!
 
 [10] 화자 타입: DIRECTIVE
     담당 플레이어: 엘란트라
-    대사: 칼끝이 <span class="character-malice">말리스</span>의 목을 노렸다. <span class="character-gorehoof">고어후프</span>가 그 앞을 막아서며 도끼로 받아냈고, 불티가 사방으로 튀었다.
+    대사: 칼끝이 <span class="character-malice">말리스</span>의 목을 노렸다. <span class="character-gorehoof">고어후프</span>가 그 앞을 막아서며 도끼로 대검을 받아냈다. 불티가 사방으로 튀었다.
 
 [11] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: 여기선 못 지나간다! 네가 노릴 사람은 여기 없어!
+    대사: <span class="character-malice">말리스</span>는 못 건드린다! 나부터 상대해라!
 
 [12] 화자 타입: DIRECTIVE
     담당 플레이어: 발로그
-    대사: 힘겨루기가 이어지는 사이, <span class="character-elantra">엘란트라</span>의 투창이 투구를 스치며 시야를 흔들었다. 그 틈에 <span class="character-balrog">발로그</span>의 그림자가 머리 위에서 떨어져 내렸다.
+    대사: 두 사람이 힘을 겨루는 사이, <span class="character-elantra">엘란트라</span>의 투창이 <span class="character-skullcrusher">스컬크러셔</span>의 투구를 스쳤다. 그가 고개를 돌려 피했다.
 
 [13] 화자 타입: PLAYER
     화자: 엘란트라
     화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 시야는 제가 가렸습니다, 위를 부탁합니다!
+    대사: <span class="character-balrog">발로그</span>, 지금입니다! 위가 비었습니다!
 
-[14] 화자 타입: PLAYER
+[14] 화자 타입: DIRECTIVE
+    담당 플레이어: 슬리더
+    대사: <span class="character-balrog">발로그</span>가 천장에서 떨어져 내리며 <span class="character-skullcrusher">스컬크러셔</span>의 어깨를 짓눌렀다. <span class="character-skullcrusher">스컬크러셔</span>의 무릎이 꺾였다. 그의 등 뒤에는 벽을 타고 온 <span class="character-slither">슬리더</span>가 있었다.
+
+[15] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 위는, 내가 막는다.
-
-[15] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: 어깨를 짓누르는 무게에 <span class="character-skullcrusher">스컬크러셔</span>의 무릎이 꺾였다. 등 뒤로 이미 벽을 타고 따라붙어 있던 <span class="character-slither">슬리더</span>가, 마지막 틈을 놓치지 않았다.
+    대사: 붙잡았다. <span class="character-slither">슬리더</span>, 끝내라.
 
 [16] 화자 타입: PLAYER
     화자: 슬리더
     화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...여기까지다. 조용히 끝내 주지.
+    대사: 움직이지 마라. 금방 끝난다.
 
 [17] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: 단검이 갑옷 이음새를 정확히 파고들었다.
+    담당 플레이어: 엘드리치
+    대사: <span class="character-slither">슬리더</span>의 단검이 갑옷 이음새를 파고들었다.
 
 [18] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...나는 다만, 살아남으려 했을 뿐이다.
+    대사: <span class="character-eldritch">엘드리치</span>는… 내 목숨을 살려 준 분이다. 내가 어떻게 그분을…
 
 [19] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: <span class="character-skullcrusher">스컬크러셔</span>가 무너졌다.
+    담당 플레이어: 고어후프
+    대사: <span class="character-skullcrusher">스컬크러셔</span>는 말을 맺지 못하고 쓰러졌다.
 
 [20] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: '살아남으려 했다'라... 마지막까지 자기 합리화군요.
+    대사: <span class="character-eldritch">엘드리치</span>가 목숨을 살려 줬다고요? 그런 얘기는 한 번도 못 들었는데요.
 
 [21] 화자 타입: PLAYER
-    화자: 고어후프
-    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: 속이 시원하진 않다만, 끝은 끝이지.
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 죽는 순간까지 거짓말을 할 이유가 있을까요. 뭔가 놓친 것 같습니다.
 
 [22] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 사건은 종결됐습니다. 남은 건 정리뿐이군요.
-
-[23] 화자 타입: PLAYER
-    화자: 발로그
-    화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 이걸로 끝인가.
-
-[24] 화자 타입: PLAYER
-    화자: 슬리더
-    화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...조용해졌군.
-
-[25] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 잠깐의 시간이 흘렀다.
-
-[26] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 어둠이 <span class="character-skullcrusher">스컬크러셔</span>의 시신으로 밀려 들어갔다. 금이 간 투구 틈새로 안광이 번뜩였다.
-
-[27] 화자 타입: PLAYER
-    화자: 엘드리치
-    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: 완벽한 몸이다. <span class="character-solite">류크</span>, 네가 쌓아온 그 무력이 결국 나를 완성시켰구나.
-
-[28] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 시신을 매개로 마신 <span class="mystery">다크 시리어스</span>가 일어섰다. 하지만 강림은 아직 불완전했다. 완전히 장악하지 못한 그 틈을 <span class="character-malice">말리스</span>가 놓치지 않았다.
-
-[29] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 아직 완전하지 않아요! 시야를 가리고, 다리부터 묶어요!
-
-[30] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: <span class="character-elantra">엘란트라</span>의 투창이 다리에 박혔다. 균형이 무너졌다.
-
-[31] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 다리는 묶었습니다!
-
-[32] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: <span class="character-gorehoof">고어후프</span>의 도끼가 무릎을 부쉈다.
-
-[33] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: 무릎부터 부순다!
+    대사: 이제 와서 따져 봐야 뭐 해. 어쨌든 우리 부족을 몰살한 놈이야.
 
-[34] 화자 타입: DIRECTIVE
+[23] 화자 타입: DIRECTIVE
     담당 플레이어: 스컬크러셔
-    대사: <span class="character-balrog">발로그</span>가 근거리에서 마력을 방출했다. 흉부가 뚫렸다.
+    대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-skullcrusher">스컬크러셔</span>의 시신으로 스며들었다.
 
-[35] 화자 타입: PLAYER
+[24] 화자 타입: DIRECTIVE
+    담당 플레이어: 말리스
+    대사: 금이 간 투구 틈새로 안광이 번뜩였다. <span class="character-eldritch">엘드리치</span>의 영혼이 <span class="character-skullcrusher">스컬크러셔</span>의 몸을 차지했다. 그 모습은 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>였다.
+
+[25] 화자 타입: PLAYER
+    화자: 엘드리치
+    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
+    대사: <span class="character-solite">류크</span>, 10년을 공들여 키운 보람이 있구나. 이 몸은 내가 잘 쓰마.
+
+[26] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 이 목소리는… <span class="character-eldritch">엘드리치</span> 영감? 영감이 왜 대장 몸에서 말을 해!
+
+[27] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘란트라
+    대사: 마신이 한 걸음을 내딛다가 휘청거렸다. 아직 새 몸을 제대로 다루지 못했다. <span class="character-malice">말리스</span>는 그 틈을 놓치지 않았다.
+
+[28] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: 저 몸에 아직 익숙하지 않은 거예요! 다리부터 노리세요!
+
+[29] 화자 타입: DIRECTIVE
+    담당 플레이어: 발로그
+    대사: <span class="character-elantra">엘란트라</span>의 투창이 마신의 다리에 박혔다. 마신의 몸이 앞으로 기울었다.
+
+[30] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 다리를 묶었습니다! <span class="character-gorehoof">고어후프</span>, 지금입니다!
+
+[31] 화자 타입: DIRECTIVE
+    담당 플레이어: 슬리더
+    대사: <span class="character-gorehoof">고어후프</span>가 달려들어 도끼로 무릎을 내리쳤다. 마신이 한쪽 무릎을 꿇었다.
+
+[32] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 으하하! 영감, 이제야 눈높이가 맞는군!
+
+[33] 화자 타입: DIRECTIVE
+    담당 플레이어: 스컬크러셔
+    대사: <span class="character-balrog">발로그</span>가 마신의 가슴에 손을 대고 마력을 터뜨렸다. 갑옷이 부서지며 가슴이 드러났다.
+
+[34] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 끝낼 준비가 되었다.
+    대사: 계약은 끝났다. 이제 네 명령은 듣지 않는다.
+
+[35] 화자 타입: PLAYER
+    화자: 엘드리치
+    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
+    대사: 하수인 주제에 감히…!
 
 [36] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: 마지막으로 <span class="character-slither">슬리더</span>의 단검이 가슴 깊이 박혔다.
+    담당 플레이어: 말리스
+    대사: 마신이 <span class="character-balrog">발로그</span>에게 손을 뻗었다. 그때 벽을 타고 온 <span class="character-slither">슬리더</span>가 마신의 가슴 깊숙이 단검을 꽂았다.
 
 [37] 화자 타입: PLAYER
     화자: 슬리더
     화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...끝이다.
+    대사: 이번에는 정말로 죽어라, <span class="character-eldritch">엘드리치</span>.
 
 [38] 화자 타입: PLAYER
     화자: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: 이럴 수가... 고작 이 정도에게, 내 몸이...
+    대사: 이럴 수가… 내 손으로 모은 놈들에게, 내가 당하다니…
 
 [39] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 단말마와 함께 마신의 거구가 보랏빛 파동을 뿜으며 잿더미로 허물어졌다.
+    담당 플레이어: 엘란트라
+    대사: 마신의 거구가 보랏빛 파동을 뿜으며 잿더미로 허물어졌다. 왕좌의 방에는 거친 숨소리만 들렸다.
 
-[40] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: 거친 숨을 몰아쉬는 생존자들 사이로 <span class="character-malice">말리스</span>가 <span class="character-goldenking">골든 킹</span>의 왕좌를 향해 걸음을 옮겼다. <span class="character-gorehoof">고어후프</span>는 그런 그녀를 말없이 바라보았다. 그녀는 그 시선을 눈치채지 못한 채, <span class="character-skullcrusher">스컬크러셔</span>의 혈흔과 마신의 재가 엉겨 붙은 바닥을 내려다보았다.
+[40] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 다들 살아 있지? <span class="character-malice">말리스</span>, 다친 데는 없나?
 
-[41] 화자 타입: PLAYER
+[41] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘드리치
+    대사: <span class="character-malice">말리스</span>는 고개만 끄덕이고 <span class="character-goldenking">골든 킹</span>의 왕좌로 걸어갔다. <span class="character-gorehoof">고어후프</span>가 그 뒷모습을 말없이 바라보았다. 그녀는 그 시선을 알아채지 못했다.
+
+[42] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 드디어 끝났군요. 이제부터 이 성은 저와 <span class="character-balrog">발로그</span>가 이끌겠어요.
+    대사: 수장도 현자도 이제 없어요. 누군가는 이 성을 맡아야겠죠. 저와 <span class="character-balrog">발로그</span>가 이끌겠습니다.
 
-[42] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 아무도 몰랐다. <span class="character-skullcrusher">스컬크러셔</span>가 죽는 순간까지 결백했다는 것을. 그리고 <span class="character-malice">말리스</span>와 <span class="character-balrog">발로그</span>, 그 두 사람조차 몰랐다. 자신들이 놓은 트랩을 작동시켜 죽음을 자초한 것은 <span class="character-eldritch">엘드리치</span> 스스로였다는 사실을.
+[43] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 이의 없습니다. 방금 싸움도 당신의 지시로 이겼으니까요.
 
-[43] 화자 타입: DIRECTIVE
+[44] 화자 타입: PLAYER
+    화자: 슬리더
+    화자 표시 HTML: <span class="character-slither">슬리더</span>
+    대사: 누가 이끌든 상관없다. 내 몫만 제대로 챙겨 다오.
+
+[45] 화자 타입: DIRECTIVE
+    담당 플레이어: 고어후프
+    대사: <span class="character-skullcrusher">스컬크러셔</span>는 <span class="character-eldritch">엘드리치</span>를 죽이지 않았다. 죽이려고 계획한 사람은 <span class="character-malice">말리스</span>와 <span class="character-balrog">발로그</span>였다. 하지만 두 사람이 놓은 트랩을 작동시킨 것은 <span class="character-eldritch">엘드리치</span> 자신이었다. 그 사실은 <span class="character-malice">말리스</span>와 <span class="character-balrog">발로그</span>조차 몰랐다.
+
+[46] 화자 타입: DIRECTIVE
     담당 플레이어: 발로그
-    대사: 계약에서 풀려난 <span class="character-balrog">발로그</span>는 그녀의 곁을 지키는 대리인이 되었다. 수평적이던 <span class="character-bastards">바스타즈</span>는 그렇게 두 사람을 정점으로 한 수직의 질서로 재편되었다.
+    대사: 계약에서 풀려난 <span class="character-balrog">발로그</span>는 <span class="character-malice">말리스</span>의 대리인이 되었다. 서로를 동료라 부르던 <span class="character-bastards">바스타즈</span>는 그날부터 두 사람의 명령을 따르는 조직이 되었다.
 
 
 <!-- ============================================ -->
@@ -1554,179 +1531,213 @@ EndingID : 57580a4b-31dd-4d85-9376-ccb374a44c69
 대본
 
 [1] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 왕좌의 방 등불이 일렁였고, 시선이 암살자 <span class="character-slither">슬리더</span>에게 꽂혔다.
+    담당 플레이어: 고어후프
+    대사: 등불이 일렁이는 왕좌의 방. 모두의 눈이 암살자 <span class="character-slither">슬리더</span>를 향해 있었다.
 
 [2] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: <span class="character-eldritch">엘드리치</span>를 꿰뚫은 단검, 당신 것이더군요. 흔적 없이 접근할 수 있는 것도 당신뿐이고요.
+    대사: <span class="character-eldritch">엘드리치</span>를 죽인 단검은 당신 것이에요, <span class="character-slither">슬리더</span>. 여기 있는 사람 모두가 알아봤어요.
 
 [3] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 현자님께 소리 없이 다가갈 수 있는 사람은 당신 말고 없습니다. 분석은 끝났습니다.
+    화자: 슬리더
+    화자 표시 HTML: <span class="character-slither">슬리더</span>
+    대사: 내 단검은 맞다. 하지만 문서고 선반에 두었다가 도둑맞았다.
 
 [4] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 암살자를 곁에 둔 내가 어리석었군. 결국 이런 식으로 뒤통수를 치나.
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 왜 이제야 말씀하십니까. 그리고 소집 때 당신의 다리와 꼬리가 젖어 있더군요. 문서고에는 물이 없습니다.
 
 [5] 화자 타입: PLAYER
-    화자: 발로그
-    화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 벽과 천장을 타고 움직인 자는 너뿐이다. 다른 가능성은 없다.
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 나도 옆에서 봤다! 대체 어디를 다녀온 거냐!
 
 [6] 화자 타입: PLAYER
-    화자: 고어후프
-    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: 등 뒤에서 칼을 꽂는 비겁한 수법. 사내답게 정정당당히 붙을 배짱도 없나!
+    화자: 슬리더
+    화자 표시 HTML: <span class="character-slither">슬리더</span>
+    대사: 지하창고에 갔었다. 보물을 찾으려던 것뿐이다. 영감은 죽이지 않았다.
 
 [7] 화자 타입: PLAYER
-    화자: 슬리더
-    화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: 누군가 날 함정에 빠뜨렸다. 내가 그 늙은이를 죽여서 얻을 게 뭔데.
-
-[8] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 아무도 그 말을 믿지 않았다. 처형이 결정되자 <span class="character-slither">슬리더</span>가 천장 틈으로 몸을 날렸다. 하지만 <span class="character-balrog">발로그</span>가 먼저 그 위를 막아섰고, <span class="character-elantra">엘란트라</span>의 방패가 남은 퇴로마저 끊었다.
-
-[9] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 위쪽은 없다. 천장을 타도 못 벗어난다.
+    대사: 소리 없이 서재에 드나들 수 있는 자는 너뿐이다.
+
+[8] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 내 명령을 어기고 보물이나 뒤지고 있었단 말이냐. 더 들을 것도 없다.
+
+[9] 화자 타입: DIRECTIVE
+    담당 플레이어: 말리스
+    대사: 처형이 결정되자 <span class="character-slither">슬리더</span>가 벽을 타고 천장으로 달아났다. 하지만 <span class="character-balrog">발로그</span>가 먼저 날아올라 위를 막았다. <span class="character-elantra">엘란트라</span>는 방패를 들고 문 앞을 막아섰다.
 
 [10] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 여기도 없습니다. 독 안에 든 쥐입니다.
-
-[11] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: 착지하는 순간, <span class="character-skullcrusher">스컬크러셔</span>의 대검과 <span class="character-gorehoof">고어후프</span>의 도끼가 동시에 떨어졌다. <span class="character-malice">말리스</span>의 신호에 맞춘 협공이었다.
-
-[12] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 지금이에요, 놓치지 마세요!
-
-[13] 화자 타입: PLAYER
-    화자: 슬리더
-    화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: 빌어먹을... <span class="character-solite">솔라이트</span> 놈들을 다 죽이기도 전에...
-
-
-[14] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: <span class="character-slither">슬리더</span>가 무너졌다.
-
-[15] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 마지막까지 원한만 남았군요.
-
-[16] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 이걸로 결론이 났습니다.
-
-[17] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: ...도마뱀치고는, 말이 많았다.
+    대사: 위로는 못 나간다. 내려가라.
 
-[18] 화자 타입: PLAYER
+[11] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 문도 막혔습니다. 포기하십시오.
+
+[12] 화자 타입: DIRECTIVE
+    담당 플레이어: 발로그
+    대사: 갈 곳을 잃은 <span class="character-slither">슬리더</span>가 바닥으로 뛰어내렸다. <span class="character-malice">말리스</span>는 그 순간을 기다리고 있었다.
+
+[13] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: 지금이에요! 놓치지 마세요!
+
+[14] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘란트라
+    대사: <span class="character-skullcrusher">스컬크러셔</span>의 대검과 <span class="character-gorehoof">고어후프</span>의 도끼가 동시에 떨어졌다.
+
+[15] 화자 타입: PLAYER
+    화자: 슬리더
+    화자 표시 HTML: <span class="character-slither">슬리더</span>
+    대사: 고향에… 돌아가야 하는데… 아직 동족들도… 다 찾지 못했는데…
+
+[16] 화자 타입: DIRECTIVE
+    담당 플레이어: 스컬크러셔
+    대사: <span class="character-slither">슬리더</span>는 말을 맺지 못하고 쓰러졌다.
+
+[17] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: 찝찝하지만, 어쩔 수 없지.
+    대사: 고향이라니. 저 녀석도 나처럼 다 잃은 놈이었나.
+
+[18] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 10년을 함께 싸우면서도 고향 이야기는 한 번도 하지 않았습니다.
 
 [19] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 이걸로 끝이다.
+    대사: 그만해라. 사정이 있다고 죄가 없어지지는 않는다.
 
 [20] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: 잠깐의 시간이 흘렀다.
+    담당 플레이어: 슬리더
+    대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-slither">슬리더</span>의 시신으로 스며들었다.
 
 [21] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 어두운 기운이 <span class="character-slither">슬리더</span>의 시신으로 스며들었다.
+    담당 플레이어: 말리스
+    대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 뒤틀린 육신이 일어섰다. 그 모습은 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>였다.
 
 [22] 화자 타입: PLAYER
     화자: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: 이 가벼운 몸, 마음에 든다. <span class="character-slither">슬리더</span>, 네 몸부림이 나를 완성했다.
+    대사: 가볍고 빠르구나. <span class="character-slither">슬리더</span>, 이 몸이 마음에 든다.
 
-[23] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: 시신을 매개로 마신 <span class="mystery">다크 시리어스</span>가 일어섰다. 하지만 강림은 아직 불완전했다. 그 틈을 <span class="character-malice">말리스</span>가 놓치지 않았다.
+[23] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 그 목소리는… 스승님? 어째서 그런 모습으로…
 
 [24] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 아직 자리를 못 잡았어요! 도약할 곳부터 막아요!
+    대사: <span class="character-eldritch">엘드리치</span>가 스승이었다고요? 수장님, 지금 그게 무슨 말이에요!
 
 [25] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: <span class="character-elantra">엘란트라</span>가 착지 지점을 먼저 계산해 창을 꽂았다. 다리가 꿰뚫렸다.
+    담당 플레이어: 엘드리치
+    대사: 마신이 천장으로 뛰어올랐다. 그런데 벽을 짚은 손이 미끄러졌다. 아직 새 몸에 익숙하지 않았다. <span class="character-malice">말리스</span>는 그것을 놓치지 않았다.
 
 [26] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 착지 지점, 확보했습니다.
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: 아직 저 몸을 못 다뤄요! 떨어질 자리를 노리세요!
 
 [27] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 균형이 무너진 틈에 <span class="character-gorehoof">고어후프</span>의 도끼가 어깨를 갈랐다.
+    담당 플레이어: 고어후프
+    대사: <span class="character-elantra">엘란트라</span>가 마신이 떨어질 자리로 창을 던졌다. 창이 마신의 다리를 꿰뚫었다.
 
 [28] 화자 타입: PLAYER
-    화자: 고어후프
-    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: 이번엔 내가 먼저다!
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 다리를 맞혔습니다! 지금 치십시오!
 
 [29] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: 위로 솟구치려던 순간, <span class="character-balrog">발로그</span>의 마력이 정면에서 터졌다.
+    담당 플레이어: 발로그
+    대사: <span class="character-gorehoof">고어후프</span>가 달려들어 도끼로 마신의 어깨를 내리찍었다.
 
 [30] 화자 타입: PLAYER
-    화자: 발로그
-    화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 위쪽은, 없다고 했다.
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 그 몸에서 썩 나와라! <span class="character-slither">슬리더</span> 녀석, 이제 좀 쉬게 놔둬!
 
 [31] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: 마지막으로 <span class="character-skullcrusher">스컬크러셔</span>의 대검이 가슴을 갈랐다.
+    담당 플레이어: 엘란트라
+    대사: 마신이 다시 천장으로 솟구쳤다. <span class="character-balrog">발로그</span>가 그 앞을 막고 마력을 터뜨렸다.
 
 [32] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 여기서 끝낸다!
+    화자: 발로그
+    화자 표시 HTML: <span class="character-balrog">발로그</span>
+    대사: 위로는 못 나간다. 두 번 말하게 하지 마라.
 
-[33] 화자 타입: PLAYER
+[33] 화자 타입: DIRECTIVE
+    담당 플레이어: 슬리더
+    대사: 마신이 바닥에 처박혔다. <span class="character-skullcrusher">스컬크러셔</span>가 그 앞에 섰다. 대검을 쥔 그의 손이 떨렸다.
+
+[34] 화자 타입: PLAYER
     화자: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: 이 속도로도... 고작 이 정도인가.
+    대사: 제자가 스승을 벨 셈이냐.
 
-[34] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: 단말마와 함께 마신의 몸이 잿더미로 허물어졌다.
-
-[35] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: 거친 숨을 몰아쉬는 생존자들 사이로 정적이 감돌았다.
+[35] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 살려 주신 은혜는 잊지 않겠습니다. 하지만 여기서 끝내야겠습니다.
 
 [36] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: 아무도 몰랐다. <span class="character-slither">슬리더</span>가 죽는 순간까지 결백했다는 것을. <span class="character-malice">말리스</span>와 <span class="character-balrog">발로그</span>조차 진실은 몰랐다. 자신들의 계획과는 상관없이, <span class="character-eldritch">엘드리치</span> 스스로 트랩을 작동시켜 죽음을 맞이했다는 사실을.
-
-[37] 화자 타입: DIRECTIVE
     담당 플레이어: 말리스
-    대사: 공식적인 수장은 여전히 <span class="character-skullcrusher">스컬크러셔</span>였다. 하지만 마신과의 사투 내내 명령을 내린 것은 <span class="character-malice">말리스</span>였고, 살아남은 이들은 이미 그녀의 목소리를 따르는 데 익숙해져 있었다.
+    대사: <span class="character-skullcrusher">스컬크러셔</span>의 대검이 마신의 가슴을 갈랐다.
+
+[37] 화자 타입: PLAYER
+    화자: 엘드리치
+    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
+    대사: 이렇게 빠른 몸으로도… 달아날 곳이 없다니…
 
 [38] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 굳이 선언할 필요도 없이, 실권은 자연스럽게 그녀에게로 넘어갔다. <span class="character-balrog">발로그</span>는 그녀의 곁을 지키는 그림자가 되었다. 수평적이던 <span class="character-bastards">바스타즈</span>는 겉모습은 그대로인 채, 안으로는 그녀를 정점으로 한 수직의 질서로 재편되었다.
+    담당 플레이어: 스컬크러셔
+    대사: 마신의 몸이 잿더미로 허물어졌다. 왕좌의 방에는 거친 숨소리만 들렸다.
+
+[39] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 끝났습니다. 수장님, 이제 말씀해 주십시오. 현자님과는 어떤 사이였습니까.
+
+[40] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 내 목숨을 구해 준 사람이었다. 그 이상은 묻지 마라.
+
+[41] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: 그 얘기는 나중에 하죠. <span class="character-balrog">발로그</span>, 남은 <span class="emphasis">영혼석</span>을 전부 찾아서 부수세요. <span class="character-gorehoof">고어후프</span>는 성문을 지켜 주세요.
+
+[42] 화자 타입: PLAYER
+    화자: 발로그
+    화자 표시 HTML: <span class="character-balrog">발로그</span>
+    대사: 명령 확인. 바로 움직이겠다.
+
+[43] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 나한테 맡겨라! 개미 한 마리 못 들어오게 하지!
+
+[44] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘드리치
+    대사: <span class="character-slither">슬리더</span>는 <span class="character-eldritch">엘드리치</span>를 죽이지 않았다. <span class="character-malice">말리스</span>가 그의 단검을 훔쳤다. <span class="character-balrog">발로그</span>는 그 단검이 달린 트랩을 서재에 설치했다. 하지만 트랩을 작동시킨 것은 <span class="character-eldritch">엘드리치</span> 자신이었다. 그 사실은 <span class="character-malice">말리스</span>와 <span class="character-balrog">발로그</span>조차 몰랐다.
+
+[45] 화자 타입: DIRECTIVE
+    담당 플레이어: 고어후프
+    대사: 공식적인 수장은 여전히 <span class="character-skullcrusher">스컬크러셔</span>였다. 하지만 그날부터 <span class="character-bastards">바스타즈</span>는 <span class="character-malice">말리스</span>의 말에 먼저 움직였다. <span class="character-balrog">발로그</span>는 그녀의 곁을 지키는 그림자가 되었다.
 
 
 <!-- ============================================ -->
@@ -1750,172 +1761,213 @@ EndingID : 9c367959-a6f6-49bd-aac2-d0b5649fa7d9
 대본
 
 [1] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 모든 증거는 거구의 수인 <span class="character-gorehoof">고어후프</span>가 이성을 잃고 <span class="character-eldritch">엘드리치</span>를 살해했음을 가리키고 있었다.
+    담당 플레이어: 말리스
+    대사: 모든 증거가 선봉장 <span class="character-gorehoof">고어후프</span>를 가리키고 있었다. 그는 왕좌의 방 한가운데에 서 있었다.
 
 [2] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 식당에 남은 뼈의 이빨 자국, 당신 것이더군요. 이성을 잃으면 무슨 짓을 할지 예측할 수 없는 사람입니다.
-
-[3] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 협박까지 당하고 있었다지. 죽일 이유는 충분하다.
+    대사: 네가 발골용 칼을 들고 나가는 것을 요리사가 봤다.
+
+[3] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 그래, 들고 나갔다! 그 영감을 죽일 생각이었다! 하지만 서재에 닿기도 전에 돌아왔어!
 
 [4] 화자 타입: PLAYER
     화자: 슬리더
     화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: 칼도 있었고, 동기도 있었다. 더 볼 것도 없군.
+    대사: 죽이러 갔다가 그냥 돌아왔다고? 그 말을 믿으라는 건가.
 
 [5] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 명예를 지킨다더니, 결국 짐승처럼 굴었나.
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 배가 고파서… 도저히 참을 수가 없었다. 식당으로 돌아가서 먹었다. 그게 전부다!
 
 [6] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 정황은 다 갖춰졌네요.
+    대사: 사람을 죽이러 가다가 배가 고파서 돌아왔다고요? 변명치고는 너무하네요.
 
 [7] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 무기고에서 우리 병사의 갑옷이 나왔다. 거기 난 이빨 자국도 네 것이더군. <span class="character-eldritch">엘드리치</span>가 그 일을 알고 있었던 거냐.
+
+[8] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: 칼을 들고 나선 건 인정한다. 하지만 그 방에 닿기도 전에 발길을 돌렸어! 나는 손끝 하나 대지 않았다!
+    대사: 그 일은 변명하지 않겠다. 하지만 영감은 내가 죽이지 않았다!
 
-[8] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: 아무도 그 말을 믿어주지 않았다. 처형이 결정되었다.
-
-[9] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: <span class="character-balrog">발로그</span>가 공중에서 짓눌러 움직임을 묶었다. <span class="character-elantra">엘란트라</span>의 장창이 무릎 뒤를 쳐 무너뜨렸다. <span class="character-slither">슬리더</span>의 단검이 힘줄을 끊었다.
+[9] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: <span class="character-gorehoof">고어후프</span>는 제 목숨을 구해 준 사람입니다. 정말 이렇게 해야만 합니까.
 
 [10] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 지금이에요.
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 은혜는 은혜고, 죄는 죄다. 처형한다.
 
 [11] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: <span class="character-skullcrusher">스컬크러셔</span>의 대검이 마무리를 지었다.
+    담당 플레이어: 엘란트라
+    대사: <span class="character-gorehoof">고어후프</span>가 도끼를 움켜쥐었다. 하지만 앞에 선 동료들의 얼굴을 둘러보고는 도끼를 바닥에 내려놓았다.
 
 [12] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: ...전하지 못한 게, 딱 하나 있었는데.
+    대사: 내 손으로 동료를 해치는 건 그때 한 번으로 충분하다. 어서 끝내라.
 
 [13] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: <span class="character-gorehoof">고어후프</span>가 무너졌다. 품속에서 붉은 목걸이 하나가 굴러떨어졌다. <span class="character-malice">말리스</span>는 그것을 잠시 내려다보았을 뿐, 이내 시선을 돌렸다.
+    담당 플레이어: 발로그
+    대사: <span class="character-elantra">엘란트라</span>가 고개를 돌렸다. <span class="character-skullcrusher">스컬크러셔</span>의 대검이 <span class="character-gorehoof">고어후프</span>의 가슴을 꿰뚫었다.
 
 [14] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 더 볼 것도 없다는 말, 동의합니다.
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: <span class="character-malice">말리스</span>… 부족장님이 그러셨다… 소중한 사람이 생기거든… 꼭…
 
-[15] 화자 타입: PLAYER
-    화자: 발로그
-    화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: ...예상한 결과다.
+[15] 화자 타입: DIRECTIVE
+    담당 플레이어: 슬리더
+    대사: <span class="character-gorehoof">고어후프</span>는 말을 맺지 못하고 쓰러졌다.
 
 [16] 화자 타입: PLAYER
-    화자: 슬리더
-    화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...조용하다.
-
-[17] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...명예는, 끝내 지키지 못했군.
-
-[18] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 치정 문제였을지도 모르겠네요.
+    대사: 소중한 사람이요? 그 얘기를 왜 저한테…
+
+[17] 화자 타입: PLAYER
+    화자: 슬리더
+    화자 표시 HTML: <span class="character-slither">슬리더</span>
+    대사: 정말 몰라서 묻는 건가.
+
+[18] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: <span class="character-gorehoof">고어후프</span>는 끝까지 저항하지 않았습니다. 우리가 잘못 판단한 건지도 모릅니다.
 
 [19] 화자 타입: DIRECTIVE
     담당 플레이어: 고어후프
-    대사: 잠깐의 시간이 흘렀다.
+    대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-gorehoof">고어후프</span>의 시신으로 스며들었다.
 
 [20] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 어두운 기운이 <span class="character-gorehoof">고어후프</span>의 시신으로 스며들었다.
+    담당 플레이어: 스컬크러셔
+    대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 뒤틀린 육신이 일어섰다. 그 모습은 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>였다.
 
 [21] 화자 타입: PLAYER
     화자: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: 이 압도적인 완력이라니. <span class="character-gorehoof">고어후프</span>, 네 광기가 나를 파괴의 화신으로 완성시켰다.
+    대사: 힘이 끓어넘치는구나. 이런 몸을 충견으로만 부렸다면 아까울 뻔했군.
 
-[22] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 시신을 매개로 마신 <span class="mystery">다크 시리어스</span>가 일어섰다. 하지만 새 육신에 완전히 적응하지 못한 틈이 있었다.
-
-[23] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 아직 힘을 다루지 못해요! 돌진만 흘려내면 관절이 드러나요!
-
-[24] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: <span class="character-elantra">엘란트라</span>의 방패가 돌진의 궤도를 틀었다. 마신은 그대로 벽에 처박혔다.
-
-[25] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 돌진, 흘려냈습니다!
-
-[26] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: 비틀거리는 다리를 <span class="character-slither">슬리더</span>의 단검이 끊었다.
-
-[27] 화자 타입: PLAYER
-    화자: 슬리더
-    화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: 관절은... 내가 끊는다.
-
-[28] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: 무너진 틈으로 <span class="character-skullcrusher">스컬크러셔</span>의 대검이 가슴팍을 갈랐다.
-
-[29] 화자 타입: PLAYER
+[22] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 이걸로 끝이다!
+    대사: 스승님…? 스승님이 왜 거기서 나오십니까!
+
+[23] 화자 타입: PLAYER
+    화자: 슬리더
+    화자 표시 HTML: <span class="character-slither">슬리더</span>
+    대사: 스승? 영감이 스승이었다는 건가.
+
+[24] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘드리치
+    대사: <span class="character-skullcrusher">스컬크러셔</span>는 대답하지 못했다. 마신이 바닥에 놓인 도끼를 집어 들었다.
+
+[25] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 전원 흩어져라! 정면으로 맞서지 마라!
+
+[26] 화자 타입: DIRECTIVE
+    담당 플레이어: 말리스
+    대사: 마신이 도끼를 휘두르며 달려들었다. <span class="character-elantra">엘란트라</span>가 방패로 도끼를 비껴 냈다. 그녀의 발이 뒤로 주르륵 밀려났다.
+
+[27] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 오래는 못 버팁니다! 서두르십시오!
+
+[28] 화자 타입: DIRECTIVE
+    담당 플레이어: 고어후프
+    대사: <span class="character-slither">슬리더</span>가 등 뒤로 돌아가 다리의 힘줄을 베었다. 그래도 마신은 멈추지 않았다. 마신이 <span class="character-malice">말리스</span>를 향해 도끼를 치켜들었다.
+
+[29] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: <span class="character-gorehoof">고어후프</span>, 안 돼요!
 
 [30] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 마지막으로 <span class="character-balrog">발로그</span>가 위에서 마무리를 지었다.
+    담당 플레이어: 엘란트라
+    대사: 내려오던 도끼가 <span class="character-malice">말리스</span>의 머리 바로 위에서 멈췄다. 도끼를 쥔 손이 떨리고 있었다.
 
 [31] 화자 타입: PLAYER
-    화자: 발로그
-    화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 위에서, 마무리한다.
-
-[32] 화자 타입: PLAYER
     화자: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: 이 압도적인 힘을 쥐고도... 고작 이 정도에게.
+    대사: 이 몸이… 왜 말을 듣지 않는 거냐!
+
+[32] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: 당신이군요, <span class="character-gorehoof">고어후프</span>… 다들 지금이에요! 지금 공격하세요!
 
 [33] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: 포효와 함께 마신의 육신이 잿더미로 허물어졌다.
+    담당 플레이어: 슬리더
+    대사: <span class="character-balrog">발로그</span>가 마신의 가슴에 손을 대고 마력을 터뜨렸다. 마신이 도끼를 떨어뜨렸다.
 
-[34] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: 거친 숨을 몰아쉬는 생존자들 사이로 정적이 감돌았다.
+[34] 화자 타입: PLAYER
+    화자: 발로그
+    화자 표시 HTML: <span class="character-balrog">발로그</span>
+    대사: 나와 10년을 함께 싸운 녀석이다. 그 몸에서 나가라.
 
-[35] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 아무도 몰랐다. <span class="character-gorehoof">고어후프</span>가 죽는 순간까지 결백했다는 것을. 승리를 만끽하는 <span class="character-malice">말리스</span>와 <span class="character-balrog">발로그</span>조차 몰랐다. 그들이 놓은 덫을 발동시켜 스스로 죽음을 완성한 것은 <span class="character-eldritch">엘드리치</span> 자신이었다는 사실을.
+[35] 화자 타입: PLAYER
+    화자: 슬리더
+    화자 표시 HTML: <span class="character-slither">슬리더</span>
+    대사: 죽어서도 고집을 부리는군. 무식한 녀석.
 
 [36] 화자 타입: DIRECTIVE
     담당 플레이어: 발로그
-    대사: 공식적인 수장은 여전히 <span class="character-skullcrusher">스컬크러셔</span>였다. 하지만 마신과의 사투 내내 명령을 내린 것은 <span class="character-malice">말리스</span>였고, 살아남은 이들은 이미 그녀의 목소리를 따르는 데 익숙해져 있었다.
+    대사: <span class="character-skullcrusher">스컬크러셔</span>의 대검이 마신의 가슴을 갈랐다.
 
-[37] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: 굳이 선언할 필요도 없이, 실권은 자연스럽게 그녀에게로 넘어갔다. <span class="character-balrog">발로그</span>는 그녀의 곁을 지키는 그림자가 되었다. 수평적이던 <span class="character-bastards">바스타즈</span>는 겉모습은 그대로인 채, 안으로는 그녀를 정점으로 한 수직의 질서로 재편되었다.
+[37] 화자 타입: PLAYER
+    화자: 엘드리치
+    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
+    대사: 짐승 한 마리의 마음 때문에… 내가 지다니…
+
+[38] 화자 타입: DIRECTIVE
+    담당 플레이어: 스컬크러셔
+    대사: 마신의 몸이 잿더미로 허물어졌다. 그 자리에는 <span class="character-gorehoof">고어후프</span>의 도끼만 놓여 있었다.
+
+[39] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 저는 저 사람 덕분에 두 번이나 살았습니다. 그런데 우리는 그를 믿어 주지 않았군요.
+
+[40] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 도끼를 왕좌 옆에 세워 둬라. <span class="character-gorehoof">고어후프</span>는 마지막까지 우리의 선봉장이었다.
+
+[41] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘드리치
+    대사: <span class="character-malice">말리스</span>는 한참 동안 도끼를 바라보았다. 이윽고 그녀가 고개를 들었다.
+
+[42] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: 아직 끝난 게 아니에요. <span class="character-balrog">발로그</span>, 남은 <span class="emphasis">영혼석</span>을 전부 찾아서 부수세요. <span class="character-slither">슬리더</span>는 성 안에 수상한 자가 없는지 살펴 주세요.
+
+[43] 화자 타입: PLAYER
+    화자: 발로그
+    화자 표시 HTML: <span class="character-balrog">발로그</span>
+    대사: 명령 확인. 바로 움직이겠다.
+
+[44] 화자 타입: DIRECTIVE
+    담당 플레이어: 말리스
+    대사: <span class="character-gorehoof">고어후프</span>는 <span class="character-eldritch">엘드리치</span>를 죽이지 않았다. 트랩을 놓은 사람은 <span class="character-malice">말리스</span>와 <span class="character-balrog">발로그</span>였다. 하지만 그것을 작동시킨 것은 <span class="character-eldritch">엘드리치</span> 자신이었다. 그 사실은 <span class="character-malice">말리스</span>와 <span class="character-balrog">발로그</span>조차 몰랐다.
+
+[45] 화자 타입: DIRECTIVE
+    담당 플레이어: 고어후프
+    대사: 공식적인 수장은 여전히 <span class="character-skullcrusher">스컬크러셔</span>였다. 하지만 그날부터 <span class="character-bastards">바스타즈</span>는 <span class="character-malice">말리스</span>의 말에 먼저 움직였다. <span class="character-balrog">발로그</span>는 그녀의 곁을 지키는 그림자가 되었다.
 
 
 <!-- ============================================ -->
@@ -1939,180 +1991,208 @@ EndingID : d30fdce6-1a40-43a7-a009-67b0a44d476e
 대본
 
 [1] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 마족 <span class="character-balrog">발로그</span>가 계약주인 <span class="character-eldritch">엘드리치</span>를 살해한 범인으로 지목되었다.
+    담당 플레이어: 말리스
+    대사: 모두의 눈이 특공대장 <span class="character-balrog">발로그</span>를 향해 있었다. 그의 앞에는 검은 가루가 묻은 단검이 놓여 있었다.
 
 [2] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 사역마의 제약이 깨졌다는 건, 처음부터 그 계약 자체가 허술했다는 뜻일 것입니다.
-
-[3] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 마족을 동료로 들인 게 내 실수였군. 그 날개, 여기서 꺾겠다.
-
-[4] 화자 타입: PLAYER
-    화자: 고어후프
-    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: <span class="character-eldritch">엘드리치</span>한테 그렇게 굽신거리더니, 결국 이런 식으로 은혜를 갚나!
-
-[5] 화자 타입: PLAYER
     화자: 슬리더
     화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: 유황 냄새가 짙군. 그 날개, 다시는 못 펴게 해주지.
+    대사: 문서고에 돌아온 내 단검이다. 자루에 묻은 가루, 네가 늘 씹던 흑요석이더군.
 
-[6] 화자 타입: PLAYER
+[3] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 서재 샹들리에에는 무언가를 매단 흔적이 있었습니다. 3미터 높이지만 당신이라면 날아서 닿을 수 있지요.
+
+[4] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 내 의지가 아니었다. 서재에 함정을 깔라고 한 건 <span class="character-malice">말리스</span>, 당신이었잖나.
+    대사: 서재에 트랩을 설치한 것은 인정한다. 하지만 시킨 사람은 <span class="character-malice">말리스</span>다.
 
-[7] 화자 타입: PLAYER
+[5] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 저는 조언만 했을 뿐이에요. 그걸 살인 트랩으로 만든 건 당신의 선택이었죠.
+    대사: 저는 잔당을 막을 방법을 알려 드렸을 뿐이에요. 거기에 단검을 매단 건 당신이잖아요.
 
-[8] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: 아무도 그의 항변을 믿지 않았다. 처형이 결정되었다.
+[6] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 둘이 연구실에 같이 들어가는 건 나도 봤다. 하지만 <span class="character-malice">말리스</span>가 그런 짓을 시킬 리 없어!
+
+[7] 화자 타입: PLAYER
+    화자: 발로그
+    화자 표시 HTML: <span class="character-balrog">발로그</span>
+    대사: 그 트랩은 마력이 닿아야 작동한다. 나는 마력을 쓴 적이 없다.
+
+[8] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 우리 중에 마력을 쓸 수 있는 자는 너 하나다. 너를 믿었다, <span class="character-balrog">발로그</span>. 그래서 더 용서할 수 없다.
 
 [9] 화자 타입: DIRECTIVE
     담당 플레이어: 고어후프
-    대사: <span class="character-elantra">엘란트라</span>의 방패와 투창이 비행 궤적을 묶었다. <span class="character-balrog">발로그</span>가 반격하려 하자, <span class="character-gorehoof">고어후프</span>가 그 궤도를 막아서며 <span class="character-malice">말리스</span>에게서 떨어뜨렸다.
+    대사: 처형이 결정되었다. <span class="character-balrog">발로그</span>가 날개를 펼치고 솟구쳤다. 높은 창문 너머로 밤하늘이 보였다.
 
 [10] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 끌어내려라!
-
-[11] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: <span class="character-skullcrusher">스컬크러셔</span>와 <span class="character-gorehoof">고어후프</span>가 그를 바닥으로 끌어내렸고, <span class="character-slither">슬리더</span>의 단검이 심장을 꿰뚫었다.
-
-[12] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: ...결국, 죽음만이 이 계약을 끊는 길이었군.
+    대사: 계약은 끝났다. 이제 나는… 어디로든 갈 수 있다.
 
-[13] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: <span class="character-balrog">발로그</span>가 무너졌다.
+[11] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘란트라
+    대사: <span class="character-elantra">엘란트라</span>의 투창이 그의 한쪽 날개를 찢었다. <span class="character-balrog">발로그</span>가 바닥으로 떨어졌다. <span class="character-gorehoof">고어후프</span>가 달려들어 그를 짓눌렀다.
 
-[14] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 이걸로 마무리하겠습니다.
-
-[15] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 결국, 스스로 끊어낸 셈이군.
-
-[16] 화자 타입: PLAYER
+[12] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: 그래도, 이제는 자유롭겠지.
+    대사: 가만히 있어라! 나도 이러고 싶지 않다!
+
+[13] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: <span class="character-slither">슬리더</span>, 끝내라.
+
+[14] 화자 타입: DIRECTIVE
+    담당 플레이어: 슬리더
+    대사: <span class="character-slither">슬리더</span>의 단검이 <span class="character-balrog">발로그</span>의 심장을 꿰뚫었다.
+
+[15] 화자 타입: PLAYER
+    화자: 발로그
+    화자 표시 HTML: <span class="character-balrog">발로그</span>
+    대사: 겨우 풀려났는데… 하루도… 자유롭게 살지 못했군.
+
+[16] 화자 타입: DIRECTIVE
+    담당 플레이어: 스컬크러셔
+    대사: <span class="character-balrog">발로그</span>는 창밖의 밤하늘을 바라보다가 숨을 거두었다.
 
 [17] 화자 타입: PLAYER
     화자: 슬리더
     화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...마족 냄새도, 이제 안 나는군.
+    대사: 풀려났다니. 대체 무엇에 묶여 있었던 거지.
 
 [18] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: <span class="character-eldritch">엘드리치</span>와 맺은 계약일 겁니다. 계약주가 죽어야 풀린다고 하더군요.
+
+[19] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 계약이 끊어졌으니, 이제 편히 쉬겠네요.
-
-[19] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 잠깐의 시간이 흘렀다.
+    대사: 그럼 죽일 이유도 충분했네요. 더 따질 것도 없어요.
 
 [20] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 어두운 기운이 <span class="character-balrog">발로그</span>의 시신으로 스며들었다.
+    담당 플레이어: 발로그
+    대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-balrog">발로그</span>의 시신으로 스며들었다.
 
 [21] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 찢겨진 날개가 다시 펼쳐졌다. 본모습, 마신 <span class="mystery">다크 시리어스</span>였다.
+    담당 플레이어: 말리스
+    대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 찢어진 날개가 다시 펼쳐졌다. 그 모습은 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>였다.
 
 [22] 화자 타입: PLAYER
     화자: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: 마족의 피인가! <span class="character-balrog">발로그</span>, 네 본성이 이 몸을 완성했다.
+    대사: 풀려났다고? 착각하지 마라, <span class="character-balrog">발로그</span>. 네 몸은 영원히 내 것이다.
 
-[23] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: 하지만 날개에 아직 익숙하지 못한 마신의 비행은 기괴하게 흔들렸다. <span class="character-malice">말리스</span>의 목소리가 왕좌의 방을 갈랐다.
+[23] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 스승님…? 정말 스승님이십니까?
 
 [24] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 궤적이 흔들려요! 지금이 기회예요!
-
-[25] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: <span class="character-elantra">엘란트라</span>의 투창이 날개를 꿰뚫었다.
-
-[26] 화자 타입: PLAYER
     화자: 엘란트라
     화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 궤적, 읽었습니다.
+    대사: 현자님이 수장님의 스승이었다는 말입니까?
+
+[25] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘드리치
+    대사: <span class="character-skullcrusher">스컬크러셔</span>가 대답하기도 전에 마신이 날아올랐다. 그런데 찢어졌던 날개가 제대로 움직이지 않았다. 마신의 몸이 한쪽으로 기울었다.
+
+[26] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: 날개가 아직 다 낫지 않았어요! 지금이면 떨어뜨릴 수 있어요!
 
 [27] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: 추락하는 순간 <span class="character-gorehoof">고어후프</span>의 도끼가 다리를 후려쳤다. 그는 여전히 <span class="character-malice">말리스</span>의 곁에서 물러나지 않은 채였다.
+    담당 플레이어: 고어후프
+    대사: <span class="character-elantra">엘란트라</span>의 투창이 반대쪽 날개를 꿰뚫었다.
 
 [28] 화자 타입: PLAYER
-    화자: 고어후프
-    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: 떨어져라!
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 반대쪽도 맞혔습니다! 곧 떨어집니다!
 
 [29] 화자 타입: DIRECTIVE
     담당 플레이어: 발로그
-    대사: 벽을 타고 접근한 <span class="character-slither">슬리더</span>가 덮쳐 날개 관절을 끊었다.
+    대사: 마신이 바닥에 떨어졌다. <span class="character-gorehoof">고어후프</span>가 도끼로 마신의 다리를 내리찍었다.
 
 [30] 화자 타입: PLAYER
-    화자: 슬리더
-    화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...땅으로.
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 이제 아무 데도 못 간다! <span class="character-balrog">발로그</span>의 몸을 내놔라!
 
-[31] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 마지막으로 <span class="character-skullcrusher">스컬크러셔</span>의 대검이 가슴 한복판을 꿰뚫었다.
-
-[32] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 이걸로 끝이다!
-
-[33] 화자 타입: PLAYER
+[31] 화자 타입: PLAYER
     화자: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: 이만한 기동성을 갖고도... 고작 이 정도인가.
+    대사: 이놈은 내 종이다! 죽어서도 내 종이란 말이다!
+
+[32] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘란트라
+    대사: <span class="character-slither">슬리더</span>가 마신의 등에 올라타 단검을 꽂았다. 마신이 비명을 질렀다.
+
+[33] 화자 타입: PLAYER
+    화자: 슬리더
+    화자 표시 HTML: <span class="character-slither">슬리더</span>
+    대사: 그 계약은 끝났다. 네가 죽었을 때.
 
 [34] 화자 타입: DIRECTIVE
     담당 플레이어: 엘드리치
-    대사: 단말마와 함께 마신의 육신이 잿더미로 허물어졌다.
+    대사: <span class="character-skullcrusher">스컬크러셔</span>가 대검을 들고 마신 앞에 섰다.
 
-[35] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 거친 숨을 몰아쉬는 생존자들 사이로 정적이 감돌았다.
+[35] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 스승님, <span class="character-balrog">발로그</span>는 제 전우였습니다. 이제 그만 놓아주십시오.
 
 [36] 화자 타입: DIRECTIVE
+    담당 플레이어: 슬리더
+    대사: 대검이 마신의 가슴을 꿰뚫었다. 마신의 몸이 잿더미로 허물어졌다. 깨진 창문으로 바람이 불어왔다. 재가 밤하늘로 날아올랐다.
+
+[37] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 저 녀석, 이제야 날아가는군.
+
+[38] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: <span class="character-malice">말리스</span>, 하나만 묻겠습니다. 트랩을 알려 준 것이 정말 잔당 때문이었습니까.
+
+[39] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: 물론이에요. 저도 이렇게 될 줄은 몰랐어요.
+
+[40] 화자 타입: DIRECTIVE
     담당 플레이어: 스컬크러셔
-    대사: <span class="character-balrog">발로그</span>는 죄가 없지 않았다. 살인 트랩인 걸 알면서도 기꺼이 손을 보탰으니까. 하지만 모든 걸 꾸민 이는 따로 있었다. <span class="character-eldritch">엘드리치</span>를 죽이려는 계획을 짠 것은 처음부터 <span class="character-malice">말리스</span>였다.
+    대사: <span class="character-gorehoof">고어후프</span>는 무언가 말하려다가 그만두었다. <span class="character-malice">말리스</span>는 곧바로 말을 돌렸다.
 
-[37] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: 다만 정작 그를 죽음으로 몰아넣은 건 그녀도, <span class="character-balrog">발로그</span>도 아니었다. 그녀는 그 사실조차 모른 채, 끝내 아무에게도 의심받지 않았다.
+[41] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: 다들 지쳤겠지만 조금만 더 힘을 내 주세요. <span class="character-slither">슬리더</span>는 남은 <span class="emphasis">영혼석</span>을 부숴 주세요. <span class="character-gorehoof">고어후프</span>는 성문을 부탁해요.
 
-[38] 화자 타입: DIRECTIVE
+[42] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 그래… 알겠다.
+
+[43] 화자 타입: DIRECTIVE
+    담당 플레이어: 말리스
+    대사: <span class="character-balrog">발로그</span>에게도 죄는 있었다. 그는 살인 트랩인 줄 알면서도 그것을 서재에 설치했다. 하지만 계획을 세운 사람은 <span class="character-malice">말리스</span>였다. 그리고 트랩을 작동시킨 것은 <span class="character-eldritch">엘드리치</span> 자신이었다. <span class="character-malice">말리스</span>는 그 사실조차 모른 채 아무 추궁도 받지 않았다.
+
+[44] 화자 타입: DIRECTIVE
     담당 플레이어: 고어후프
-    대사: 공식적인 수장은 여전히 <span class="character-skullcrusher">스컬크러셔</span>였다. 하지만 마신과의 사투 내내 명령을 내린 것은 <span class="character-malice">말리스</span>였고, 살아남은 이들은 이미 그녀의 목소리를 따르는 데 익숙해져 있었다.
-
-[39] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: 굳이 선언할 필요도 없이, 실권은 자연스럽게 그녀에게로 넘어갔다. 수평적이던 <span class="character-bastards">바스타즈</span>는 겉모습은 그대로인 채, 안으로는 그녀 한 사람을 정점으로 한 수직의 질서로 재편되었다.
+    대사: 공식적인 수장은 여전히 <span class="character-skullcrusher">스컬크러셔</span>였다. 하지만 그날부터 <span class="character-bastards">바스타즈</span>는 <span class="character-malice">말리스</span>의 말에 먼저 움직였다.
 
 
 <!-- ============================================ -->
@@ -2136,176 +2216,213 @@ EndingID : e5b25c5e-c3e5-4f80-932f-2182f91f32cf
 대본
 
 [1] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 대장군 <span class="character-elantra">엘란트라</span>가 <span class="character-eldritch">엘드리치</span>를 살해한 범인으로 지목되었다.
+    담당 플레이어: 고어후프
+    대사: 왕좌의 방 바닥에 낡은 보고서 한 장이 펼쳐져 있었다. 모두가 대장군 <span class="character-elantra">엘란트라</span>를 바라보았다.
 
 [2] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: <span class="character-solite">솔라이트</span>의 요원 26호. 왕좌의 방에서 나온 보고서, 당신 필체더군요.
+    대사: <span class="character-solite">솔라이트</span> 요원 26호가 쓴 보고서예요. 문서고 기록에는 한 수인종이 26호를 구해 줬다고 나와요. <span class="character-elantra">엘란트라</span>, 당신 얘기잖아요.
 
 [3] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 협박을 당하고 있었다지. 입을 막을 이유는 충분했다.
+    대사: <span class="character-eldritch">엘드리치</span>에게 협박도 받고 있었다. 입을 막을 이유는 충분하다.
 
 [4] 화자 타입: PLAYER
     화자: 슬리더
     화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: 지휘관치고, 알리바이가 허술하군.
+    대사: 지하창고 앞에서 30분 넘게 사라졌다더군. 어디에 있었지?
 
 [5] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 대장군으로 세운 게 나였다. 처음부터 스파이였다니.
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 창고 문을 열 방법을 여쭈려고 서재에 갔습니다. 현자님은 자리에 안 계셨습니다. 저는 그분을 죽이지 않았습니다.
 
 [6] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: ...몇 번이나 내 등을 맡겼던 사람이다. 이게 정말 사실인가.
+    대사: 그런 건 됐다! 5년 전 그 함정, 그것도 네가 판 거냐?
 
 [7] 화자 타입: PLAYER
     화자: 엘란트라
     화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 과거는 부인하지 않겠습니다. 하지만 현자님을 죽인 건 제가 아닙니다.
+    대사: 예. 제가 부대를 그곳으로 이끌었습니다. 그날 <span class="character-solite">솔라이트</span>는 저까지 죽이려 했습니다. 당신이 구해 준 뒤로는 한 번도 <span class="character-bastards">바스타즈</span>를 배신하지 않았습니다.
 
-[8] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: 증거가 그녀를 가리켰다. 처형이 결정되었다.
+[8] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 내 부하들은 거기서 다 죽었다! 전부 다!
 
-[9] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: <span class="character-elantra">엘란트라</span>가 창을 들어 세 번의 공격을 막아냈다. 하지만 다섯을 상대로는 오래가지 못했다.
+[9] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 처음부터 사실대로 말했다면 달랐을 거다. 이제 네 말은 하나도 믿을 수 없다.
 
-[10] 화자 타입: PLAYER
-    화자: 발로그
-    화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 위쪽을 맡지.
+[10] 화자 타입: DIRECTIVE
+    담당 플레이어: 말리스
+    대사: 처형이 결정되자 <span class="character-elantra">엘란트라</span>가 창을 들었다. 그녀는 <span class="character-balrog">발로그</span>의 공격을 막아 내고 <span class="character-slither">슬리더</span>의 단검을 쳐 냈다. 그때 <span class="character-gorehoof">고어후프</span>가 도끼를 들고 달려들었다.
 
 [11] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: <span class="character-balrog">발로그</span>가 퇴로를 끊고, <span class="character-slither">슬리더</span>의 단검이 창을 쥔 손목을 그었다. <span class="character-malice">말리스</span>가 사각의 빈틈을 알려주자, <span class="character-gorehoof">고어후프</span>는 도끼를 들고 다가섰다.
+    담당 플레이어: 엘란트라
+    대사: <span class="character-elantra">엘란트라</span>의 창끝이 <span class="character-gorehoof">고어후프</span>의 목 바로 앞에서 멈췄다. 그녀는 천천히 창을 내렸다.
 
 [12] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 지금이에요!
+    대사: 지금이에요! 멈췄어요!
 
 [13] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: <span class="character-skullcrusher">스컬크러셔</span>의 대검이 결국 그녀를 무너뜨렸다.
+    담당 플레이어: 발로그
+    대사: <span class="character-skullcrusher">스컬크러셔</span>의 대검이 <span class="character-elantra">엘란트라</span>의 가슴을 꿰뚫었다.
 
 [14] 화자 타입: PLAYER
     화자: 엘란트라
     화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: ...전술적 오판이었습니까. 어디서부터 틀어진 것인지...
+    대사: <span class="character-gorehoof">고어후프</span>… 그날 빚을… 이렇게라도 갚게 되는군요…
 
 [15] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: <span class="character-elantra">엘란트라</span>가 무너졌다.
+    담당 플레이어: 슬리더
+    대사: <span class="character-elantra">엘란트라</span>가 창을 놓치고 쓰러졌다.
 
 [16] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 결론은 이미 나왔죠.
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 왜 멈춘 거냐. 나를 찌를 수 있었잖아!
 
 [17] 화자 타입: PLAYER
     화자: 슬리더
     화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...대장군답게, 끝까지 침착했군.
+    대사: 대장군이 그런 틈을 놓칠 리 없다. 일부러 멈춘 거다.
 
 [18] 화자 타입: PLAYER
-    화자: 발로그
-    화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: ...예상 밖이었다.
-
-[19] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: ...내가 살려낸 목숨인데, 이렇게 되는군.
+    대사: 나도 너한테 숨긴 게 있었다… 이제 말할 수도 없게 됐군.
 
-[20] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...방벽이, 무너졌군.
+[19] 화자 타입: DIRECTIVE
+    담당 플레이어: 스컬크러셔
+    대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-elantra">엘란트라</span>의 시신으로 스며들었다.
 
-[21] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: 잠깐의 시간이 흘렀다.
-
-[22] 화자 타입: DIRECTIVE
+[20] 화자 타입: DIRECTIVE
     담당 플레이어: 말리스
-    대사: 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 어두운 기운이 <span class="character-elantra">엘란트라</span>의 시신으로 스며들었다.
+    대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 뒤틀린 육신이 일어나 창을 집어 들었다. 그 모습은 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>였다.
 
-[23] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 강철 같던 육신이 다시 일어섰다. 본모습, 마신 <span class="mystery">다크 시리어스</span>였다.
-
-[24] 화자 타입: PLAYER
+[21] 화자 타입: PLAYER
     화자: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: <span class="character-elantra">엘란트라</span>, 네 통찰력이 이 몸을 흠 없이 빚어냈다.
+    대사: <span class="character-elantra">엘란트라</span>가 아는 것이 전부 보이는구나. 너희가 어떻게 싸우는지도 훤히 알겠다.
 
-[25] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: 마신은 <span class="character-gorehoof">고어후프</span>의 도끼를 칼날 측면으로 흘려보내고, <span class="character-balrog">발로그</span>의 강습을 대방패로 걷어냈다. 그러나 무기를 대검에서 창으로, 방패로 바꾸는 그 찰나마다 미세한 틈이 있었다.
+[22] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 스승님…? 돌아가신 게 아니었습니까!
+
+[23] 화자 타입: PLAYER
+    화자: 발로그
+    화자 표시 HTML: <span class="character-balrog">발로그</span>
+    대사: 스승이라고? 저것은 마신이다. 물러서라.
+
+[24] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘드리치
+    대사: <span class="character-gorehoof">고어후프</span>가 정면으로 달려들었다. 마신은 가볍게 피하고 창대로 그를 밀쳐 냈다. <span class="character-balrog">발로그</span>의 공격도 빗나갔다.
+
+[25] 화자 타입: PLAYER
+    화자: 발로그
+    화자 표시 HTML: <span class="character-balrog">발로그</span>
+    대사: 전부 읽히고 있다. 이대로는 못 이긴다.
 
 [26] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 무기가 바뀌는 찰나가 있어요! 그 틈을 노리세요!
+    대사: <span class="character-elantra">엘란트라</span>가 짠 작전은 다 잊으세요! 평소와 반대로 움직이는 거예요!
 
-[27] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: <span class="character-balrog">발로그</span>의 마력이 그 순간 시야를 가렸다.
-
-[28] 화자 타입: PLAYER
-    화자: 발로그
-    화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 시야를 가린다.
-
-[29] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: <span class="character-skullcrusher">스컬크러셔</span>와 <span class="character-gorehoof">고어후프</span>가 동시에 정면 외피를 부쉈다.
-
-[30] 화자 타입: PLAYER
+[27] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: 이번엔, 놓치지 않는다.
+    대사: 반대로? 그럼 내가 뒤에서 치라는 거냐? 으하하! 좋다!
 
-[31] 화자 타입: DIRECTIVE
+[28] 화자 타입: DIRECTIVE
     담당 플레이어: 엘란트라
-    대사: 벌어진 틈으로 <span class="character-slither">슬리더</span>의 단검이 깊숙이 박혔다.
+    대사: 늘 뒤를 노리던 <span class="character-slither">슬리더</span>가 정면으로 뛰어들었다. 마신의 창이 처음으로 허공을 갈랐다.
 
-[32] 화자 타입: PLAYER
-    화자: 슬리더
-    화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...여기다.
-
-[33] 화자 타입: PLAYER
+[29] 화자 타입: PLAYER
     화자: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: 모든 변수를 통제했는데... 이 틈 하나에 뚫리다니.
+    대사: <span class="character-slither">슬리더</span>가 정면으로? 이건… <span class="character-elantra">엘란트라</span>도 모르는 일이다!
 
-[34] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: 쇳소리의 단말마와 함께 마신의 육신이 잿더미로 허물어졌다.
+[30] 화자 타입: PLAYER
+    화자: 슬리더
+    화자 표시 HTML: <span class="character-slither">슬리더</span>
+    대사: 나도 처음 해 본다.
+
+[31] 화자 타입: DIRECTIVE
+    담당 플레이어: 발로그
+    대사: 그사이 <span class="character-gorehoof">고어후프</span>가 마신의 등 뒤로 돌아갔다. 그의 도끼가 마신의 창을 두 동강 냈다.
+
+[32] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: <span class="character-elantra">엘란트라</span>의 창이다! 너 같은 놈이 쓸 물건이 아니야!
+
+[33] 화자 타입: DIRECTIVE
+    담당 플레이어: 슬리더
+    대사: <span class="character-balrog">발로그</span>가 마력을 터뜨려 마신을 무릎 꿇렸다. <span class="character-skullcrusher">스컬크러셔</span>가 대검을 들고 다가섰다.
+
+[34] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 스승님은 저희가 싸우는 모습을 10년이나 지켜보셨지요. 이런 모습은 처음이실 겁니다.
 
 [35] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 거친 숨을 몰아쉬는 생존자들 사이로 정적이 감돌았다.
+    담당 플레이어: 고어후프
+    대사: <span class="character-skullcrusher">스컬크러셔</span>의 대검이 마신의 가슴을 갈랐다.
 
-[36] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: 아무도 몰랐다. <span class="character-elantra">엘란트라</span>가 죽는 순간까지 결백했다는 것을. <span class="character-malice">말리스</span>와 <span class="character-balrog">발로그</span>마저 몰랐다. 그들의 손으로 완성하지 못한 계획을, <span class="character-eldritch">엘드리치</span>가 스스로 마무리 지었다는 사실을.
+[36] 화자 타입: PLAYER
+    화자: 엘드리치
+    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
+    대사: 모든 수를… 다 알고 있었는데…
 
 [37] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: 공식적인 수장은 여전히 <span class="character-skullcrusher">스컬크러셔</span>였다. 하지만 마신과의 사투 내내 명령을 내린 것은 <span class="character-malice">말리스</span>였고, 살아남은 이들은 이미 그녀의 목소리를 따르는 데 익숙해져 있었다.
+    담당 플레이어: 스컬크러셔
+    대사: 마신의 몸이 잿더미로 허물어졌다. <span class="character-gorehoof">고어후프</span>가 부러진 창을 주워 들었다.
 
-[38] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: 굳이 선언할 필요도 없이, 실권은 자연스럽게 그녀에게로 넘어갔다. <span class="character-balrog">발로그</span>는 그녀의 곁을 지키는 그림자가 되었다. 수평적이던 <span class="character-bastards">바스타즈</span>는 겉모습은 그대로인 채, 안으로는 그녀를 정점으로 한 수직의 질서로 재편되었다.
+[38] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 이 녀석, 우리를 속이긴 했다. 그래도 그날 뒤로는 정말 우리 편이었던 거야.
+
+[39] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 그 창은 네가 간직해라. 대장군 자리는 당분간 비워 두겠다.
+
+[40] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: 군대를 지휘할 사람은 있어야 해요, 수장님. 제가 맡을게요.
+
+[41] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘드리치
+    대사: <span class="character-skullcrusher">스컬크러셔</span>는 <span class="character-malice">말리스</span>를 한참 바라보다가 고개를 끄덕였다.
+
+[42] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: <span class="character-balrog">발로그</span>, 남은 <span class="emphasis">영혼석</span>을 전부 찾아서 부수세요. <span class="character-slither">슬리더</span>는 병사들을 모아 주세요.
+
+[43] 화자 타입: PLAYER
+    화자: 발로그
+    화자 표시 HTML: <span class="character-balrog">발로그</span>
+    대사: 명령 확인. 바로 움직이겠다.
+
+[44] 화자 타입: DIRECTIVE
+    담당 플레이어: 말리스
+    대사: <span class="character-elantra">엘란트라</span>는 한때 <span class="character-solite">솔라이트</span>의 스파이였다. 하지만 <span class="character-eldritch">엘드리치</span>를 죽이지는 않았다. 트랩을 놓은 사람은 <span class="character-malice">말리스</span>와 <span class="character-balrog">발로그</span>였다. 그것을 작동시킨 것은 <span class="character-eldritch">엘드리치</span> 자신이었다. 그 사실은 <span class="character-malice">말리스</span>와 <span class="character-balrog">발로그</span>조차 몰랐다.
+
+[45] 화자 타입: DIRECTIVE
+    담당 플레이어: 고어후프
+    대사: 공식적인 수장은 여전히 <span class="character-skullcrusher">스컬크러셔</span>였다. 하지만 그날부터 <span class="character-bastards">바스타즈</span>의 군대는 <span class="character-malice">말리스</span>의 명령으로 움직였다. <span class="character-balrog">발로그</span>는 그녀의 곁을 지키는 그림자가 되었다.
 
 
 <!-- ============================================ -->
@@ -2329,184 +2446,228 @@ EndingID : ec68b124-b8b3-4058-b159-134c032d178f
 대본
 
 [1] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 왕좌의 방의 적막 속에서 모든 시선이 참모장 <span class="character-malice">말리스</span>를 향했다. 그녀의 눈동자가 흔들리기 시작했다.
+    담당 플레이어: 말리스
+    대사: 모든 시선이 참모장 <span class="character-malice">말리스</span>를 향했다. <span class="character-elantra">엘란트라</span>가 찢긴 기록지 한 장을 들어 보였다.
 
 [2] 화자 타입: PLAYER
     화자: 엘란트라
     화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: <span class="character-malice">말리스</span>, 샹들리에의 <span class="emphasis">마나플레어 와이어</span>와 <span class="emphasis">몽유석</span>. 그 트랩을 짤 수 있는 사람은 당신뿐입니다.
+    대사: 연구실에서 나온 계산식을 풀어 보았습니다. 단검이 떨어지는 높이와 시간이더군요. 이런 계산을 할 수 있는 사람은 <span class="character-malice">말리스</span>, 당신뿐입니다.
 
 [3] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: <span class="character-eldritch">엘드리치</span>가 그렇게 믿었건만, 그 믿음을 이용해 함정을 파놓았군.
-
-[4] 화자 타입: PLAYER
-    화자: 고어후프
-    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: <span class="character-malice">말리스</span>가 이럴 리 없다! 뭔가 다른 이유가 있을 거다!
-
-[5] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 모함이에요! 저는 마력이 없어요. <span class="character-balrog">발로그</span>, 당신이 투명 망토를 쓰고 직접 설치했잖아요!
-
-[6] 화자 타입: PLAYER
-    화자: 발로그
-    화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 방어 장치라고 해서 도왔을 뿐이다. 그게 살해 트랩인 줄은 몰랐다.
-
-[7] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 연구실에서 나온 계산식, 낙하 각도와 시간까지 적힌 그 필체는 당신 것이더군요.
-
-[8] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: <span class="character-gorehoof">고어후프</span>는 더 이상 아무 말도 하지 못했다.
-
-[9] 화자 타입: PLAYER
     화자: 슬리더
     화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...여기까지다.
+    대사: 내 단검을 훔친 것도 너였군. 나를 범인으로 만들 셈이었나.
 
-[10] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: <span class="character-malice">말리스</span>가 비명을 지를 틈도 없이 네 명이 그녀를 에워쌌다. <span class="character-skullcrusher">스컬크러셔</span>의 대검이 퇴로를 갈랐고, <span class="character-elantra">엘란트라</span>의 투창이 마지막 도주로마저 끊었다.
+[4] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: 저는 마력이 없어요. 그 트랩을 작동시킬 수도 없다고요. 서재에 설치한 사람은 <span class="character-balrog">발로그</span>예요!
+
+[5] 화자 타입: PLAYER
+    화자: 발로그
+    화자 표시 HTML: <span class="character-balrog">발로그</span>
+    대사: 너는 잔당을 막을 장치라고 했다. 살인 트랩인 줄 알았다면 손대지 않았다.
+
+[6] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: <span class="character-malice">말리스</span>가 그런 짓을 할 리 없다! 뭔가 이유가 있을 거다. 그렇지, <span class="character-malice">말리스</span>?
+
+[7] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘란트라
+    대사: <span class="character-malice">말리스</span>는 <span class="character-gorehoof">고어후프</span>를 바라보다가 고개를 떨구었다.
+
+[8] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: …이유는 있어요. <span class="character-eldritch">엘드리치</span>는 제 딸을 인질로 잡고 저를 협박했어요. 그래서 트랩을 만들었어요. 하지만 작동시킨 건 제가 아니에요!
+
+[9] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 딸이 있다는 말은 처음 듣는다. 왜 나에게 말하지 않았나.
+
+[10] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: 말했으면 도와주셨을 건가요?
 
 [11] 화자 타입: DIRECTIVE
     담당 플레이어: 고어후프
-    대사: <span class="character-balrog">발로그</span>가 공중에서 압박하는 가운데, <span class="character-slither">슬리더</span>가 벽을 타고 나타나 단검을 심장에 박아 넣었다. <span class="character-gorehoof">고어후프</span>는 도끼를 늘어뜨린 채 그 자리에서 움직이지 못했다. <span class="character-malice">말리스</span>의 눈에는 배신감을 넘어선 허무함이 서렸다.
+    대사: <span class="character-skullcrusher">스컬크러셔</span>는 잠시 대답하지 못했다. 이윽고 그가 대검을 뽑았다.
 
 [12] 화자 타입: PLAYER
-    화자: 고어후프
-    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: 말리스... 너를 향한 내 마음만큼은 진심이었다.
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 동료를 죽이려고 덫을 놓은 자를 살려 둘 수는 없다. 처형한다.
 
 [13] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 저항할 힘조차 없는 <span class="character-malice">말리스</span>가 바닥에 쓰러진 채, 빛바랜 금색 펜던트를 피 묻은 손으로 움켜쥐고 <span class="character-balrog">발로그</span>를 향해 절규했다.
+    담당 플레이어: 발로그
+    대사: <span class="character-gorehoof">고어후프</span>가 <span class="character-malice">말리스</span>의 앞을 막아섰다. 그의 도끼가 부들부들 떨렸다.
 
 [14] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: <span class="character-balrog">발로그</span>... 모른 척 거들어주기만 해놓고, 이제 와서 나만 사지로 미는 건가요? 안 돼, 아직 내 딸을 찾지 못했어...!
-
-[15] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: <span class="character-skullcrusher">스컬크러셔</span>의 대검이 내리꽂히며, 그녀의 애원은 거기서 끊겼다. <span class="character-balrog">발로그</span>가 급강하하며 그녀를 내리눌렀다. <span class="character-gorehoof">고어후프</span>는 그 광경을 차마 보지 못하고 고개를 돌렸다.
-
-[16] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 안 돼... 내 딸을... <span class="character-eldritch">엘드리치</span>, 당신이 결국...
-
-[17] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: <span class="character-malice">말리스</span>가 무너졌다.
-
-[18] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 이걸로, 진실은 드러났군요.
-
-[19] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...진작 알아챘어야 했다.
-
-[20] 화자 타입: PLAYER
-    화자: 발로그
-    화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: ...이렇게까지, 해야 했나.
-
-[21] 화자 타입: PLAYER
-    화자: 슬리더
-    화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...비명도, 그쳤군.
-
-[22] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: ...결국, 이렇게 되는군.
+    대사: 안 된다! <span class="character-malice">말리스</span>한테 손대지 마라!
 
-[23] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: 잠깐의 시간이 흘렀다.
+[15] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: <span class="character-gorehoof">고어후프</span>, 비키세요. 당신까지 다칠 필요는 없어요.
 
-[24] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 어둠의 기운이 <span class="character-malice">말리스</span>의 육신으로 침투했다.
+[16] 화자 타입: DIRECTIVE
+    담당 플레이어: 슬리더
+    대사: <span class="character-balrog">발로그</span>와 <span class="character-elantra">엘란트라</span>가 <span class="character-gorehoof">고어후프</span>를 붙잡아 끌어냈다. <span class="character-slither">슬리더</span>의 단검이 <span class="character-malice">말리스</span>의 가슴에 박혔다.
 
-[25] 화자 타입: PLAYER
-    화자: 엘드리치
-    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: 이토록 나약한 몸이라니. 싸울 힘 하나 없는 몸뚱이에 갇히다니.
+[17] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: 아가… 미안해. 엄마가… 데리러 가지 못했어…
 
-[26] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...스승님? 어떻게, 그녀의 몸을 빌려서까지...
-
-[27] 화자 타입: DIRECTIVE
+[18] 화자 타입: DIRECTIVE
     담당 플레이어: 스컬크러셔
-    대사: 짧은 정적이 흘렀다. 나머지 넷도 그 말이 무슨 뜻인지 깨닫고는 얼어붙었다.
+    대사: <span class="character-malice">말리스</span>는 허공으로 손을 뻗다가 쓰러졌다.
 
-[28] 화자 타입: PLAYER
+[19] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 딸이 있었구나… 말했으면 이 성을 다 뒤져서라도 찾아 줬을 텐데!
+
+[20] 화자 타입: PLAYER
     화자: 엘란트라
     화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: ...현자님이, 마신이었다는 말입니까?
+    대사: <span class="character-malice">말리스</span>는 끝까지 자기가 작동시키지 않았다고 했습니다. 그 말이 사실이라면 누가 한 겁니까.
+
+[21] 화자 타입: PLAYER
+    화자: 발로그
+    화자 표시 HTML: <span class="character-balrog">발로그</span>
+    대사: 나도 아니다. 나는 마력을 쓴 적이 없다.
+
+[22] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘드리치
+    대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-malice">말리스</span>의 시신으로 스며들었다.
+
+[23] 화자 타입: DIRECTIVE
+    담당 플레이어: 말리스
+    대사: <span class="character-malice">말리스</span>의 몸이 일어섰다. 마신 <span class="mystery">다크 시리어스</span>의 형상이 그 몸을 덮었다. 하지만 형상은 연기처럼 자꾸 흩어졌다.
+
+[24] 화자 타입: PLAYER
+    화자: 엘드리치
+    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
+    대사: 내가 했다. 새 몸이 필요했거든. 그런데 하필 이 몸이라니… 마력이 자꾸 새어 나가는군.
+
+[25] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 스승님…? 스스로 목숨을 끊고 우리를 속이신 겁니까?
+
+[26] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 현자님이 마신이었습니다. <span class="character-malice">말리스</span>의 말은 사실이었고요.
+
+[27] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 네놈 때문에 <span class="character-malice">말리스</span>가 죽었다! 용서 못 한다!
+
+[28] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘란트라
+    대사: <span class="character-gorehoof">고어후프</span>가 도끼를 치켜들고 달려들었다. 하지만 <span class="character-malice">말리스</span>의 얼굴을 보는 순간 손이 멈췄다. 마신의 손끝에서 불길이 뿜어져 나왔다.
 
 [29] 화자 타입: DIRECTIVE
     담당 플레이어: 고어후프
-    대사: 전투 능력이 전무했던 <span class="character-malice">말리스</span>의 육신을 매개로 부활한 탓에, 마신은 형상을 갖추지 못하고 일렁였다. 당황도 잠시, 다섯은 이내 무기를 고쳐 쥐었다.
+    대사: <span class="character-slither">슬리더</span>가 <span class="character-gorehoof">고어후프</span>를 잡아채 바닥으로 굴렀다. <span class="character-elantra">엘란트라</span>가 방패로 불길을 막아섰다.
 
 [30] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 다시는 속아 넘어가지 않는다. 쳐라!
-
-[31] 화자 타입: PLAYER
-    화자: 발로그
-    화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: ...이 몸으로 부활하다니, 상성이 나쁘군.
-
-[32] 화자 타입: PLAYER
-    화자: 고어후프
-    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: 동료를 배신한 대가다. 각오해라!
-
-[33] 화자 타입: PLAYER
     화자: 슬리더
     화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...끝이다.
+    대사: 얼굴에 속지 마라. 저건 <span class="character-malice">말리스</span>가 아니다.
 
-[34] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 방어할 필요도 없는 상대군요. 전원 공격하십시오.
+[31] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 알고 있다… 나도 알고 있어!
 
-[35] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: <span class="character-bastards">바스타즈</span>의 맹공이 쏟아졌다. <span class="character-elantra">엘란트라</span>의 일격이 장벽을 깼고, <span class="character-balrog">발로그</span>의 내리꽂는 일격이 형상을 뭉갰다. <span class="character-skullcrusher">스컬크러셔</span>의 대검이 중심을 갈랐고, <span class="character-gorehoof">고어후프</span>의 도끼와 <span class="character-slither">슬리더</span>의 단검이 마무리를 지었다.
-
-[36] 화자 타입: PLAYER
+[32] 화자 타입: PLAYER
     화자: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: 이럴 수가... 완벽했던 제물조차, 고작 이 정도인가.
+    대사: 너희끼리 감싸 줄 때가 아닐 텐데. <span class="character-balrog">발로그</span>는 살인 트랩인 줄 알고도 그것을 설치했다.
+
+[33] 화자 타입: DIRECTIVE
+    담당 플레이어: 발로그
+    대사: 모두가 <span class="character-balrog">발로그</span>를 돌아보았다. <span class="character-balrog">발로그</span>는 아무 말도 하지 못했다.
+
+[34] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 그 얘기는 네놈을 쓰러뜨린 뒤에 듣겠다. 이제 네 말에 놀아나지 않는다!
+
+[35] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 형상이 흐려지고 있습니다. 다 같이 공격하면 버티지 못할 겁니다!
+
+[36] 화자 타입: PLAYER
+    화자: 발로그
+    화자 표시 HTML: <span class="character-balrog">발로그</span>
+    대사: 내가 묶어 두겠다. 그 틈에 쳐라.
 
 [37] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: 마신의 야욕은 다섯 명의 손에 무너져 흩어졌다.
-
-[38] 화자 타입: DIRECTIVE
     담당 플레이어: 슬리더
-    대사: 안개가 걷히고 달빛이 밀려 들어왔다. <span class="character-malice">말리스</span>와 <span class="character-eldritch">엘드리치</span>의 잿가루를 내려다보며 살아남은 다섯은 서로를 마주 보았다. 왕좌는 비었지만, 이제 서로를 의심할 이유는 남아 있지 않았다.
+    대사: <span class="character-balrog">발로그</span>가 날아올라 마력을 터뜨렸다. 마신의 형상이 크게 흔들렸다. <span class="character-elantra">엘란트라</span>의 창과 <span class="character-slither">슬리더</span>의 단검이 동시에 꽂혔다. <span class="character-gorehoof">고어후프</span>의 도끼가 마신을 무릎 꿇렸다.
+
+[38] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: <span class="character-malice">말리스</span>를 놓아줘라!
 
 [39] 화자 타입: DIRECTIVE
+    담당 플레이어: 스컬크러셔
+    대사: <span class="character-skullcrusher">스컬크러셔</span>의 대검이 마신의 형상을 둘로 갈랐다.
+
+[40] 화자 타입: PLAYER
+    화자: 엘드리치
+    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
+    대사: 서로 죽이려 들던 놈들이… 어째서…
+
+[41] 화자 타입: DIRECTIVE
+    담당 플레이어: 말리스
+    대사: 마신의 형상이 연기처럼 사라졌다. <span class="character-gorehoof">고어후프</span>가 쓰러지는 <span class="character-malice">말리스</span>를 받아 안았다. 창문으로 달빛이 들어왔다.
+
+[42] 화자 타입: PLAYER
+    화자: 발로그
+    화자 표시 HTML: <span class="character-balrog">발로그</span>
+    대사: 마신의 말은 사실이다. 나는 알면서도 설치했다. 처형하겠다면 받아들이겠다.
+
+[43] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: <span class="character-malice">말리스</span>에게는 사정을 끝까지 묻지 않았습니다. 같은 실수를 또 할 수는 없습니다.
+
+[44] 화자 타입: PLAYER
+    화자: 슬리더
+    화자 표시 HTML: <span class="character-slither">슬리더</span>
+    대사: 오늘은 한 명으로 충분하다.
+
+[45] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 처형은 없다. <span class="character-balrog">발로그</span>, 네 사정은 내가 끝까지 듣겠다. <span class="character-eldritch">엘드리치</span>가 내 스승이었다는 이야기도 그때 하겠다.
+
+[46] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: <span class="character-malice">말리스</span>도 이 자리에 같이 있었어야 했는데…
+
+[47] 화자 타입: DIRECTIVE
     담당 플레이어: 엘드리치
-    대사: 살아남은 다섯 <span class="character-bastards">바스타즈</span>는 화이트스컬 성을 발판 삼아, 마침내 우주의 새로운 질서를 함께 세워 나가기 시작했다.
+    대사: 트랩을 만든 사람은 <span class="character-malice">말리스</span>였다. 그것을 서재에 설치한 사람은 <span class="character-balrog">발로그</span>였다. 하지만 트랩을 작동시킨 것은 <span class="character-eldritch">엘드리치</span> 자신이었다. <span class="character-malice">말리스</span>가 마지막까지 했던 말은 사실이었다.
+
+[48] 화자 타입: DIRECTIVE
+    담당 플레이어: 고어후프
+    대사: 살아남은 다섯은 <span class="character-malice">말리스</span>를 달빛이 드는 자리에 눕혀 주었다. 그들은 화이트스컬 성채를 거점으로 삼아 우주의 새 질서를 함께 세워 나갔다. 다시는 서로를 의심하다가 동료를 잃지 않기로 했다.
 
 
 <!-- ============================================ -->
@@ -2530,307 +2691,306 @@ EndingID : 80b95bc2-3e55-463c-af87-354118714861
 대본
 
 [1] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: 왕좌의 방을 지배하던 무거운 적막 속에는 살기 대신 풀리지 않은 의문이 가득했다. 아무도 처형되지 않았다는 안도감 아래, 무언가 놓치고 있다는 불길한 예감이 스멀스멀 피어올랐다.
+    담당 플레이어: 말리스
+    대사: 왕좌의 방에 무거운 침묵이 흘렀다. 아무도 처형되지 않았다. 하지만 <span class="character-eldritch">엘드리치</span>가 왜 죽었는지는 여전히 풀리지 않았다.
 
 [2] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...우리가, 놓친 것이 있는 듯하다.
+    대사: 서로를 의심하기 전에 따져 볼 것이 있다. 우리는 <span class="character-eldritch">엘드리치</span>가 어떤 자인지 제대로 알고 있었나?
 
-[3] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 낮게 가라앉은 목소리에, 흩어졌던 시선이 다시 모였다. <span class="character-malice">말리스</span>는 애써 침착한 얼굴을 유지했다.
+[3] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 저도 그 점이 걸립니다. 기록을 보면 30년 전 마신은 빛의 결계에 갇혀 협곡 아래에 봉인되었습니다.
 
 [4] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: ...무슨 뜻이십니까.
+    대사: 빛의 결계라면 지하창고에도 있었어요. 문에 물결 문양이 새겨져 있었죠. <span class="character-eldritch">엘드리치</span>의 뒷목에도 물결 모양 낙인이 있었고요.
 
 [5] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: 생각해보면, 우리는 애초에 <span class="character-eldritch">엘드리치</span>가 어떤 존재였는지조차 제대로 알지 못한다.
-
-[6] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 듣고 보니 이상하군요. 30년 전 마신 <span class="mystery">다크 시리어스</span>와의 전쟁 기록을 보면, 그자는 물결 문양의 낙인으로 봉인되어 협곡 밑으로 떨어졌다고 되어 있었습니다.
-
-[7] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 그 낙인이라면... 저도 본 기억이 있습니다. <span class="emphasis">서재</span> 의자에 앉은 채 숨져 있던 <span class="character-eldritch">엘드리치</span>의 뒷목에서요. 그때는 그저 특이한 문신이라 여겼습니다만.
-
-[8] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 불편한 침묵이 방 안에 내려앉았다.
-
-[9] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: 잠깐, 그렇다면...
+    대사: 잠깐, 그럼 그 영감이…
 
-[10] 화자 타입: PLAYER
+[6] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...10년 전, 나는 협곡 밑바닥에서 죽어가고 있었다. 그리고 그곳에서 나를 발견한 것이 <span class="character-eldritch">엘드리치</span>였지. 스스로를 고대 종족의 후예라 밝히며.
+    대사: 나는 10년 전 협곡 밑에서 죽어 가고 있었다. 그때 나를 살려 준 자가 <span class="character-eldritch">엘드리치</span>였다. 자기를 고대 종족의 후예라고 했지.
+
+[7] 화자 타입: PLAYER
+    화자: 슬리더
+    화자 표시 HTML: <span class="character-slither">슬리더</span>
+    대사: 나도 그 협곡에 가 본 적이 있다. 사람이 살 만한 곳이 아니었다.
+
+[8] 화자 타입: DIRECTIVE
+    담당 플레이어: 고어후프
+    대사: 여섯 사람은 말없이 서로의 얼굴을 바라보았다.
+
+[9] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: 죽은 방식도 이상해요. 단검을 매단 와이어는 마력이 닿아야 끊어져요. 우리 중에 마력을 쓸 수 있는 사람은 <span class="character-balrog">발로그</span>뿐이고요.
+
+[10] 화자 타입: PLAYER
+    화자: 발로그
+    화자 표시 HTML: <span class="character-balrog">발로그</span>
+    대사: 나는 쓰지 않았다. 그리고 <span class="character-eldritch">엘드리치</span>는 30년 전 전쟁터에서 있었던 일을 알고 있었다. 그 자리에 없었다면 알 수 없는 일이다.
 
 [11] 화자 타입: PLAYER
     화자: 엘란트라
     화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 협곡이라. 같은 곳이었을 가능성이 있습니다. 봉인된 마신이 추락한 곳도, 당신이 떨어진 곳도.
+    대사: 그렇다면 남은 사람은 한 명입니다. 의자에 앉아 있던 현자님 자신입니다.
 
-[12] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: 줄곧 입을 다물고 있던 <span class="character-slither">슬리더</span>가 낮게 말했다.
+[12] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: <span class="character-eldritch">엘드리치</span>가 마신이었다. 트랩을 작동시킨 것도 그자다.
 
 [13] 화자 타입: PLAYER
-    화자: 슬리더
-    화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...그 협곡이라면 나도 가본 적이 있다. 하지만 그런 곳에 고대 종족이 살았다는 이야기는 들어본 적이 없어.
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 스스로 죽었다고? 뭐 하러 그런 짓을 해!
 
 [14] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 그뿐만이 아닙니다. 그가 죽은 방식부터 이상했죠. 마나플레어 와이어에 매달린 어둠의 단검이 정수리에 떨어져 죽었으니, 누군가 그 와이어를 태울 마력을 흘려보냈어야 합니다. 하지만 우리 중 마력을 방출할 수 있는 건 <span class="character-balrog">발로그</span>뿐이죠.
+    대사: 우리가 서로 죽이기를 바란 거예요. 다섯 명에게 협박 쪽지를 보낸 것도 그래서였고요.
 
-[15] 화자 타입: PLAYER
-    화자: 발로그
-    화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 나는 마력을 방출한 적이 없다. 그리고... <span class="character-eldritch">엘드리치</span>가 날 협박할 때 쥐고 있던 약점은, 30년 전 그 전쟁과 관련된 것이었다. 그것까지 알고 있었다는 것 자체가 이상하다.
+[15] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘란트라
+    대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 하지만 처형된 사람이 없었다. 어두운 기운은 방 안을 맴돌다가 구석에 쓰러져 있던 서기관의 시신으로 스며들었다.
 
-[16] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: <span class="character-skullcrusher">스컬크러셔</span>가 무겁게 결론을 내렸다.
-
-[17] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
-    대사: ...그렇다면 답은 하나뿐이다. 협곡 밑바닥에서 나를 기다리고 있던 것은 고대 종족의 후예로 가장한 마신, 그 자신이었다.
-
-[18] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: 왕좌의 방에 소름 끼치는 정적이 내려앉았다. 지난 10년, <span class="character-bastards">바스타즈</span>가 걸어온 모든 순간의 뒤편에 그가 흑막으로 있었다는 사실이 뒤늦게 뼛속까지 스며들었다.
-
-[19] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: ...우리는 처음부터, 그의 손바닥 위에서 놀아난 것이군요.
-
-[20] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: 잠깐의 시간이 흘렀다.
-
-[21] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: 그 순간, 대답이라도 하듯 성채 곳곳에서 <span class="emphasis">영혼석</span>이 일제히 빛나기 시작했다. 왕좌의 방 구석에 쓰러져 있던 서기관의 시신이 마력의 기류와 함께 떠올랐다. 정체가 탄로 난 이상 숨을 이유가 없었던 것이다.
-
-[22] 화자 타입: PLAYER
+[16] 화자 타입: PLAYER
     화자: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: ...이 무슨 초라한 몸뚱이냐. 고작 서기관 따위의 육신이라니.
+    대사: 아무도 죽이지 않았다고? 고작 서기관의 몸으로 깨어나게 될 줄이야…
 
-[23] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 서기관의 육신이 부풀며 검푸른 마력이 왕좌의 방을 차갑게 짓눌렀다. 갑옷을 두른 마신 <span class="mystery">다크 시리어스</span>의 본모습이 그 속에서 일어섰지만, 의구심을 털어낸 여섯 <span class="character-bastards">바스타즈</span>의 눈빛에는 더 이상 흔들림이 없었다.
+[17] 화자 타입: DIRECTIVE
+    담당 플레이어: 발로그
+    대사: 서기관의 몸이 부풀어 오르며 검은 갑옷에 뒤덮였다. 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>의 모습이었다.
 
-[24] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 저 몸은 아직 불완전해요! <span class="character-balrog">발로그</span>, 시야를 흔드세요! 나머진 가슴에 서린 빛을 노리세요!
+[18] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
+    대사: 스승님, 10년 동안 저희를 속이신 겁니까.
 
-[25] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 말이 채 끝나기도 전에, 마신의 눈이 <span class="character-malice">말리스</span>를 향해 번뜩였다. 지휘하는 자부터 쓰러뜨리려는 듯 곧장 그녀에게 달려들었다.
+[19] 화자 타입: PLAYER
+    화자: 엘드리치
+    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
+    대사: 속인 것은 너도 마찬가지다, <span class="character-solite">류크</span>.
 
-[26] 화자 타입: PLAYER
+[20] 화자 타입: DIRECTIVE
+    담당 플레이어: 슬리더
+    대사: 마신이 팔을 휘둘렀다. <span class="character-skullcrusher">스컬크러셔</span>가 대검으로 막아 냈지만 투구가 부서졌다. 은발의 얼굴이 드러났다.
+
+[21] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: 그쪽은 내가 막는다!
+    대사: <span class="character-solite">류크</span>? <span class="character-solite">솔라이트</span>의 성기사, 그 <span class="character-solite">류크</span>란 말이냐!
 
-[27] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: <span class="character-gorehoof">고어후프</span>가 몸을 던져 그녀 앞을 가로막았다. 그가 치켜든 거대한 도끼가 마신의 일격을 정면으로 받아내며 바닥이 움푹 꺼졌다.
-
-[28] 화자 타입: PLAYER
-    화자: 발로그
-    화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: ...위에서, 짓누른다.
-
-[29] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 이 방패로 중심을 무너뜨리겠습니다!
-
-[30] 화자 타입: PLAYER
-    화자: 슬리더
-    화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...퇴로는, 내가 끊는다.
-
-[31] 화자 타입: PLAYER
+[22] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">류크(스컬크러셔)</span>
-    대사: 지금이다, 끝낸다!
+    대사: 그래. 내가 <span class="character-solite">류크</span>다. 이 싸움이 끝나면 어떤 벌이든 받겠다.
 
-[32] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: 여섯의 공격이 동시에 적중하며 마신의 형체가 크게 휘청였다. 갑옷 가슴 중앙에서 뿜어져 나오던 검붉은 빛이 급격히 사그라들며, 그 형체가 허물어지듯 가라앉았다.
+[23] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: 우리끼리 싸우면 저자가 바라는 대로 되는 거예요! 저 몸은 아직 불완전해요. 가슴에서 빛나는 곳을 노리세요!
+
+[24] 화자 타입: DIRECTIVE
+    담당 플레이어: 스컬크러셔
+    대사: 마신이 <span class="character-malice">말리스</span>에게 달려들었다. <span class="character-gorehoof">고어후프</span>가 도끼를 들고 앞을 막아섰다. 두 거구가 부딪치자 바닥이 움푹 꺼졌다.
+
+[25] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: <span class="character-malice">말리스</span>는 내가 지킨다! 다들 어서 쳐라!
+
+[26] 화자 타입: PLAYER
+    화자: 발로그
+    화자 표시 HTML: <span class="character-balrog">발로그</span>
+    대사: 위는 내가 맡겠다.
+
+[27] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 제가 방패로 밀어붙이겠습니다! <span class="character-slither">슬리더</span>, 뒤를 부탁합니다!
+
+[28] 화자 타입: PLAYER
+    화자: 슬리더
+    화자 표시 HTML: <span class="character-slither">슬리더</span>
+    대사: 벌써 와 있다.
+
+[29] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘드리치
+    대사: <span class="character-balrog">발로그</span>의 마력이 마신의 눈앞에서 터졌다. <span class="character-elantra">엘란트라</span>가 방패로 마신을 밀어냈다. 등 뒤에 있던 <span class="character-slither">슬리더</span>가 다리를 베었다. <span class="character-solite">류크</span>의 대검이 가슴의 빛을 깨뜨렸다.
+
+[30] 화자 타입: DIRECTIVE
+    담당 플레이어: 말리스
+    대사: 마신이 무릎을 꿇었다. 다섯 사람이 하나둘 뒤로 물러섰다. <span class="character-solite">류크</span>가 홀로 마신 앞에 섰다.
+
+[31] 화자 타입: PLAYER
+    화자: 엘드리치
+    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
+    대사: 내 손으로 키운 놈들에게 이런 꼴을 당하는구나. 파괴는 나의 본성이다. 나는 그렇게 태어났을 뿐이다.
+
+[32] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">류크(스컬크러셔)</span>
+    대사: 본성이라는 말로 지난 10년을 덮을 수는 없습니다.
 
 [33] 화자 타입: PLAYER
     화자: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: ...분하다. 10년에 걸쳐 내 손으로 키워낸 것들에게, 이런 꼴로 무너지다니.
+    대사: 그럴지도 모르지. 하지만 <span class="character-solite">류크</span>, 이것만은 알아 두어라. 너를 제자로 아꼈던 마음은 거짓이 아니었다.
 
 [34] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: 다섯이 하나둘 뒤로 물러섰다. 이 자리를 끝맺을 사람은 오직 하나뿐이라는 걸, 모두가 알고 있었다.
+    담당 플레이어: 고어후프
+    대사: 대검을 쥔 <span class="character-solite">류크</span>의 손이 가늘게 떨렸다.
 
 [35] 화자 타입: PLAYER
-    화자: 엘드리치
-    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: ...파괴는 나의 본성일 뿐이다. 너희가 살기 위해 먹고, 숨기 위해 속이고, 지키기 위해 죽였듯이. 나 역시 그리 태어났을 뿐.
-
-[36] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">류크(스컬크러셔)</span>
-    대사: 본성이라는 말로, 지난 10년의 세월이 씻기지는 않는다.
+    대사: 그 말이 진심이라면, 더더욱 제 손으로 끝내야 합니다.
+
+[36] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘란트라
+    대사: <span class="character-solite">류크</span>는 눈을 질끈 감았다가 떴다. 그리고 단 한 번의 검격으로 마신을 꿰뚫었다.
 
 [37] 화자 타입: PLAYER
     화자: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: ...그럴지도. 하나 이것만은 알아두어라, <span class="character-solite">류크</span>. 너를 제자로 아꼈던 마음만은, 거짓이 아니었다.
+    대사: …잘 있거라.
 
 [38] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: <span class="character-skullcrusher">류크</span>의 손이 대검 자루 위에서 가늘게 떨렸다.
+    담당 플레이어: 발로그
+    대사: 포효도 비명도 없었다. 마신은 검붉은 안개가 되어 조용히 흩어졌다.
 
-[39] 화자 타입: PLAYER
+[39] 화자 타입: DIRECTIVE
+    담당 플레이어: 슬리더
+    대사: <span class="character-solite">류크</span>는 대검을 바닥에 내려놓고 동료들을 향해 돌아섰다.
+
+[40] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">류크(스컬크러셔)</span>
-    대사: ...그 말이 진심이라면, 더더욱 이 손으로 끝을 내야 한다.
-
-[40] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: 그는 눈을 질끈 감았다가 뜨고, 단 한 번의 검격으로 마신을 꿰뚫었다.
+    대사: 약속대로 벌을 받겠다. <span class="character-gorehoof">고어후프</span>, 네 부족을 토벌한 기사가 바로 나다.
 
 [41] 화자 타입: PLAYER
-    화자: 엘드리치
-    화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
-    대사: ...잘 있거라.
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 그날 동굴 앞에서 은발의 기사가 나를 놓아줬다. 연회장에서 맡은 네 냄새가 낯익더라니… 그게 너였나?
 
-[42] 화자 타입: DIRECTIVE
-    담당 플레이어: 말리스
-    대사: 포효도 비명도 없었다. 마신의 형상은 검붉은 안개가 되어 조용히 흩어졌다. 서른 해 전부터 이어져 온 <span class="mystery">다크 시리어스</span>의 그림자가, 마침내 완전히 걷힌 순간이었다.
+[42] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">류크(스컬크러셔)</span>
+    대사: 그래. 명령을 어긴 것은 그때가 처음이었다.
 
-[43] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 무거운 침묵 속에서, <span class="character-slither">슬리더</span>가 먼저 입을 열었다.
+[43] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 부족의 원수인데 내 목숨도 살려 줬다는 거군. 젠장, 이 도끼를 어떻게 해야 할지 모르겠다.
 
 [44] 화자 타입: PLAYER
     화자: 슬리더
     화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: ...아까 다 말하지 않은 것이 있다. 10년 전 내가 죽이려 했던 건 다름 아닌 당신이었다, <span class="character-solite">류크</span>. 의뢰를 받아 등을 찌르고 협곡 아래로 떨어뜨린 게 나였지.
+    대사: 나도 할 말이 있다, <span class="character-solite">류크</span>. 10년 전에 네 등을 찌르고 협곡으로 떨어뜨린 것이 나다.
 
 [45] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">류크(스컬크러셔)</span>
-    대사: ...그런가. 그 단검의 주인이 너였군.
+    대사: 그 단검의 주인이 너였군.
 
 [46] 화자 타입: PLAYER
     화자: 슬리더
     화자 표시 HTML: <span class="character-slither">슬리더</span>
-    대사: 원망한다면 얼마든지 받아들이지.
+    대사: 원망해도 좋다.
 
 [47] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">류크(스컬크러셔)</span>
-    대사: 원망할 이유가 없다. 그날 죽었다면, 나는 지금 여기 있지 않았겠지. 그 검이 결국 나를 새로운 사람으로 만들었을 뿐이다.
+    대사: 네 고향을 토벌한 기사도 나였다. 나는 너를 원망할 자격이 없다.
 
-[48] 화자 타입: DIRECTIVE
-    담당 플레이어: 고어후프
-    대사: <span class="character-malice">말리스</span>가 뒤이어 입을 열었다.
+[48] 화자 타입: PLAYER
+    화자: 말리스
+    화자 표시 HTML: <span class="character-malice">말리스</span>
+    대사: 저도 말할게요. 트랩을 만든 사람은 저예요. <span class="character-eldritch">엘드리치</span>가 제 딸을 볼모로 잡고 있었어요. <span class="character-balrog">발로그</span>, 잔당을 막을 장치라고 한 건 거짓말이었어요.
 
 [49] 화자 타입: PLAYER
-    화자: 말리스
-    화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: 그렇다면 저도 마저 고백해야겠군요. 저는 그가 <span class="mystery">다크 시리어스</span>인 줄도 모른 채, 그저 제 딸을 볼모 삼은 늙은이인 줄 알고 죽이려 했습니다. <span class="character-balrog">발로그</span>, 당신의 계약을 이용해 함정을 놓았죠.
+    화자: 발로그
+    화자 표시 HTML: <span class="character-balrog">발로그</span>
+    대사: 알고 있었다. 처음부터.
 
 [50] 화자 타입: PLAYER
-    화자: 발로그
-    화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 알고 있었다. 방어용 트랩이라는 말이 거짓이라는 것도, 처음부터.
-
-[51] 화자 타입: PLAYER
     화자: 말리스
     화자 표시 HTML: <span class="character-malice">말리스</span>
-    대사: ...알면서, 왜 순순히 따랐습니까.
+    대사: 알면서 왜 도와줬어요?
 
-[52] 화자 타입: PLAYER
+[51] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
-    대사: 네 계획이 그를 처단할 유일한 기회처럼 보였으니까. 계약에 묶인 나에게는, 그것이 자유를 향한 단 하나의 틈이었다.
+    대사: 나는 그자와 맺은 계약에 묶여 있었다. 네 계획이 풀려날 단 하나의 기회였다.
 
-[53] 화자 타입: DIRECTIVE
-    담당 플레이어: 슬리더
-    대사: <span class="character-elantra">엘란트라</span>가 담담히 말을 이었다.
+[52] 화자 타입: PLAYER
+    화자: 엘란트라
+    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
+    대사: 저는 <span class="character-solite">솔라이트</span>의 요원 26호였습니다. 전쟁 초반에 우리 작전을 적에게 넘긴 사람이 바로 저입니다.
+
+[53] 화자 타입: PLAYER
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 그럼 5년 전 그 매복도…
 
 [54] 화자 타입: PLAYER
     화자: 엘란트라
     화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 저도 이어서 말씀드리겠습니다. 저는 충직한 대장군이 아니었습니다. 제 정체는 <span class="emphasis">화이트클로</span>의 요원, 코드명 26호였습니다. 전쟁 초반부터 중반까지, <span class="character-bastards">바스타즈</span>의 보급로와 매복 지점을 <span class="character-solite">솔라이트</span>에 흘려온 것이 바로 저였습니다.
+    대사: 제가 놓은 함정이었습니다. <span class="character-solite">솔라이트</span>는 저까지 버렸습니다. 그런 저를 당신이 구해 주었습니다.
 
 [55] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: ...그 매복이라면, 기억한다. 널 구하러 뛰어들었던 그날 말이지.
+    대사: 나는 그 폐허에서 굶주림에 미쳐 부하들을 잡아먹었다. 적에게 당했다고 거짓말까지 했지.
 
 [56] 화자 타입: PLAYER
     화자: 엘란트라
     화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: 그날 저 역시 조직에게 버려져 죽어가고 있었습니다. 당신이 뛰어들어 저를 구했을 때... 제가 놓은 함정 속에서 구조받는다는 게 얼마나 참담했는지 모르실 겁니다.
+    대사: 제가 놓은 함정이, 결국 당신을 그렇게 만들었군요.
 
 [57] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
-    대사: 나는 몰랐지. 다만 그 대가로 우리는 폐허에 고립되었고... 굶주림에 미쳐 전우들을 도살해 그 살을 씹어 삼켰다. 그 이빨 자국을 빌미로 저 마신은 날 평생 노예처럼 부리려 했지.
-
-[58] 화자 타입: PLAYER
-    화자: 엘란트라
-    화자 표시 HTML: <span class="character-elantra">엘란트라</span>
-    대사: ...제가 놓은 함정이, 결국 당신마저 짐승으로 만들었군요.
-
-[59] 화자 타입: PLAYER
-    화자: 고어후프
-    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
     대사: 그리 말하지 마라. 널 살릴 수 있었으니, 후회는 없다.
 
-[60] 화자 타입: DIRECTIVE
-    담당 플레이어: 발로그
-    대사: <span class="character-skullcrusher">류크</span>는 대검을 거꾸로 세워 바닥에 꽂았다.
+[58] 화자 타입: DIRECTIVE
+    담당 플레이어: 엘드리치
+    대사: <span class="character-solite">류크</span>가 동료들을 한 사람씩 바라보았다.
+
+[59] 화자 타입: PLAYER
+    화자: 스컬크러셔
+    화자 표시 HTML: <span class="character-skullcrusher">류크(스컬크러셔)</span>
+    대사: 우리끼리 피를 흘리는 것이야말로 마신이 바라던 결말이다. 나는 누구의 죄도 묻지 않겠다. 너희는… 나를 받아 주겠나.
+
+[60] 화자 타입: PLAYER
+    화자: 슬리더
+    화자 표시 HTML: <span class="character-slither">슬리더</span>
+    대사: 10년을 함께 싸웠다. 이제 와서 바꿀 생각은 없다.
 
 [61] 화자 타입: PLAYER
-    화자: 스컬크러셔
-    화자 표시 HTML: <span class="character-skullcrusher">류크(스컬크러셔)</span>
-    대사: 우리끼리 피를 흘리는 것은 그가 바랐던 최악의 결말이다. 나는 너희의 죄를 묻지 않겠다. 배신자도, 암살자도, 괴물도... 오늘 왕좌 앞에서 모두 사라질 것이다. 새로운 우주를 세울 동료만이 여기 남을 뿐이다.
+    화자: 고어후프
+    화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
+    대사: 용서한 건 아니다! 그래도 내 대장은 너다. 그러니 술이나 가져와라. 승전 연회도 아직 못 했잖아!
 
 [62] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘드리치
-    대사: 마침내 모든 진실이 드러났다. 서로를 겨누던 칼끝이 내려갔고, 처음으로 온전한 믿음이 자리 잡았다.
-
-[63] 화자 타입: DIRECTIVE
-    담당 플레이어: 스컬크러셔
-    대사: 여섯은 폐허가 된 왕좌의 방 한복판에 모였다. 서로의 비밀을 모두 알고도 등을 맞댄 채 함께 서 있다는 사실이, 그 어떤 승리보다 값진 것이었다.
-
-[64] 화자 타입: DIRECTIVE
     담당 플레이어: 말리스
-    대사: <span class="character-skullcrusher">류크</span>는 투구를 다시 쓰지 않았다. 맨얼굴로 새벽빛을 마주하며 목소리를 높였다.
+    대사: <span class="character-gorehoof">고어후프</span>의 웃음소리가 왕좌의 방에 울려 퍼졌다. <span class="character-solite">류크</span>는 투구를 다시 쓰지 않았다. 창문으로 첫 새벽빛이 들어왔다.
 
-[65] 화자 타입: PLAYER
+[63] 화자 타입: PLAYER
     화자: 스컬크러셔
     화자 표시 HTML: <span class="character-skullcrusher">류크(스컬크러셔)</span>
-    대사: <span class="character-goldenking">골든 킹</span>의 시대는 오늘로 끝났다! 이제부터는 우리 손으로, 새로운 우주의 아침을 연다!
+    대사: <span class="character-goldenking">골든 킹</span>의 시대는 오늘로 끝났다! 이제부터는 우리 손으로 새로운 아침을 연다!
 
-[66] 화자 타입: DIRECTIVE
-    담당 플레이어: 엘란트라
-    대사: 동트기 직전, 첫 새벽빛이 <span class="emphasis">왕좌의 방</span> 깊숙이 쏟아져 내렸다. 여섯 <span class="character-bastards">바스타즈</span>의 이름은 그날 이후 전설이 되어 우주 끝까지 울려 퍼졌다.
+[64] 화자 타입: DIRECTIVE
+    담당 플레이어: 고어후프
+    대사: 여섯 <span class="character-bastards">바스타즈</span>의 이름은 그날 이후 전설이 되어 우주 끝까지 울려 퍼졌다.

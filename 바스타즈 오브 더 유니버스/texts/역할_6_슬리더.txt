@@ -28,7 +28,7 @@
     <div class="section-title">공통 정보</div>
     <div class="intro-narrative">
       <p>
-        서력 3025년. 기나긴 10년 전쟁 끝에 마침내 압제자 <span class="character-solite">솔라이트</span>의 본성인 <span class="emphasis">화이트스컬 성채</span>를 함락시킨 반역자들의 연합 <span class="character-bastards">바스타즈</span>.
+        서력 3025년, 반역자들의 연합 <span class="character-bastards">바스타즈</span>는 10년 전쟁 끝에 <span class="character-solite">솔라이트</span>의 본성인 <span class="emphasis">화이트스컬 성채</span>를 함락시켰습니다.
       </p>
       <p>
         수장 <span class="character-skullcrusher">스컬크러셔</span>의 손에 지배자 <span class="character-goldenking">골든 킹</span>이 처단되며 우주에는 마침내 새로운 평화가 찾아온 듯했습니다.<br>
@@ -36,13 +36,13 @@
       </p>
     </div>
     <ul class="info-list">
-      <li><strong>솔라이트에 대하여</strong>: <span class="character-goldenking">골든 킹</span>이 이끄는 우주의 거대 통치 연합으로, 전 우주에 자신들의 질서를 강요해 왔습니다. 그들은 정의를 내세워 평화를 수호한다고 주장하지만, 실상은 반대 세력을 무자비하게 탄압하는 압제적인 통치를 이어왔습니다.</li>
+      <li><strong>솔라이트</strong>: <span class="character-goldenking">골든 킹</span>이 이끄는 우주의 거대 통치 연합으로, 전 우주에 자신들의 질서를 강요해 왔습니다. 그들은 정의와 평화를 지킨다고 주장하지만, 실제로는 반대하는 세력을 무자비하게 탄압해 왔습니다.</li>
       <li><strong>신들의 전쟁</strong>: 약 30년 전, 마신 <span class="mystery">다크 시리어스</span>가 이끄는 암흑 군단과 <span class="character-solite">솔라이트</span>가 격돌한 전 우주적 대전쟁입니다. <span class="character-solite">솔라이트</span>는 <span class="mystery">다크 시리어스</span>를 봉인하고 전쟁을 승리로 이끌었습니다.</li>
       <li><strong>10년 전쟁</strong>: 수장 <span class="character-skullcrusher">스컬크러셔</span>를 필두로 한 연합 <span class="character-bastards">바스타즈</span>가 <span class="character-solite">솔라이트</span>의 폭정을 끝내기 위해 벌여온 전쟁입니다. 오늘 <span class="emphasis">화이트스컬 성채</span>가 함락되고 <span class="character-goldenking">골든 킹</span>이 처단되면서 마침내 승리로 종지부를 찍었습니다.</li>
-      <li><strong>속성에 대하여</strong>: 이 세계의 모든 존재는 고유한 <span class="emphasis">속성</span>을 지니고 있습니다.</li>
-      <li><strong>종족에 대하여</strong>: 이 세계관에는 <span class="emphasis">인간</span> 외에도 <span class="emphasis">수인종</span>과 <span class="emphasis">마족</span> 등 다양한 종족이 공존하며 살아가고 있습니다.</li>
-      <li><strong>성채의 보안</strong>: <span class="emphasis">화이트스컬 성채</span>는 <span class="character-bastards">바스타즈</span> 군대에 의해 완전히 점령되었으며, 현재 성의 모든 출입구는 철통같이 경비되고 있습니다. <span class="emphasis">외부로부터의 침입이나 내부 인원의 무단 이탈은 절대 불가능</span>한 상태입니다.</li>
-      <li><strong>승전 연회</strong>: 승리를 자축하는 성대한 연회가 <span class="emphasis">18:00</span>에 예정되어 있습니다. 현재 시각은 <span class="emphasis">17:00</span>, 수장 <span class="character-skullcrusher">스컬크러셔</span>의 명령에 따라 수색 임무를 완수하기 전까지 이제 한 시간의 여유만이 남아 있습니다.</li>
+      <li><strong>속성</strong>: 이 세계의 모든 존재는 고유한 <span class="emphasis">속성</span>을 지니고 있습니다.</li>
+      <li><strong>종족</strong>: 이 세계에는 <span class="emphasis">인간</span> 외에도 <span class="emphasis">수인종</span>과 <span class="emphasis">마족</span> 등 다양한 종족이 살고 있습니다.</li>
+      <li><strong>성채의 보안</strong>: <span class="character-bastards">바스타즈</span> 군대가 <span class="emphasis">화이트스컬 성채</span>를 완전히 점령하고 모든 출입구를 지키고 있습니다. <span class="emphasis">밖에서 들어올 수도, 안에서 몰래 나갈 수도 없습니다.</span></li>
+      <li><strong>승전 연회</strong>: 승리를 자축하는 성대한 연회가 <span class="emphasis">18:00</span>에 예정되어 있습니다. 현재 시각은 <span class="emphasis">17:00</span>입니다. 수색을 마치기까지 한 시간이 남았습니다.</li>
     </ul>
   </section>
 
@@ -50,7 +50,7 @@
     <div class="section-title">캐릭터 배경</div>
 
     <p>
-      당신은 한때 고향 행성을 호령하던 최상위 포식자였다. 그러나 20년 전 <span class="character-solite">솔라이트</span>가 단행한 <span class="emphasis">빛의 성전</span>으로 인해 행성 전체가 불바다가 되었고 동족들은 참혹하게 학살당했다. 쏟아지는 불길 속에서도 당신은 깊고 어두운 늪지 속에 몸을 숨긴 덕분에 간신히 목숨을 부지할 수 있었다. 모든 것을 잃은 당신의 가슴에는 <span class="character-solite">솔라이트</span>에 대한 증오만이 남았다.
+      당신은 한때 고향 행성을 호령하던 최상위 포식자였다. 그러나 20년 전 <span class="character-solite">솔라이트</span>가 <span class="emphasis">빛의 성전</span>을 일으켜 행성 전체를 불바다로 만들고 동족들을 학살했다. 쏟아지는 불길 속에서도 당신은 깊고 어두운 늪지 속에 몸을 숨긴 덕분에 간신히 목숨을 부지할 수 있었다. 모든 것을 잃은 당신의 가슴에는 <span class="character-solite">솔라이트</span>에 대한 증오만이 남았다.
     </p>
     <p>
       암흑가로 숨어든 당신은 타고난 신체 능력에 암살 기술을 더해 전설적인 암살자가 되었다. 실버 피크의 수비대장 암살은 그 첫 성과였다. 정예 병력의 감시를 뚫고 절벽을 맨손으로 타고 올라 침소에 잠입해 흔적 없이 그를 제거했다. 외곽 성계의 배신자를 처단할 때는 신분을 속인 채 연회장에 접근하여 그의 잔에 무색무취의 독을 넣고 유유히 자취를 감추었다.
@@ -59,7 +59,7 @@
       당신의 이름이 널리 알려질 무렵, 정체를 숨긴 한 권력자가 <span class="character-goldenking">골든 킹</span>의 심복인 성기사 <span class="character-solite">류크</span>의 암살을 의뢰했다. 이에 당신은 <span class="character-solite">솔라이트</span>를 무너뜨릴 기회라 판단해 의뢰인이 건네준 <span class="emphasis">어둠의 단검</span>을 들고 그를 추적했다. 마침내 변방 <span class="emphasis">푸른 행성</span>의 <span class="emphasis">대협곡</span>에서 소리 없이 등 뒤로 다가가 단검을 깊숙이 박아 넣고 협곡 아래로 떨어뜨렸다.
     </p>
     <p>
-      그 후 또 다른 의뢰를 처리하던 중 <span class="character-solite">골든 서클</span>의 장로를 암살하고 서재에서 자신의 운명을 바꿀 기밀 문서를 입수했다. 엄청난 가치를 지닌 <span class="emphasis">마력석</span>이 <span class="emphasis">화이트스컬 성채</span>에 숨겨져 있으며, 뒷세계의 거물이 이에 천문학적인 현상금을 걸었다는 기록이었다. <span class="emphasis">마력석</span>의 위치가 적힌 장의 여백에는 장로의 필체로 짤막한 글귀가 휘갈겨 있었다. "잠긴 함을 여는 것은 바래지 않는 빛." 늙은이의 허세 섞인 낙서라 여기고 넘겼다. 이 막대한 자금이라면 고향을 재건하고 흩어진 동족들을 규합할 수 있으리라는 희망을 품게 되었다.
+      그 후 또 다른 의뢰를 처리하던 중 <span class="character-solite">골든 서클</span>의 장로를 암살하고 서재에서 자신의 운명을 바꿀 기밀 문서를 입수했다. 엄청난 가치를 지닌 <span class="emphasis">마력석</span>이 <span class="emphasis">화이트스컬 성채</span>에 숨겨져 있으며, 뒷세계의 거물이 이에 천문학적인 현상금을 걸었다는 기록이었다. <span class="emphasis">마력석</span>의 위치가 적힌 장의 여백에는 장로의 필체로 짤막한 글귀가 휘갈겨 있었다. "잠긴 함을 여는 것은 바래지 않는 빛." 늙은이의 허세 섞인 낙서라 여기고 넘겼다. 당신의 눈길을 끈 것은 현상금이었다. 그 돈이면 고향을 재건하고 흩어진 동족들을 다시 모을 수 있었다.
     </p>
     <p>
       그렇게 암살자로서 활약하던 중 <span class="character-solite">솔라이트</span>에 맞서는 <span class="character-bastards">바스타즈</span>의 정보를 입수했다. <span class="emphasis">화이트스컬 성채</span>를 목표로 삼은 그들의 행보가 당신의 목적과 일치함을 깨닫고 접촉할 기회를 기다렸다. 수장 <span class="character-skullcrusher">스컬크러셔</span>가 직접 찾아와 합류를 제안했을 때, 고향을 되찾을 숙명이라 확신하며 그 손을 잡았다. 10년간의 전쟁 동안 적진 깊숙한 곳에서 <span class="character-solite">솔라이트</span>의 지휘관과 귀족들을 은밀히 처단하며, 연합에서 대체 불가능한 존재로 자리매김했다.
@@ -71,10 +71,10 @@
       마침내 <span class="emphasis">왕좌의 방</span> 상층부에 도달했을 때, 아래층 홀에선 <span class="character-skullcrusher">스컬크러셔</span>와 <span class="character-goldenking">골든 킹</span>의 전투가 한창이었다. 이윽고 <span class="character-goldenking">골든 킹</span>이 무언가 알아차린 듯 <span class="emphasis">"네놈은... 설마...!"</span>라고 외치자, <span class="character-skullcrusher">스컬크러셔</span>는 급히 그의 목을 베었다. 직후 기둥 뒤에 숨어 있던 누군가가 겁에 질려 소리를 내자, 이번에도 <span class="character-skullcrusher">스컬크러셔</span>는 지체 없이 다가가 그 목격자마저 살해했다. 연이은 입막음 살해를 목격하고 서둘러 벗어나려다 그만 발소리를 내고 말았다. 그러자 황급히 달려오는 <span class="character-skullcrusher">스컬크러셔</span>를 보고 겁먹은 당신은 재빨리 어둠 속으로 몸을 감췄다.
     </p>
     <p>
-      겨우 이탈한 당신은 다시 성채 내부를 탐색한 끝에 범상치 않은 <span class="emphasis">지하 창고</span>를 발견했다. 특히 <span class="emphasis">물결 문양</span> 부조의 강철 문과 마법 자물쇠에서 뿜어지는 <span class="emphasis">금빛</span> 기운은 이곳에 중요한 것들이 보관되어 있음을 암시했다. 그때, 갑작스러운 소집 명령을 받고 일단 <span class="emphasis">왕좌의 방</span>으로 향했다. 수장 <span class="character-skullcrusher">스컬크러셔</span>는 승전을 선포한 뒤, 당신에게는 <span class="emphasis">문서고</span> 수색을 지시했다.
+      겨우 이탈한 당신은 다시 성채 내부를 탐색한 끝에 범상치 않은 <span class="emphasis">지하창고</span>를 발견했다. 강철 문에는 <span class="emphasis">물결 문양</span>이 새겨져 있었고, 마법 자물쇠는 <span class="emphasis">금빛</span>으로 빛났다. 중요한 물건을 보관하는 곳이 분명했다. 그때, 갑작스러운 소집 명령을 받고 일단 <span class="emphasis">왕좌의 방</span>으로 향했다. 수장 <span class="character-skullcrusher">스컬크러셔</span>는 승전을 선포한 뒤, 당신에게는 <span class="emphasis">문서고</span> 수색을 지시했다.
     </p>
     <p>
-      하지만 당신은 그 지시를 어기고 <span class="emphasis">배수로</span>를 통해 <span class="emphasis">지하 창고</span>로 잠입을 시도했다. 그런데 지니고 있던 <span class="emphasis">어둠의 단검</span>이 결계에 걸려 진입이 불가능했다. 이에 <span class="emphasis">문서고</span>로 돌아가 선반에 <span class="emphasis">어둠의 단검</span>을 숨겨 두고 다시 <span class="emphasis">지하 창고</span>로 향했고, 마침내 <span class="emphasis">마력석</span> 보관함을 발견했다.
+      하지만 당신은 그 지시를 어기고 <span class="emphasis">배수로</span>를 통해 <span class="emphasis">지하창고</span>로 잠입을 시도했다. 그런데 지니고 있던 <span class="emphasis">어둠의 단검</span>이 결계에 걸려 진입이 불가능했다. 이에 <span class="emphasis">문서고</span>로 돌아가 선반에 <span class="emphasis">어둠의 단검</span>을 숨겨 두고 다시 <span class="emphasis">지하창고</span>로 향했고, 마침내 <span class="emphasis">마력석</span> 보관함을 발견했다.
     </p>
     <p>
       주변에는 다른 전설적인 장비들도 보관되어 있었지만, 지금 당장은 <span class="emphasis">마력석</span> 외에는 눈에 들어오지 않았다. 그러나 굳게 잠긴 보관함에는 6자리의 문자를 맞춰야 열리는 마법 자물쇠가 걸려 있었다. 억지로 열려다가는 <span class="emphasis">마력석</span>이 파괴될 수 있었기에, 결국 당신은 아쉬움을 삼키며 발길을 돌릴 수밖에 없었다. 돌아오던 중 <span class="emphasis">두 개의 붉은 빛</span>이 <span class="emphasis">서재</span> 쪽으로 향하는 것을 목격했지만 그저 헛것을 본 것이라 여겼다.
@@ -93,12 +93,12 @@
     <div class="section-title">타임라인</div>
     <ul class="goal-list">
       <li><strong>10:00~14:30</strong>: <span class="character-solite">솔라이트</span>의 병력이 정면으로 몰렸을 때 <span class="emphasis">지하 수로</span>를 통해 잠입하여 후방 교란.</li>
-      <li><strong>14:30~15:00</strong>: 내부 교란이 마무리 될 무렵, <span class="emphasis">왕좌의 방</span> 상층부에서 결투 상황을 숨어서 목격함.</li>
-      <li><strong>15:00</strong>: <span class="character-goldenking">골든 킹</span>이 <span class="emphasis">네놈은... 설마...!</span>라고 외치는 소리를 들음. <span class="character-skullcrusher">스컬크러셔</span>가 주변을 살피는 것을 보고 기척을 숨긴 채 사라짐.</li>
-      <li><strong>15:00~16:00</strong>: 성 내부를 탐색하며 <span class="emphasis">마력석</span>이 있는 <span class="emphasis">지하 창고</span>를 발견함. 그 안을 조사하기도 전에 <span class="character-skullcrusher">스컬크러셔</span>의 소집 명령을 전달받고 <span class="emphasis">왕좌의 방</span>으로 이동함.</li>
-      <li><strong>16:00~16:10</strong>: 배정받은 <span class="emphasis">문서고</span>로 이동하지 않고 <span class="emphasis">배수로</span>로 이동, 지하 수로를 통해 <span class="emphasis">지하 창고</span> 내부로 잠입하려 하였으나 <span class="emphasis">어둠의 단검</span>이 무엇에 걸린 듯 창고 근처에서 막힘.</li>
-      <li><strong>16:10~16:20</strong>: <span class="emphasis">문서고</span>로 이동하여 <span class="emphasis">어둠의 단검</span>을 선반에 두고 다시 <span class="emphasis">지하 창고</span>로 이동.</li>
-      <li><strong>16:20~16:40</strong>: <span class="emphasis">지하 창고</span> 내부로 잠입하여 <span class="emphasis">마력석</span>을 찾기 시작.</li>
+      <li><strong>14:30~15:00</strong>: 내부 교란이 마무리될 무렵, <span class="emphasis">왕좌의 방</span> 상층부에서 결투 상황을 숨어서 목격함.</li>
+      <li><strong>15:00</strong>: <span class="character-goldenking">골든 킹</span>이 <span class="emphasis">"네놈은... 설마...!"</span>라고 외치는 소리를 들음. <span class="character-skullcrusher">스컬크러셔</span>가 주변을 살피는 것을 보고 기척을 숨긴 채 사라짐.</li>
+      <li><strong>15:00~16:00</strong>: 성 내부를 탐색하며 <span class="emphasis">마력석</span>이 있는 <span class="emphasis">지하창고</span>를 발견함. 그 안을 조사하기도 전에 <span class="character-skullcrusher">스컬크러셔</span>의 소집 명령을 전달받고 <span class="emphasis">왕좌의 방</span>으로 이동함.</li>
+      <li><strong>16:00~16:10</strong>: 배정받은 <span class="emphasis">문서고</span>로 이동하지 않고 <span class="emphasis">배수로</span>로 이동, 지하 수로를 통해 <span class="emphasis">지하창고</span> 내부로 잠입하려 하였으나 <span class="emphasis">어둠의 단검</span>이 무엇에 걸린 듯 창고 근처에서 막힘.</li>
+      <li><strong>16:10~16:20</strong>: <span class="emphasis">문서고</span>로 이동하여 <span class="emphasis">어둠의 단검</span>을 선반에 두고 다시 <span class="emphasis">지하창고</span>로 이동.</li>
+      <li><strong>16:20~16:40</strong>: <span class="emphasis">지하창고</span> 내부로 잠입하여 <span class="emphasis">마력석</span>을 찾기 시작.</li>
       <li><strong>16:40~16:50</strong>: <span class="emphasis">마력석 보관함</span>의 암호를 풀지 못해 탈취를 포기하고 다시 지하 수로를 통해 <span class="emphasis">문서고</span>로 복귀. 이 과정에서 서재 쪽으로 향하는 두 개의 붉은 빛을 목격함.</li>
       <li><strong>16:50~17:00</strong>: 선반에 놓아둔 <span class="emphasis">어둠의 단검</span>이 사라지고, 그 자리에 <span class="character-eldritch">엘드리치</span>의 협박 쪽지가 놓여 있는 것을 확인함.</li>
     </ul>
@@ -118,12 +118,12 @@
 
   <section class="content-section">
     <div class="section-title">인물 관계</div>
-    <p><strong><span class="character-skullcrusher">스컬크러셔에 대해</span></strong>: 10년 전 자신을 거둬준 은인이지만, 오늘 서기관을 입막음하려 살해하는 장면을 본 뒤로는 두려운 경계 대상이 되었다.</p>
-    <p><strong><span class="character-eldritch">엘드리치에 대해</span></strong>: 오랫동안 따랐지만, 오늘 당신의 약점을 쥐고 협박하는 쪽지를 남긴 탓에 당장 입을 막아야 할 적이 되었다.</p>
-    <p><strong><span class="character-malice">말리스에 대해</span></strong>: 머리는 좋지만 속을 알 수 없어 꺼림칙하다. 당신의 비밀을 캐고 다닐까 봐 주시하고 있다.</p>
-    <p><strong><span class="character-balrog">발로그에 대해</span></strong>: 이방인이라는 점에선 동질감을 느끼지만, 왜 그가 무력한 <span class="character-eldritch">엘드리치</span>에게 맹종하는지는 이해할 수 없다.</p>
-    <p><strong><span class="character-gorehoof">고어후프에 대해</span></strong>: 당신과는 성향이 정반대인 거친 녀석이다. 매번 무식하게 정면 돌파만 고집하는 단순함이 거슬린다.</p>
-    <p><strong><span class="character-elantra">엘란트라에 대해</span></strong>: 연합의 대장군. 그녀의 치밀한 전술과 지휘 능력만큼은 암살자인 당신조차 높이 평가하고 있다.</p>
+    <p><strong><span class="character-skullcrusher">스컬크러셔</span></strong>: 10년 전 자신을 거둬준 은인이지만, 오늘 서기관을 입막음하려 살해하는 장면을 본 뒤로는 두려운 경계 대상이 되었다.</p>
+    <p><strong><span class="character-eldritch">엘드리치</span></strong>: 오랫동안 따랐지만, 오늘 당신의 약점을 쥐고 협박하는 쪽지를 남긴 탓에 당장 입을 막아야 할 적이 되었다.</p>
+    <p><strong><span class="character-malice">말리스</span></strong>: 머리는 좋지만 속을 알 수 없어 꺼림칙하다. 가까이 가면 희미한 장미 향이 난다. 당신의 비밀을 캐고 다닐까 봐 주시하고 있다.</p>
+    <p><strong><span class="character-balrog">발로그</span></strong>: 이방인이라는 점에선 동질감을 느끼지만, 왜 그가 무력한 <span class="character-eldritch">엘드리치</span>에게 맹종하는지는 이해할 수 없다.</p>
+    <p><strong><span class="character-gorehoof">고어후프</span></strong>: 당신과는 성향이 정반대인 거친 녀석이다. 매번 무식하게 정면 돌파만 고집하는 단순함이 거슬린다.</p>
+    <p><strong><span class="character-elantra">엘란트라</span></strong>: 연합의 대장군. 그녀의 치밀한 전술과 지휘 능력만큼은 암살자인 당신조차 높이 평가하고 있다.</p>
   </section>
   <section class="content-section">
     <details>
@@ -148,8 +148,8 @@
 <div class="story-content">
   <p class="guide-text">※ 노출 여부가 별도의 감점으로 이어지지는 않으나, 가급적 숨기는 것을 권장합니다.</p>
   <ul>
-    <li><strong>왕좌의 방 목격</strong>: <span class="character-goldenking">골든 킹</span>이 숨이 끊기기 직전 <span class="character-skullcrusher">스컬크러셔</span>를 향해 <span class="emphasis">네놈은... 설마...!</span>라고 소리친 순간과, 직후 그가 또 다른 목격자를 잔혹하게 입막음하는 현장을 지켜보았다. 도망치던 중 발소리를 내어 <span class="character-skullcrusher">스컬크러셔</span>에게 존재를 들켰다. 그의 칼끝에는 일말의 망설임도 없었다. 자신이 그 자리에 남은 마지막 목격자임이 밝혀지는 순간, 그 서기관과 똑같은 최후를 맞이하게 될 것이 명백하다.</li>
-    <li><strong>마력석 탈취 실패</strong>: 전장의 혼란 속에서 아무도 모르게 <span class="emphasis">지하 창고</span>를 찾아냈고, 지시받은 <span class="emphasis">문서고</span> 수색 대신 <span class="emphasis">지하 창고</span>로 침투했다. 하지만 6자리 암호를 풀지 못해 탈취에는 실패했다.</li>
+    <li><strong>왕좌의 방 목격</strong>: <span class="character-goldenking">골든 킹</span>이 숨이 끊기기 직전 <span class="character-skullcrusher">스컬크러셔</span>를 향해 <span class="emphasis">"네놈은... 설마...!"</span>라고 소리친 순간과, 직후 그가 또 다른 목격자를 잔혹하게 입막음하는 현장을 지켜보았다. 도망치던 중 발소리를 내어 <span class="character-skullcrusher">스컬크러셔</span>에게 존재를 들켰다. 그의 칼끝에는 일말의 망설임도 없었다. 당신이 그 자리에 남은 마지막 목격자임이 밝혀지는 순간, 그 서기관과 똑같은 최후를 맞이하게 될 것이 명백하다.</li>
+    <li><strong>마력석 탈취 실패</strong>: 전장의 혼란 속에서 아무도 모르게 <span class="emphasis">지하창고</span>를 찾아냈고, 지시받은 <span class="emphasis">문서고</span> 수색 대신 <span class="emphasis">지하창고</span>로 침투했다. 하지만 6자리 암호를 풀지 못해 탈취에는 실패했다.</li>
   </ul>
 </div>
 
@@ -172,10 +172,10 @@
   <section class="content-section">
     <div class="section-title">추가 정보 - 슬리더</div>
     <p class="guide-text">
-      조사가 시작되면서, 지하 창고 내부에서 겪었던 일을 떠올린다.
+      조사가 시작되면서, 지하창고 내부에서 겪었던 일을 떠올린다.
     </p>
     <ul class="goal-list">
-      <li><strong>지하 창고 밖에서 들린 소리</strong>: 한창 <span class="emphasis">지하 창고</span> 내부에서 <span class="emphasis">마력석</span> 보관함의 암호를 풀려고 애쓰던 중, 굳게 잠긴 문밖에서 발소리와 함께 무언가 막대 같은 것으로 바닥을 짚는 듯한 소리가 다가와 잠시 머무는 것을 들었다. 이내 문틈으로 종이 같은 것이 끼워지는 마찰음이 들렸고, 바닥을 짚는 그 소리는 다시 멀어졌다.</li>
+      <li><strong>지하창고 밖에서 들린 소리</strong>: 한창 <span class="emphasis">지하창고</span> 내부에서 <span class="emphasis">마력석</span> 보관함의 암호를 풀려고 애쓰던 중, 굳게 잠긴 문밖에서 발소리가 났다. 막대 같은 것으로 바닥을 짚는 소리도 함께 들렸다. 누군가 문 앞에 멈춰 섰고, 문틈에 종이를 끼우는 듯한 소리가 났다. 그 사람은 곧 바닥을 짚으며 떠났다.</li>
     </ul>
   </section>
 </div>
