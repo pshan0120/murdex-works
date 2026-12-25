@@ -1,7 +1,7 @@
 ※ 대본화 작업 모음. 기존 엔딩_공통.txt(현재 엔딩_메타.txt)의 각 엔딩을 대본 형식으로 재집필해 순서대로 모아둡니다.
 ※ 조건/ID 등 메타 정보 출처: works/바스타즈 오브 더 유니버스/texts/엔딩_메타.txt (내용 본문은 이제 이 파일에만 있습니다)
 ※ wav 음성은 아직 다루지 않습니다. (텍스트 재집필만 진행 중)
-※ "다크 시리어스(엘드리치)"처럼 부활 이후 이름이 바뀌는 화자는, 담당 배우(화자)는 원래 역할(엘드리치) 그대로 두고 화자 표시 HTML만 그 장면의 표기를 따릅니다.
+※ 엘드리치가 마신으로 깨어난 뒤의 대사는 화자를 NPC "다크 시리어스"로 두고 담당 플레이어를 엘드리치로 둡니다. 마신의 얼굴 그림(images/roles/0_8_다크시리어스_프로필.png)을 보여 주기 위해서입니다. DB 연결: murdex-api/scripts/sync_bastardz_demon_npc.py
 ※ 지문/서술 줄의 담당 플레이어는 그 엔딩에서 실제로 대사가 있는 인물들 사이에서 등장 순서대로 고르게 순환 배정했습니다(한 사람에게만 몰리지 않도록).
 
 
@@ -16,7 +16,7 @@ EndingID : 9af7209a-02a2-407c-9aff-08a118876b4c
 
 화자 역할:
     - 스컬크러셔 (수장): PLAYER
-    - 엘드리치 (현자): PLAYER
+    - 엘드리치 (현자): 마신으로 깨어난 뒤의 대사만 읽음(NPC "다크 시리어스"의 담당)
     - 말리스 (참모장): PLAYER
     - 발로그 (특공대장): PLAYER
     - 고어후프 (선봉장): PLAYER
@@ -62,6 +62,7 @@ EndingID : 9af7209a-02a2-407c-9aff-08a118876b4c
 [8] 화자 타입: DIRECTIVE
     담당 플레이어: 말리스
     대사: 아무도 그 말을 믿지 않았다. 처형이 결정되자 <span class="character-skullcrusher">스컬크러셔</span>가 대검을 뽑아 들었다.
+    효과음: works/바스타즈 오브 더 유니버스/audios/효과음/대검_뽑기.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [9] 화자 타입: PLAYER
     화자: 스컬크러셔
@@ -131,13 +132,15 @@ EndingID : 9af7209a-02a2-407c-9aff-08a118876b4c
 [23] 화자 타입: DIRECTIVE
     담당 플레이어: 스컬크러셔
     대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-skullcrusher">스컬크러셔</span>의 시신으로 스며들었다.
+    효과음: works/효과음/magic/마법_돌_울림.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [24] 화자 타입: DIRECTIVE
     담당 플레이어: 말리스
     대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 뒤틀린 육신이 일어섰다. 그 모습은 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>였다.
 
-[25] 화자 타입: PLAYER
-    화자: 엘드리치
+[25] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: <span class="character-solite">류크</span>, 10년을 공들여 키운 보람이 있구나. 이 몸은 내가 잘 쓰마.
 
@@ -158,6 +161,7 @@ EndingID : 9af7209a-02a2-407c-9aff-08a118876b4c
 [29] 화자 타입: DIRECTIVE
     담당 플레이어: 발로그
     대사: <span class="character-gorehoof">고어후프</span>가 먼저 뛰어들어 도끼를 내리쳤다. 마신은 가볍게 피하더니 손등으로 그를 후려쳤다. 그의 거구가 돌기둥을 부수며 처박혔다.
+    효과음: works/효과음/impact/충격_돌기둥_부서짐.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [30] 화자 타입: PLAYER
     화자: 고어후프
@@ -204,8 +208,9 @@ EndingID : 9af7209a-02a2-407c-9aff-08a118876b4c
     담당 플레이어: 엘란트라
     대사: <span class="character-malice">말리스</span>마저 쓰러지며, 마신의 승리가 확정되었다.
 
-[40] 화자 타입: PLAYER
-    화자: 엘드리치
+[40] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 다섯이 덤벼도 이 정도인가. 이제 이 우주에 나를 막을 자는 없다.
 
@@ -229,7 +234,7 @@ EndingID : 36aa992b-8183-4327-ad3f-eb9829997f20
 
 화자 역할:
     - 스컬크러셔 (수장): PLAYER
-    - 엘드리치 (현자): PLAYER
+    - 엘드리치 (현자): 마신으로 깨어난 뒤의 대사만 읽음(NPC "다크 시리어스"의 담당)
     - 말리스 (참모장): PLAYER
     - 발로그 (특공대장): PLAYER
     - 고어후프 (선봉장): PLAYER
@@ -289,6 +294,7 @@ EndingID : 36aa992b-8183-4327-ad3f-eb9829997f20
 [11] 화자 타입: DIRECTIVE
     담당 플레이어: 고어후프
     대사: <span class="character-skullcrusher">스컬크러셔</span>는 잠시 대답하지 못했다. 이윽고 그가 대검을 뽑았다.
+    효과음: works/바스타즈 오브 더 유니버스/audios/효과음/대검_뽑기.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [12] 화자 타입: PLAYER
     화자: 스컬크러셔
@@ -340,13 +346,15 @@ EndingID : 36aa992b-8183-4327-ad3f-eb9829997f20
 [22] 화자 타입: DIRECTIVE
     담당 플레이어: 엘드리치
     대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-malice">말리스</span>의 시신으로 스며들었다.
+    효과음: works/효과음/magic/마법_돌_울림.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [23] 화자 타입: DIRECTIVE
     담당 플레이어: 말리스
     대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 뒤틀린 육신이 일어섰다. 그 모습은 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>였다. 얼굴만은 <span class="character-malice">말리스</span> 그대로였다.
 
-[24] 화자 타입: PLAYER
-    화자: 엘드리치
+[24] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 내가 했다. <span class="character-malice">말리스</span>, 네가 만든 덫은 아주 쓸 만했다.
 
@@ -355,8 +363,9 @@ EndingID : 36aa992b-8183-4327-ad3f-eb9829997f20
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
     대사: 스승님…? 스스로 목숨을 끊으셨단 말입니까? 왜 그런 짓을…
 
-[26] 화자 타입: PLAYER
-    화자: 엘드리치
+[26] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 새 몸이 필요했다. 너희가 서로 죽이기를 기다리고 있었지.
 
@@ -368,6 +377,7 @@ EndingID : 36aa992b-8183-4327-ad3f-eb9829997f20
 [28] 화자 타입: DIRECTIVE
     담당 플레이어: 엘란트라
     대사: <span class="character-gorehoof">고어후프</span>가 도끼를 치켜들고 달려들었다. 하지만 <span class="character-malice">말리스</span>의 얼굴을 보는 순간 손이 멈췄다. 마신의 손끝에서 불길이 뿜어져 나와 그를 덮쳤다.
+    효과음: works/효과음/magic/마법_불길.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [29] 화자 타입: PLAYER
     화자: 고어후프
@@ -383,8 +393,9 @@ EndingID : 36aa992b-8183-4327-ad3f-eb9829997f20
     화자 표시 HTML: <span class="character-elantra">엘란트라</span>
     대사: <span class="character-malice">말리스</span>는 마법을 쓰지 못했습니다. 그런데 어떻게…
 
-[32] 화자 타입: PLAYER
-    화자: 엘드리치
+[32] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 이 여자는 골든 서클에서 가장 뛰어난 마법사였다. 마력만 빼앗겼을 뿐이지.
 
@@ -401,8 +412,9 @@ EndingID : 36aa992b-8183-4327-ad3f-eb9829997f20
     담당 플레이어: 스컬크러셔
     대사: <span class="character-slither">슬리더</span>의 발밑에서 바위가 솟구쳤다. 그는 튕겨 나가 다시 일어나지 못했다. 마신이 <span class="character-balrog">발로그</span>에게 다가섰다.
 
-[36] 화자 타입: PLAYER
-    화자: 엘드리치
+[36] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: <span class="character-balrog">발로그</span>, 너는 살인 트랩인 줄 알고 있었지. 네가 단검을 매다는 모습을 내가 다 보았다.
 
@@ -424,8 +436,9 @@ EndingID : 36aa992b-8183-4327-ad3f-eb9829997f20
     담당 플레이어: 말리스
     대사: <span class="character-skullcrusher">스컬크러셔</span>마저 쓰러지며, 마신의 승리가 확정되었다.
 
-[41] 화자 타입: PLAYER
-    화자: 엘드리치
+[41] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: <span class="character-malice">말리스</span>의 지식과 내 마력이 하나가 되었다. 이제 이 우주에 나를 막을 자는 없다.
 
@@ -449,7 +462,7 @@ EndingID : 0e4f9887-aacc-4487-83fb-d8aee2d570d6
 
 화자 역할:
     - 스컬크러셔 (수장): PLAYER
-    - 엘드리치 (현자): PLAYER
+    - 엘드리치 (현자): 마신으로 깨어난 뒤의 대사만 읽음(NPC "다크 시리어스"의 담당)
     - 말리스 (참모장): PLAYER
     - 발로그 (특공대장): PLAYER
     - 고어후프 (선봉장): PLAYER
@@ -523,6 +536,7 @@ EndingID : 0e4f9887-aacc-4487-83fb-d8aee2d570d6
 [14] 화자 타입: DIRECTIVE
     담당 플레이어: 엘란트라
     대사: <span class="character-skullcrusher">스컬크러셔</span>의 대검과 <span class="character-gorehoof">고어후프</span>의 도끼가 동시에 떨어졌다.
+    효과음: works/효과음/weapon/무기_대검_도끼_내리침.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [15] 화자 타입: PLAYER
     화자: 슬리더
@@ -551,13 +565,15 @@ EndingID : 0e4f9887-aacc-4487-83fb-d8aee2d570d6
 [20] 화자 타입: DIRECTIVE
     담당 플레이어: 슬리더
     대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-slither">슬리더</span>의 시신으로 스며들었다.
+    효과음: works/효과음/magic/마법_돌_울림.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [21] 화자 타입: DIRECTIVE
     담당 플레이어: 말리스
     대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 뒤틀린 육신이 일어섰다. 그 모습은 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>였다.
 
-[22] 화자 타입: PLAYER
-    화자: 엘드리치
+[22] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 가볍고 빠르구나. <span class="character-slither">슬리더</span>, 이 몸이 마음에 든다.
 
@@ -621,8 +637,9 @@ EndingID : 0e4f9887-aacc-4487-83fb-d8aee2d570d6
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
     대사: 스승님, 10년 전 저를 살려 주신 것도 이날을 위해서였습니까.
 
-[36] 화자 타입: PLAYER
-    화자: 엘드리치
+[36] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 물론이다. 너만큼 쓸모 있는 제자도 없었지.
 
@@ -630,8 +647,9 @@ EndingID : 0e4f9887-aacc-4487-83fb-d8aee2d570d6
     담당 플레이어: 스컬크러셔
     대사: <span class="character-skullcrusher">스컬크러셔</span>마저 쓰러지며, 마신의 승리가 확정되었다.
 
-[38] 화자 타입: PLAYER
-    화자: 엘드리치
+[38] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 이 몸이라면 어디든 갈 수 있다. 이제 이 우주에 나를 피할 곳은 없다.
 
@@ -655,7 +673,7 @@ EndingID : 27a81bf4-0c24-4f4d-ba11-d444850dcfae
 
 화자 역할:
     - 스컬크러셔 (수장): PLAYER
-    - 엘드리치 (현자): PLAYER
+    - 엘드리치 (현자): 마신으로 깨어난 뒤의 대사만 읽음(NPC "다크 시리어스"의 담당)
     - 말리스 (참모장): PLAYER
     - 발로그 (특공대장): PLAYER
     - 고어후프 (선봉장): PLAYER
@@ -716,6 +734,7 @@ EndingID : 27a81bf4-0c24-4f4d-ba11-d444850dcfae
 [11] 화자 타입: DIRECTIVE
     담당 플레이어: 엘란트라
     대사: <span class="character-gorehoof">고어후프</span>가 도끼를 움켜쥐었다. 하지만 앞에 선 동료들의 얼굴을 둘러보고는 도끼를 바닥에 내려놓았다.
+    효과음: works/효과음/weapon/무기_도끼_내려놓기.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [12] 화자 타입: PLAYER
     화자: 고어후프
@@ -753,13 +772,15 @@ EndingID : 27a81bf4-0c24-4f4d-ba11-d444850dcfae
 [19] 화자 타입: DIRECTIVE
     담당 플레이어: 고어후프
     대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-gorehoof">고어후프</span>의 시신으로 스며들었다.
+    효과음: works/효과음/magic/마법_돌_울림.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [20] 화자 타입: DIRECTIVE
     담당 플레이어: 스컬크러셔
     대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 뒤틀린 육신이 일어섰다. 그 모습은 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>였다.
 
-[21] 화자 타입: PLAYER
-    화자: 엘드리치
+[21] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 힘이 끓어넘치는구나. 이런 몸을 충견으로만 부렸다면 아까울 뻔했군.
 
@@ -785,6 +806,7 @@ EndingID : 27a81bf4-0c24-4f4d-ba11-d444850dcfae
 [26] 화자 타입: DIRECTIVE
     담당 플레이어: 말리스
     대사: <span class="character-elantra">엘란트라</span>가 방패를 들고 앞을 막아섰다. 마신이 도끼를 내리찍었다. 방패가 두 조각으로 갈라졌다.
+    효과음: works/효과음/weapon/무기_방패_투구_깨짐.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [27] 화자 타입: PLAYER
     화자: 엘란트라
@@ -818,8 +840,9 @@ EndingID : 27a81bf4-0c24-4f4d-ba11-d444850dcfae
     화자 표시 HTML: <span class="character-malice">말리스</span>
     대사: <span class="character-gorehoof">고어후프</span>, 저예요. 제 목소리 들리죠? 대답 좀 해 봐요!
 
-[34] 화자 타입: PLAYER
-    화자: 엘드리치
+[34] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 너희 손으로 죽인 놈이 대답할 리가 있나.
 
@@ -832,8 +855,9 @@ EndingID : 27a81bf4-0c24-4f4d-ba11-d444850dcfae
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
     대사: 저 충직한 녀석을 의심하게 만든 것도 스승님이었습니까.
 
-[37] 화자 타입: PLAYER
-    화자: 엘드리치
+[37] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 의심한 것은 너희다. 나는 기다리기만 했지.
 
@@ -841,8 +865,9 @@ EndingID : 27a81bf4-0c24-4f4d-ba11-d444850dcfae
     담당 플레이어: 스컬크러셔
     대사: <span class="character-skullcrusher">스컬크러셔</span>마저 쓰러지며, 마신의 승리가 확정되었다.
 
-[39] 화자 타입: PLAYER
-    화자: 엘드리치
+[39] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 이 힘이면 충분하다. 이제 온 우주가 내 발밑에 엎드릴 것이다.
 
@@ -866,7 +891,7 @@ EndingID : f020addd-7fa3-46e1-9abd-12c04d57f6c0
 
 화자 역할:
     - 스컬크러셔 (수장): PLAYER
-    - 엘드리치 (현자): PLAYER
+    - 엘드리치 (현자): 마신으로 깨어난 뒤의 대사만 읽음(NPC "다크 시리어스"의 담당)
     - 말리스 (참모장): PLAYER
     - 발로그 (특공대장): PLAYER
     - 고어후프 (선봉장): PLAYER
@@ -917,6 +942,7 @@ EndingID : f020addd-7fa3-46e1-9abd-12c04d57f6c0
 [9] 화자 타입: DIRECTIVE
     담당 플레이어: 고어후프
     대사: 처형이 결정되었다. <span class="character-balrog">발로그</span>가 날개를 펼치고 솟구쳤다. 높은 창문 너머로 밤하늘이 보였다.
+    효과음: works/효과음/wing/날개_펼치고_솟구침.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [10] 화자 타입: PLAYER
     화자: 발로그
@@ -968,13 +994,15 @@ EndingID : f020addd-7fa3-46e1-9abd-12c04d57f6c0
 [20] 화자 타입: DIRECTIVE
     담당 플레이어: 발로그
     대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-balrog">발로그</span>의 시신으로 스며들었다.
+    효과음: works/효과음/magic/마법_돌_울림.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [21] 화자 타입: DIRECTIVE
     담당 플레이어: 말리스
     대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 찢어진 날개가 다시 펼쳐졌다. 그 모습은 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>였다.
 
-[22] 화자 타입: PLAYER
-    화자: 엘드리치
+[22] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 풀려났다고? 착각하지 마라, <span class="character-balrog">발로그</span>. 네 몸은 영원히 내 것이다.
 
@@ -1044,8 +1072,9 @@ EndingID : f020addd-7fa3-46e1-9abd-12c04d57f6c0
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
     대사: <span class="character-balrog">발로그</span>를 저에게 데려온 것도 스승님이셨지요. 그때부터 이럴 작정이었습니까.
 
-[37] 화자 타입: PLAYER
-    화자: 엘드리치
+[37] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 누구의 몸이든 상관없었다. 너희 중 하나는 죽을 테니까.
 
@@ -1053,8 +1082,9 @@ EndingID : f020addd-7fa3-46e1-9abd-12c04d57f6c0
     담당 플레이어: 스컬크러셔
     대사: <span class="character-skullcrusher">스컬크러셔</span>마저 쓰러지며, 마신의 승리가 확정되었다.
 
-[39] 화자 타입: PLAYER
-    화자: 엘드리치
+[39] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 온 우주의 하늘이 내 것이다. 이제 누구도 나에게서 달아날 수 없다.
 
@@ -1078,7 +1108,7 @@ EndingID : 4bc626f2-157d-40fa-8eea-f71ba72ed0c8
 
 화자 역할:
     - 스컬크러셔 (수장): PLAYER
-    - 엘드리치 (현자): PLAYER
+    - 엘드리치 (현자): 마신으로 깨어난 뒤의 대사만 읽음(NPC "다크 시리어스"의 담당)
     - 말리스 (참모장): PLAYER
     - 발로그 (특공대장): PLAYER
     - 고어후프 (선봉장): PLAYER
@@ -1156,6 +1186,7 @@ EndingID : 4bc626f2-157d-40fa-8eea-f71ba72ed0c8
 [15] 화자 타입: DIRECTIVE
     담당 플레이어: 슬리더
     대사: <span class="character-elantra">엘란트라</span>가 창을 놓치고 쓰러졌다.
+    효과음: works/효과음/weapon/무기_창_떨어짐.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [16] 화자 타입: PLAYER
     화자: 고어후프
@@ -1175,13 +1206,15 @@ EndingID : 4bc626f2-157d-40fa-8eea-f71ba72ed0c8
 [19] 화자 타입: DIRECTIVE
     담당 플레이어: 스컬크러셔
     대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-elantra">엘란트라</span>의 시신으로 스며들었다.
+    효과음: works/효과음/magic/마법_돌_울림.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [20] 화자 타입: DIRECTIVE
     담당 플레이어: 말리스
     대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 뒤틀린 육신이 일어나 창을 집어 들었다. 그 모습은 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>였다.
 
-[21] 화자 타입: PLAYER
-    화자: 엘드리치
+[21] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: <span class="character-elantra">엘란트라</span>가 아는 것이 전부 보이는구나. 너희가 어떻게 싸우는지도 훤히 알겠다.
 
@@ -1222,8 +1255,9 @@ EndingID : 4bc626f2-157d-40fa-8eea-f71ba72ed0c8
     화자 표시 HTML: <span class="character-malice">말리스</span>
     대사: <span class="character-gorehoof">고어후프</span>, 왼쪽을 막으세요! 수장님은…
 
-[30] 화자 타입: PLAYER
-    화자: 엘드리치
+[30] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 오른쪽으로 돌아가라고 할 셈이지? 늦었다.
 
@@ -1254,8 +1288,9 @@ EndingID : 4bc626f2-157d-40fa-8eea-f71ba72ed0c8
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
     대사: 스승님, 저도 처음부터 장기 말이었습니까.
 
-[37] 화자 타입: PLAYER
-    화자: 엘드리치
+[37] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 가장 오래 공들인 말이었지.
 
@@ -1263,8 +1298,9 @@ EndingID : 4bc626f2-157d-40fa-8eea-f71ba72ed0c8
     담당 플레이어: 스컬크러셔
     대사: <span class="character-skullcrusher">스컬크러셔</span>마저 쓰러지며, 마신의 승리가 확정되었다.
 
-[39] 화자 타입: PLAYER
-    화자: 엘드리치
+[39] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 너희가 어떻게 움직일지 처음부터 다 알고 있었다. 이제 온 우주가 내 뜻대로 움직일 것이다.
 
@@ -1288,7 +1324,7 @@ EndingID : 30952cb8-4156-4f82-b647-c99aaa3124c0
 
 화자 역할:
     - 스컬크러셔 (수장): PLAYER
-    - 엘드리치 (현자): PLAYER
+    - 엘드리치 (현자): 마신으로 깨어난 뒤의 대사만 읽음(NPC "다크 시리어스"의 담당)
     - 말리스 (참모장): PLAYER
     - 발로그 (특공대장): PLAYER
     - 고어후프 (선봉장): PLAYER
@@ -1334,6 +1370,7 @@ EndingID : 30952cb8-4156-4f82-b647-c99aaa3124c0
 [8] 화자 타입: DIRECTIVE
     담당 플레이어: 말리스
     대사: 아무도 그 말을 믿지 않았다. 처형이 결정되자 <span class="character-skullcrusher">스컬크러셔</span>가 대검을 뽑아 들었다.
+    효과음: works/바스타즈 오브 더 유니버스/audios/효과음/대검_뽑기.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [9] 화자 타입: PLAYER
     화자: 스컬크러셔
@@ -1403,13 +1440,15 @@ EndingID : 30952cb8-4156-4f82-b647-c99aaa3124c0
 [23] 화자 타입: DIRECTIVE
     담당 플레이어: 스컬크러셔
     대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-skullcrusher">스컬크러셔</span>의 시신으로 스며들었다.
+    효과음: works/효과음/magic/마법_돌_울림.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [24] 화자 타입: DIRECTIVE
     담당 플레이어: 말리스
     대사: 금이 간 투구 틈새로 안광이 번뜩였다. <span class="character-eldritch">엘드리치</span>의 영혼이 <span class="character-skullcrusher">스컬크러셔</span>의 몸을 차지했다. 그 모습은 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>였다.
 
-[25] 화자 타입: PLAYER
-    화자: 엘드리치
+[25] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: <span class="character-solite">류크</span>, 10년을 공들여 키운 보람이 있구나. 이 몸은 내가 잘 쓰마.
 
@@ -1448,14 +1487,16 @@ EndingID : 30952cb8-4156-4f82-b647-c99aaa3124c0
 [33] 화자 타입: DIRECTIVE
     담당 플레이어: 스컬크러셔
     대사: <span class="character-balrog">발로그</span>가 마신의 가슴에 손을 대고 마력을 터뜨렸다. 갑옷이 부서지며 가슴이 드러났다.
+    효과음: works/효과음/magic/마법_마력_폭발.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [34] 화자 타입: PLAYER
     화자: 발로그
     화자 표시 HTML: <span class="character-balrog">발로그</span>
     대사: 계약은 끝났다. 이제 네 명령은 듣지 않는다.
 
-[35] 화자 타입: PLAYER
-    화자: 엘드리치
+[35] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 하수인 주제에 감히…!
 
@@ -1468,14 +1509,16 @@ EndingID : 30952cb8-4156-4f82-b647-c99aaa3124c0
     화자 표시 HTML: <span class="character-slither">슬리더</span>
     대사: 이번에는 정말로 죽어라, <span class="character-eldritch">엘드리치</span>.
 
-[38] 화자 타입: PLAYER
-    화자: 엘드리치
+[38] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 이럴 수가… 내 손으로 모은 놈들에게, 내가 당하다니…
 
 [39] 화자 타입: DIRECTIVE
     담당 플레이어: 엘란트라
     대사: 마신의 거구가 보랏빛 파동을 뿜으며 잿더미로 허물어졌다. 왕좌의 방에는 거친 숨소리만 들렸다.
+    효과음: works/효과음/magic/마법_재로_흩어짐.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [40] 화자 타입: PLAYER
     화자: 고어후프
@@ -1521,7 +1564,7 @@ EndingID : 57580a4b-31dd-4d85-9376-ccb374a44c69
 
 화자 역할:
     - 스컬크러셔 (수장): PLAYER
-    - 엘드리치 (현자): PLAYER
+    - 엘드리치 (현자): 마신으로 깨어난 뒤의 대사만 읽음(NPC "다크 시리어스"의 담당)
     - 말리스 (참모장): PLAYER
     - 발로그 (특공대장): PLAYER
     - 고어후프 (선봉장): PLAYER
@@ -1595,6 +1638,7 @@ EndingID : 57580a4b-31dd-4d85-9376-ccb374a44c69
 [14] 화자 타입: DIRECTIVE
     담당 플레이어: 엘란트라
     대사: <span class="character-skullcrusher">스컬크러셔</span>의 대검과 <span class="character-gorehoof">고어후프</span>의 도끼가 동시에 떨어졌다.
+    효과음: works/효과음/weapon/무기_대검_도끼_내리침.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [15] 화자 타입: PLAYER
     화자: 슬리더
@@ -1623,13 +1667,15 @@ EndingID : 57580a4b-31dd-4d85-9376-ccb374a44c69
 [20] 화자 타입: DIRECTIVE
     담당 플레이어: 슬리더
     대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-slither">슬리더</span>의 시신으로 스며들었다.
+    효과음: works/효과음/magic/마법_돌_울림.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [21] 화자 타입: DIRECTIVE
     담당 플레이어: 말리스
     대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 뒤틀린 육신이 일어섰다. 그 모습은 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>였다.
 
-[22] 화자 타입: PLAYER
-    화자: 엘드리치
+[22] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 가볍고 빠르구나. <span class="character-slither">슬리더</span>, 이 몸이 마음에 든다.
 
@@ -1673,6 +1719,7 @@ EndingID : 57580a4b-31dd-4d85-9376-ccb374a44c69
 [31] 화자 타입: DIRECTIVE
     담당 플레이어: 엘란트라
     대사: 마신이 다시 천장으로 솟구쳤다. <span class="character-balrog">발로그</span>가 그 앞을 막고 마력을 터뜨렸다.
+    효과음: works/효과음/magic/마법_마력_폭발.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [32] 화자 타입: PLAYER
     화자: 발로그
@@ -1683,8 +1730,9 @@ EndingID : 57580a4b-31dd-4d85-9376-ccb374a44c69
     담당 플레이어: 슬리더
     대사: 마신이 바닥에 처박혔다. <span class="character-skullcrusher">스컬크러셔</span>가 그 앞에 섰다. 대검을 쥔 그의 손이 떨렸다.
 
-[34] 화자 타입: PLAYER
-    화자: 엘드리치
+[34] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 제자가 스승을 벨 셈이냐.
 
@@ -1697,14 +1745,16 @@ EndingID : 57580a4b-31dd-4d85-9376-ccb374a44c69
     담당 플레이어: 말리스
     대사: <span class="character-skullcrusher">스컬크러셔</span>의 대검이 마신의 가슴을 갈랐다.
 
-[37] 화자 타입: PLAYER
-    화자: 엘드리치
+[37] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 이렇게 빠른 몸으로도… 달아날 곳이 없다니…
 
 [38] 화자 타입: DIRECTIVE
     담당 플레이어: 스컬크러셔
     대사: 마신의 몸이 잿더미로 허물어졌다. 왕좌의 방에는 거친 숨소리만 들렸다.
+    효과음: works/효과음/magic/마법_재로_흩어짐.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [39] 화자 타입: PLAYER
     화자: 엘란트라
@@ -1751,7 +1801,7 @@ EndingID : 9c367959-a6f6-49bd-aac2-d0b5649fa7d9
 
 화자 역할:
     - 스컬크러셔 (수장): PLAYER
-    - 엘드리치 (현자): PLAYER
+    - 엘드리치 (현자): 마신으로 깨어난 뒤의 대사만 읽음(NPC "다크 시리어스"의 담당)
     - 말리스 (참모장): PLAYER
     - 발로그 (특공대장): PLAYER
     - 고어후프 (선봉장): PLAYER
@@ -1812,6 +1862,7 @@ EndingID : 9c367959-a6f6-49bd-aac2-d0b5649fa7d9
 [11] 화자 타입: DIRECTIVE
     담당 플레이어: 엘란트라
     대사: <span class="character-gorehoof">고어후프</span>가 도끼를 움켜쥐었다. 하지만 앞에 선 동료들의 얼굴을 둘러보고는 도끼를 바닥에 내려놓았다.
+    효과음: works/효과음/weapon/무기_도끼_내려놓기.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [12] 화자 타입: PLAYER
     화자: 고어후프
@@ -1849,13 +1900,15 @@ EndingID : 9c367959-a6f6-49bd-aac2-d0b5649fa7d9
 [19] 화자 타입: DIRECTIVE
     담당 플레이어: 고어후프
     대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-gorehoof">고어후프</span>의 시신으로 스며들었다.
+    효과음: works/효과음/magic/마법_돌_울림.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [20] 화자 타입: DIRECTIVE
     담당 플레이어: 스컬크러셔
     대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 뒤틀린 육신이 일어섰다. 그 모습은 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>였다.
 
-[21] 화자 타입: PLAYER
-    화자: 엘드리치
+[21] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 힘이 끓어넘치는구나. 이런 몸을 충견으로만 부렸다면 아까울 뻔했군.
 
@@ -1900,8 +1953,9 @@ EndingID : 9c367959-a6f6-49bd-aac2-d0b5649fa7d9
     담당 플레이어: 엘란트라
     대사: 내려오던 도끼가 <span class="character-malice">말리스</span>의 머리 바로 위에서 멈췄다. 도끼를 쥔 손이 떨리고 있었다.
 
-[31] 화자 타입: PLAYER
-    화자: 엘드리치
+[31] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 이 몸이… 왜 말을 듣지 않는 거냐!
 
@@ -1913,6 +1967,7 @@ EndingID : 9c367959-a6f6-49bd-aac2-d0b5649fa7d9
 [33] 화자 타입: DIRECTIVE
     담당 플레이어: 슬리더
     대사: <span class="character-balrog">발로그</span>가 마신의 가슴에 손을 대고 마력을 터뜨렸다. 마신이 도끼를 떨어뜨렸다.
+    효과음: works/효과음/magic/마법_마력_폭발.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [34] 화자 타입: PLAYER
     화자: 발로그
@@ -1928,14 +1983,16 @@ EndingID : 9c367959-a6f6-49bd-aac2-d0b5649fa7d9
     담당 플레이어: 발로그
     대사: <span class="character-skullcrusher">스컬크러셔</span>의 대검이 마신의 가슴을 갈랐다.
 
-[37] 화자 타입: PLAYER
-    화자: 엘드리치
+[37] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 짐승 한 마리의 마음 때문에… 내가 지다니…
 
 [38] 화자 타입: DIRECTIVE
     담당 플레이어: 스컬크러셔
     대사: 마신의 몸이 잿더미로 허물어졌다. 그 자리에는 <span class="character-gorehoof">고어후프</span>의 도끼만 놓여 있었다.
+    효과음: works/효과음/magic/마법_재로_흩어짐.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [39] 화자 타입: PLAYER
     화자: 엘란트라
@@ -1981,7 +2038,7 @@ EndingID : d30fdce6-1a40-43a7-a009-67b0a44d476e
 
 화자 역할:
     - 스컬크러셔 (수장): PLAYER
-    - 엘드리치 (현자): PLAYER
+    - 엘드리치 (현자): 마신으로 깨어난 뒤의 대사만 읽음(NPC "다크 시리어스"의 담당)
     - 말리스 (참모장): PLAYER
     - 발로그 (특공대장): PLAYER
     - 고어후프 (선봉장): PLAYER
@@ -2032,6 +2089,7 @@ EndingID : d30fdce6-1a40-43a7-a009-67b0a44d476e
 [9] 화자 타입: DIRECTIVE
     담당 플레이어: 고어후프
     대사: 처형이 결정되었다. <span class="character-balrog">발로그</span>가 날개를 펼치고 솟구쳤다. 높은 창문 너머로 밤하늘이 보였다.
+    효과음: works/효과음/wing/날개_펼치고_솟구침.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [10] 화자 타입: PLAYER
     화자: 발로그
@@ -2083,13 +2141,15 @@ EndingID : d30fdce6-1a40-43a7-a009-67b0a44d476e
 [20] 화자 타입: DIRECTIVE
     담당 플레이어: 발로그
     대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-balrog">발로그</span>의 시신으로 스며들었다.
+    효과음: works/효과음/magic/마법_돌_울림.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [21] 화자 타입: DIRECTIVE
     담당 플레이어: 말리스
     대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 찢어진 날개가 다시 펼쳐졌다. 그 모습은 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>였다.
 
-[22] 화자 타입: PLAYER
-    화자: 엘드리치
+[22] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 풀려났다고? 착각하지 마라, <span class="character-balrog">발로그</span>. 네 몸은 영원히 내 것이다.
 
@@ -2124,14 +2184,16 @@ EndingID : d30fdce6-1a40-43a7-a009-67b0a44d476e
 [29] 화자 타입: DIRECTIVE
     담당 플레이어: 발로그
     대사: 마신이 바닥에 떨어졌다. <span class="character-gorehoof">고어후프</span>가 도끼로 마신의 다리를 내리찍었다.
+    효과음: works/효과음/impact/충격_쿵.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [30] 화자 타입: PLAYER
     화자: 고어후프
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
     대사: 이제 아무 데도 못 간다! <span class="character-balrog">발로그</span>의 몸을 내놔라!
 
-[31] 화자 타입: PLAYER
-    화자: 엘드리치
+[31] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 이놈은 내 종이다! 죽어서도 내 종이란 말이다!
 
@@ -2156,6 +2218,7 @@ EndingID : d30fdce6-1a40-43a7-a009-67b0a44d476e
 [36] 화자 타입: DIRECTIVE
     담당 플레이어: 슬리더
     대사: 대검이 마신의 가슴을 꿰뚫었다. 마신의 몸이 잿더미로 허물어졌다. 깨진 창문으로 바람이 불어왔다. 재가 밤하늘로 날아올랐다.
+    효과음: works/효과음/magic/마법_재로_흩어짐.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [37] 화자 타입: PLAYER
     화자: 고어후프
@@ -2206,7 +2269,7 @@ EndingID : e5b25c5e-c3e5-4f80-932f-2182f91f32cf
 
 화자 역할:
     - 스컬크러셔 (수장): PLAYER
-    - 엘드리치 (현자): PLAYER
+    - 엘드리치 (현자): 마신으로 깨어난 뒤의 대사만 읽음(NPC "다크 시리어스"의 담당)
     - 말리스 (참모장): PLAYER
     - 발로그 (특공대장): PLAYER
     - 고어후프 (선봉장): PLAYER
@@ -2284,6 +2347,7 @@ EndingID : e5b25c5e-c3e5-4f80-932f-2182f91f32cf
 [15] 화자 타입: DIRECTIVE
     담당 플레이어: 슬리더
     대사: <span class="character-elantra">엘란트라</span>가 창을 놓치고 쓰러졌다.
+    효과음: works/효과음/weapon/무기_창_떨어짐.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [16] 화자 타입: PLAYER
     화자: 고어후프
@@ -2303,13 +2367,15 @@ EndingID : e5b25c5e-c3e5-4f80-932f-2182f91f32cf
 [19] 화자 타입: DIRECTIVE
     담당 플레이어: 스컬크러셔
     대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-elantra">엘란트라</span>의 시신으로 스며들었다.
+    효과음: works/효과음/magic/마법_돌_울림.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [20] 화자 타입: DIRECTIVE
     담당 플레이어: 말리스
     대사: 시신에 <span class="character-eldritch">엘드리치</span>의 영혼이 깃들었다. 뒤틀린 육신이 일어나 창을 집어 들었다. 그 모습은 30년 전 사라진 마신, <span class="mystery">다크 시리어스</span>였다.
 
-[21] 화자 타입: PLAYER
-    화자: 엘드리치
+[21] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: <span class="character-elantra">엘란트라</span>가 아는 것이 전부 보이는구나. 너희가 어떻게 싸우는지도 훤히 알겠다.
 
@@ -2346,8 +2412,9 @@ EndingID : e5b25c5e-c3e5-4f80-932f-2182f91f32cf
     담당 플레이어: 엘란트라
     대사: 늘 뒤를 노리던 <span class="character-slither">슬리더</span>가 정면으로 뛰어들었다. 마신의 창이 처음으로 허공을 갈랐다.
 
-[29] 화자 타입: PLAYER
-    화자: 엘드리치
+[29] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: <span class="character-slither">슬리더</span>가 정면으로? 이건… <span class="character-elantra">엘란트라</span>도 모르는 일이다!
 
@@ -2368,6 +2435,7 @@ EndingID : e5b25c5e-c3e5-4f80-932f-2182f91f32cf
 [33] 화자 타입: DIRECTIVE
     담당 플레이어: 슬리더
     대사: <span class="character-balrog">발로그</span>가 마력을 터뜨려 마신을 무릎 꿇렸다. <span class="character-skullcrusher">스컬크러셔</span>가 대검을 들고 다가섰다.
+    효과음: works/효과음/magic/마법_마력_폭발.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [34] 화자 타입: PLAYER
     화자: 스컬크러셔
@@ -2378,14 +2446,16 @@ EndingID : e5b25c5e-c3e5-4f80-932f-2182f91f32cf
     담당 플레이어: 고어후프
     대사: <span class="character-skullcrusher">스컬크러셔</span>의 대검이 마신의 가슴을 갈랐다.
 
-[36] 화자 타입: PLAYER
-    화자: 엘드리치
+[36] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 모든 수를… 다 알고 있었는데…
 
 [37] 화자 타입: DIRECTIVE
     담당 플레이어: 스컬크러셔
     대사: 마신의 몸이 잿더미로 허물어졌다. <span class="character-gorehoof">고어후프</span>가 부러진 창을 주워 들었다.
+    효과음: works/효과음/magic/마법_재로_흩어짐.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [38] 화자 타입: PLAYER
     화자: 고어후프
@@ -2436,7 +2506,7 @@ EndingID : ec68b124-b8b3-4058-b159-134c032d178f
 
 화자 역할:
     - 스컬크러셔 (수장): PLAYER
-    - 엘드리치 (현자): PLAYER
+    - 엘드리치 (현자): 마신으로 깨어난 뒤의 대사만 읽음(NPC "다크 시리어스"의 담당)
     - 말리스 (참모장): PLAYER
     - 발로그 (특공대장): PLAYER
     - 고어후프 (선봉장): PLAYER
@@ -2496,6 +2566,7 @@ EndingID : ec68b124-b8b3-4058-b159-134c032d178f
 [11] 화자 타입: DIRECTIVE
     담당 플레이어: 고어후프
     대사: <span class="character-skullcrusher">스컬크러셔</span>는 잠시 대답하지 못했다. 이윽고 그가 대검을 뽑았다.
+    효과음: works/바스타즈 오브 더 유니버스/audios/효과음/대검_뽑기.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [12] 화자 타입: PLAYER
     화자: 스컬크러셔
@@ -2547,13 +2618,15 @@ EndingID : ec68b124-b8b3-4058-b159-134c032d178f
 [22] 화자 타입: DIRECTIVE
     담당 플레이어: 엘드리치
     대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 어두운 기운이 <span class="character-malice">말리스</span>의 시신으로 스며들었다.
+    효과음: works/효과음/magic/마법_돌_울림.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [23] 화자 타입: DIRECTIVE
     담당 플레이어: 말리스
     대사: <span class="character-malice">말리스</span>의 몸이 일어섰다. 마신 <span class="mystery">다크 시리어스</span>의 형상이 그 몸을 덮었다. 하지만 형상은 연기처럼 자꾸 흩어졌다.
 
-[24] 화자 타입: PLAYER
-    화자: 엘드리치
+[24] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 내가 했다. 새 몸이 필요했거든. 그런데 하필 이 몸이라니… 마력이 자꾸 새어 나가는군.
 
@@ -2575,6 +2648,7 @@ EndingID : ec68b124-b8b3-4058-b159-134c032d178f
 [28] 화자 타입: DIRECTIVE
     담당 플레이어: 엘란트라
     대사: <span class="character-gorehoof">고어후프</span>가 도끼를 치켜들고 달려들었다. 하지만 <span class="character-malice">말리스</span>의 얼굴을 보는 순간 손이 멈췄다. 마신의 손끝에서 불길이 뿜어져 나왔다.
+    효과음: works/효과음/magic/마법_불길.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [29] 화자 타입: DIRECTIVE
     담당 플레이어: 고어후프
@@ -2590,8 +2664,9 @@ EndingID : ec68b124-b8b3-4058-b159-134c032d178f
     화자 표시 HTML: <span class="character-gorehoof">고어후프</span>
     대사: 알고 있다… 나도 알고 있어!
 
-[32] 화자 타입: PLAYER
-    화자: 엘드리치
+[32] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 너희끼리 감싸 줄 때가 아닐 텐데. <span class="character-balrog">발로그</span>는 살인 트랩인 줄 알고도 그것을 설치했다.
 
@@ -2617,6 +2692,7 @@ EndingID : ec68b124-b8b3-4058-b159-134c032d178f
 [37] 화자 타입: DIRECTIVE
     담당 플레이어: 슬리더
     대사: <span class="character-balrog">발로그</span>가 날아올라 마력을 터뜨렸다. 마신의 형상이 크게 흔들렸다. <span class="character-elantra">엘란트라</span>의 창과 <span class="character-slither">슬리더</span>의 단검이 동시에 꽂혔다. <span class="character-gorehoof">고어후프</span>의 도끼가 마신을 무릎 꿇렸다.
+    효과음: works/효과음/magic/마법_마력_폭발.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [38] 화자 타입: PLAYER
     화자: 고어후프
@@ -2627,8 +2703,9 @@ EndingID : ec68b124-b8b3-4058-b159-134c032d178f
     담당 플레이어: 스컬크러셔
     대사: <span class="character-skullcrusher">스컬크러셔</span>의 대검이 마신의 형상을 둘로 갈랐다.
 
-[40] 화자 타입: PLAYER
-    화자: 엘드리치
+[40] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 서로 죽이려 들던 놈들이… 어째서…
 
@@ -2681,7 +2758,7 @@ EndingID : 80b95bc2-3e55-463c-af87-354118714861
 
 화자 역할:
     - 스컬크러셔 (수장): PLAYER
-    - 엘드리치 (현자): PLAYER
+    - 엘드리치 (현자): 마신으로 깨어난 뒤의 대사만 읽음(NPC "다크 시리어스"의 담당)
     - 말리스 (참모장): PLAYER
     - 발로그 (특공대장): PLAYER
     - 고어후프 (선봉장): PLAYER
@@ -2761,9 +2838,11 @@ EndingID : 80b95bc2-3e55-463c-af87-354118714861
 [15] 화자 타입: DIRECTIVE
     담당 플레이어: 엘란트라
     대사: 그때 성채 곳곳에서 <span class="emphasis">영혼석</span>이 빛나기 시작했다. 생전 <span class="character-eldritch">엘드리치</span>가 준비해 둔 부활 의식이었다. 하지만 처형된 사람이 없었다. 어두운 기운은 방 안을 맴돌다가 구석에 쓰러져 있던 서기관의 시신으로 스며들었다.
+    효과음: works/효과음/magic/마법_돌_울림.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
-[16] 화자 타입: PLAYER
-    화자: 엘드리치
+[16] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 아무도 죽이지 않았다고? 고작 서기관의 몸으로 깨어나게 될 줄이야…
 
@@ -2776,14 +2855,16 @@ EndingID : 80b95bc2-3e55-463c-af87-354118714861
     화자 표시 HTML: <span class="character-skullcrusher">스컬크러셔</span>
     대사: 스승님, 10년 동안 저희를 속이신 겁니까.
 
-[19] 화자 타입: PLAYER
-    화자: 엘드리치
+[19] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 속인 것은 너도 마찬가지다, <span class="character-solite">류크</span>.
 
 [20] 화자 타입: DIRECTIVE
     담당 플레이어: 슬리더
     대사: 마신이 팔을 휘둘렀다. <span class="character-skullcrusher">스컬크러셔</span>가 대검으로 막아 냈지만 투구가 부서졌다. 은발의 얼굴이 드러났다.
+    효과음: works/효과음/weapon/무기_방패_투구_깨짐.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [21] 화자 타입: PLAYER
     화자: 고어후프
@@ -2803,6 +2884,7 @@ EndingID : 80b95bc2-3e55-463c-af87-354118714861
 [24] 화자 타입: DIRECTIVE
     담당 플레이어: 스컬크러셔
     대사: 마신이 <span class="character-malice">말리스</span>에게 달려들었다. <span class="character-gorehoof">고어후프</span>가 도끼를 들고 앞을 막아섰다. 두 거구가 부딪치자 바닥이 움푹 꺼졌다.
+    효과음: works/효과음/impact/충격_쿵.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [25] 화자 타입: PLAYER
     화자: 고어후프
@@ -2827,13 +2909,15 @@ EndingID : 80b95bc2-3e55-463c-af87-354118714861
 [29] 화자 타입: DIRECTIVE
     담당 플레이어: 엘드리치
     대사: <span class="character-balrog">발로그</span>의 마력이 마신의 눈앞에서 터졌다. <span class="character-elantra">엘란트라</span>가 방패로 마신을 밀어냈다. 등 뒤에 있던 <span class="character-slither">슬리더</span>가 다리를 베었다. <span class="character-solite">류크</span>의 대검이 가슴의 빛을 깨뜨렸다.
+    효과음: works/효과음/magic/마법_마력_폭발.wav (DB audio_url로 연결, 담당 플레이어가 ▶로 재생. 다시 연결할 때는 murdex-api/scripts/sync_bastardz_scene_sfx.py --apply)
 
 [30] 화자 타입: DIRECTIVE
     담당 플레이어: 말리스
     대사: 마신이 무릎을 꿇었다. 다섯 사람이 하나둘 뒤로 물러섰다. <span class="character-solite">류크</span>가 홀로 마신 앞에 섰다.
 
-[31] 화자 타입: PLAYER
-    화자: 엘드리치
+[31] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 내 손으로 키운 놈들에게 이런 꼴을 당하는구나. 파괴는 나의 본성이다. 나는 그렇게 태어났을 뿐이다.
 
@@ -2842,8 +2926,9 @@ EndingID : 80b95bc2-3e55-463c-af87-354118714861
     화자 표시 HTML: <span class="character-skullcrusher">류크(스컬크러셔)</span>
     대사: 본성이라는 말로 지난 10년을 덮을 수는 없습니다.
 
-[33] 화자 타입: PLAYER
-    화자: 엘드리치
+[33] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: 그럴지도 모르지. 하지만 <span class="character-solite">류크</span>, 이것만은 알아 두어라. 너를 제자로 아꼈던 마음은 거짓이 아니었다.
 
@@ -2860,8 +2945,9 @@ EndingID : 80b95bc2-3e55-463c-af87-354118714861
     담당 플레이어: 엘란트라
     대사: <span class="character-solite">류크</span>는 눈을 질끈 감았다가 떴다. 그리고 단 한 번의 검격으로 마신을 꿰뚫었다.
 
-[37] 화자 타입: PLAYER
-    화자: 엘드리치
+[37] 화자 타입: NPC
+    화자: 다크 시리어스
+    담당 플레이어: 엘드리치
     화자 표시 HTML: <span class="mystery">다크 시리어스(엘드리치)</span>
     대사: …잘 있거라.
 
